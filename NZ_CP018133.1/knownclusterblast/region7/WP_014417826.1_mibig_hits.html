@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" type="text/css" href="../../css/style.css">
+
+<script type="text/javascript" src="../../js/jquery.js"></script>
+<script type="text/javascript" src="../../js/jquery.tablesorter.min.js"></script>
+
+<script type="text/javascript" >
+var counter = 1;
+function addInput(divName){
+     var newdiv = document.createElement('div');
+     newdiv.innerHTML = "<b>Locus " + (counter + 1) + "</b><br> GenBank accession: <input type='text' required name='myInputs[]'> Start nt: <input type='number' name='myStartCoords[]' placeholder='N/A'> End nt: <input type='number' name='myEndCoords[]' placeholder='N/A'> <br><br>";
+     document.getElementById(divName).appendChild(newdiv);
+     counter++;
+}
+</script>
+
+<script>
+$(document).ready(function()
+    {
+        $("#myTable").tablesorter();
+    }
+);
+
+</script>
+<style>
+table {
+    border-width: thin;
+    border-spacing: 2px;
+    border-style: none;
+    border-color: black;
+}
+</style>
+</head>
+<body>
+    <table id="myTable" class="tablesorter" border=1>
+    <thead>
+    <tr>
+        <th>MIBiG Protein</th>
+        <th>Description</th>
+        <th>MIBiG Cluster</th>
+        <th>MiBiG Product</th>
+        <th>% ID</th>
+        <th>% Coverage</th>
+        <th>BLAST Score</th>
+        <th>E-value</th>
+    </tr>
+    </thead>
+    <tbody>
+    
+          <tr>
+              <td>WP_143267639.1</td>
+              <td>S8_family_serine_peptidase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002011.3">BGC0002011.3</a></td>
+              <td>PKS</td>
+              <td>38.0</td>
+              <td>75.8</td>
+              <td>179.0</td>
+              <td>9.28e-49</td>
+          </tr>
+    
+          <tr>
+              <td>AAN85481.1</td>
+              <td>subtilisin-like_secreted_protease</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001101.5">BGC0001101.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>40.0</td>
+              <td>74.9</td>
+              <td>174.0</td>
+              <td>8.38e-47</td>
+          </tr>
+    
+          <tr>
+              <td>SSTG_01181</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000597.4">BGC0000597.4</a></td>
+              <td>ribosomal:RiPP:Proteusin</td>
+              <td>40.0</td>
+              <td>75.6</td>
+              <td>166.0</td>
+              <td>2.58e-44</td>
+          </tr>
+    
+          <tr>
+              <td>WP_043260784.1</td>
+              <td>S8_family_serine_peptidase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000597.4">BGC0000597.4</a></td>
+              <td>ribosomal:RiPP:Proteusin</td>
+              <td>40.0</td>
+              <td>75.6</td>
+              <td>166.0</td>
+              <td>2.59e-44</td>
+          </tr>
+    
+          <tr>
+              <td>NP_626689.1</td>
+              <td>peptidase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000595.3">BGC0000595.3</a></td>
+              <td>ribosomal:unmodified</td>
+              <td>39.0</td>
+              <td>68.3</td>
+              <td>147.0</td>
+              <td>6.39e-38</td>
+          </tr>
+    
+          <tr>
+              <td>QVV57693.1</td>
+              <td>putative_subtilisin-like_protease</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002338.3">BGC0002338.3</a></td>
+              <td>PKS</td>
+              <td>37.0</td>
+              <td>68.6</td>
+              <td>129.0</td>
+              <td>7.01e-32</td>
+          </tr>
+    
+          <tr>
+              <td>AHV78248.1</td>
+              <td>Kp43_protease</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001245.3">BGC0001245.3</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>70.8</td>
+              <td>83.0</td>
+              <td>1.06e-16</td>
+          </tr>
+    
+          <tr>
+              <td>QGA72587.1</td>
+              <td>MusA</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002485.2">BGC0002485.2</a></td>
+              <td>ribosomal:RiPP+other:other</td>
+              <td>29.0</td>
+              <td>53.2</td>
+              <td>58.0</td>
+              <td>1.12e-08</td>
+          </tr>
+    
+          <tr>
+              <td>QGX02580.1</td>
+              <td>ScdA</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001880.3">BGC0001880.3</a></td>
+              <td>ribosomal:RiPP:Cyanobactin</td>
+              <td>27.0</td>
+              <td>52.9</td>
+              <td>58.0</td>
+              <td>1.48e-08</td>
+          </tr>
+    
+          <tr>
+              <td>AAY21150.1</td>
+              <td>subtilisin-like_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000475.5">BGC0000475.5</a></td>
+              <td>ribosomal:RiPP:Cyanobactin</td>
+              <td>29.0</td>
+              <td>53.2</td>
+              <td>57.0</td>
+              <td>2.59e-08</td>
+          </tr>
+    
+          <tr>
+              <td>AVD53610.1</td>
+              <td>sphaerocyclamide_synthesis_protein_SphA</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001505.4">BGC0001505.4</a></td>
+              <td>ribosomal:RiPP</td>
+              <td>28.0</td>
+              <td>55.2</td>
+              <td>56.0</td>
+              <td>4.42e-08</td>
+          </tr>
+    
+          <tr>
+              <td>ACA04487.1</td>
+              <td>TruA</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000477.3">BGC0000477.3</a></td>
+              <td>ribosomal:RiPP:Cyanobactin</td>
+              <td>29.0</td>
+              <td>53.2</td>
+              <td>55.0</td>
+              <td>1.02e-07</td>
+          </tr>
+    
+          <tr>
+              <td>QGA72598.1</td>
+              <td>MusA</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002551.2">BGC0002551.2</a></td>
+              <td>other:other+ribosomal:RiPP+terpene</td>
+              <td>28.0</td>
+              <td>53.2</td>
+              <td>55.0</td>
+              <td>1.38e-07</td>
+          </tr>
+    
+          <tr>
+              <td>AED99426.1</td>
+              <td>N-terminal_cyanobactin_protease</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000479.3">BGC0000479.3</a></td>
+              <td>ribosomal:RiPP:Lanthipeptide</td>
+              <td>29.0</td>
+              <td>53.2</td>
+              <td>53.0</td>
+              <td>5.4e-07</td>
+          </tr>
+    
+          <tr>
+              <td>ACK37888.2</td>
+              <td>anacyclamide_synthesis_protein_AcyA</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000472.4">BGC0000472.4</a></td>
+              <td>ribosomal:RiPP:Cyanobactin</td>
+              <td>29.0</td>
+              <td>51.6</td>
+              <td>53.0</td>
+              <td>5.41e-07</td>
+          </tr>
+    
+          <tr>
+              <td>AFZ08002.1</td>
+              <td>peptidase_S8_and_S53_subtilisin_kexin_sedolisin</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000471.4">BGC0000471.4</a></td>
+              <td>ribosomal:RiPP:Cyanobactin</td>
+              <td>27.0</td>
+              <td>62.4</td>
+              <td>53.0</td>
+              <td>5.43e-07</td>
+          </tr>
+    
+    </tbody>
+  </table>
+</body>

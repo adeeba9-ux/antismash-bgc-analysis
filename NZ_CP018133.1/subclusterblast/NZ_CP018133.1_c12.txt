@@ -1,0 +1,32 @@
+ClusterBlast scores for NZ_CP018133.1
+
+Table of genes, locations, strands and annotations of query cluster:
+BMJ37_RS11980	2474673	2474886	+	spore germination protein	
+BMJ37_RS11985	2475011	2475224	+	spore germination protein	
+BMJ37_RS11990	2475398	2476580	+	alanine racemase	
+BMJ37_RS11995	2476727	2477528	-	sporulation transcription factor Spo0A	
+BMJ37_RS12000	2477808	2479089	-	SpoIVB peptidase	
+BMJ37_RS12005	2479252	2480983	-	DNA repair protein RecN	
+BMJ37_RS12010	2481014	2481464	-	transcriptional regulator AhrC/ArgR	
+BMJ37_RS12015	2481560	2482406	-	TlyA family RNA methyltransferase	
+BMJ37_RS12020	2482402	2484304	-	1-deoxy-D-xylulose-5-phosphate synthase	
+BMJ37_RS12025	2484447	2485338	-	polyprenyl synthetase family protein	
+BMJ37_RS12030	2485327	2485582	-	exodeoxyribonuclease VII small subunit	
+BMJ37_RS12035	2485578	2486925	-	exodeoxyribonuclease VII large subunit	
+BMJ37_RS12040	2487048	2487900	-	bifunctional methylenetetrahydrofolate dehydrogenase/methenyltetrahydrofolate cyclohydrolase FolD	
+BMJ37_RS12045	2487911	2488304	-	transcription antitermination factor NusB	
+BMJ37_RS12050	2488568	2488976	-	Asp23/Gls24 family envelope stress response protein	
+BMJ37_RS12055	2488997	2490350	-	acetyl-CoA carboxylase biotin carboxylase subunit	
+BMJ37_RS12060	2490364	2490844	-	acetyl-CoA carboxylase biotin carboxyl carrier protein	
+BMJ37_RS12065	2490997	2491648	-	SpoIIIAH-like family protein	
+BMJ37_RS12070	2491651	2492344	-	stage III sporulation protein AG	
+BMJ37_RS12075	2492336	2492957	-	stage III sporulation protein AF	
+BMJ37_RS12080	2492973	2494182	-	stage III sporulation protein AE	
+BMJ37_RS12085	2494214	2494604	-	stage III sporulation protein AD	
+BMJ37_RS12090	2494616	2494823	-	stage III sporulation protein AC	
+
+
+Significant hits: 
+
+
+Details:

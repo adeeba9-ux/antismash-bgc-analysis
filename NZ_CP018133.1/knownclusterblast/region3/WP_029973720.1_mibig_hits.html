@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" type="text/css" href="../../css/style.css">
+
+<script type="text/javascript" src="../../js/jquery.js"></script>
+<script type="text/javascript" src="../../js/jquery.tablesorter.min.js"></script>
+
+<script type="text/javascript" >
+var counter = 1;
+function addInput(divName){
+     var newdiv = document.createElement('div');
+     newdiv.innerHTML = "<b>Locus " + (counter + 1) + "</b><br> GenBank accession: <input type='text' required name='myInputs[]'> Start nt: <input type='number' name='myStartCoords[]' placeholder='N/A'> End nt: <input type='number' name='myEndCoords[]' placeholder='N/A'> <br><br>";
+     document.getElementById(divName).appendChild(newdiv);
+     counter++;
+}
+</script>
+
+<script>
+$(document).ready(function()
+    {
+        $("#myTable").tablesorter();
+    }
+);
+
+</script>
+<style>
+table {
+    border-width: thin;
+    border-spacing: 2px;
+    border-style: none;
+    border-color: black;
+}
+</style>
+</head>
+<body>
+    <table id="myTable" class="tablesorter" border=1>
+    <thead>
+    <tr>
+        <th>MIBiG Protein</th>
+        <th>Description</th>
+        <th>MIBiG Cluster</th>
+        <th>MiBiG Product</th>
+        <th>% ID</th>
+        <th>% Coverage</th>
+        <th>BLAST Score</th>
+        <th>E-value</th>
+    </tr>
+    </thead>
+    <tbody>
+    
+          <tr>
+              <td>CBJ61639.1</td>
+              <td>PtnB_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000569.5">BGC0000569.5</a></td>
+              <td>ribosomal:RiPP:LAP</td>
+              <td>100.0</td>
+              <td>100.0</td>
+              <td>541.0</td>
+              <td>1.18e-197</td>
+          </tr>
+    
+          <tr>
+              <td>EDW23125.1</td>
+              <td>SagB-type_dehydrogenase_domain_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001173.5">BGC0001173.5</a></td>
+              <td>ribosomal:RiPP:LAP</td>
+              <td>77.0</td>
+              <td>100.0</td>
+              <td>447.0</td>
+              <td>1.46e-160</td>
+          </tr>
+    
+          <tr>
+              <td>AGE37172.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001174.4">BGC0001174.4</a></td>
+              <td>ribosomal:RiPP:LAP</td>
+              <td>45.0</td>
+              <td>99.3</td>
+              <td>235.0</td>
+              <td>6.92e-77</td>
+          </tr>
+    
+          <tr>
+              <td>WP_062148869.1</td>
+              <td>SagB_family_peptide_dehydrogenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002013.4">BGC0002013.4</a></td>
+              <td>ribosomal:RiPP</td>
+              <td>35.0</td>
+              <td>72.1</td>
+              <td>107.0</td>
+              <td>2.79e-26</td>
+          </tr>
+    
+          <tr>
+              <td>CAT00697.1</td>
+              <td>protein_mcbC</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000568.5">BGC0000568.5</a></td>
+              <td>ribosomal:RiPP:LAP</td>
+              <td>30.0</td>
+              <td>47.6</td>
+              <td>64.0</td>
+              <td>1.88e-11</td>
+          </tr>
+    
+          <tr>
+              <td>ADR01082.1</td>
+              <td>NocF</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000609.3">BGC0000609.3</a></td>
+              <td>ribosomal:RiPP:Thiopeptide</td>
+              <td>39.0</td>
+              <td>35.3</td>
+              <td>64.0</td>
+              <td>3.89e-11</td>
+          </tr>
+    
+          <tr>
+              <td>CAP64342.1</td>
+              <td>thiazoline_oxidase/subtilisin-like_protease</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000474.4">BGC0000474.4</a></td>
+              <td>ribosomal:RiPP:Cyanobactin</td>
+              <td>24.0</td>
+              <td>78.8</td>
+              <td>59.0</td>
+              <td>2.4e-09</td>
+          </tr>
+    
+          <tr>
+              <td>ADG87280.1</td>
+              <td>conserved_hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001860.4">BGC0001860.4</a></td>
+              <td>ribosomal:RiPP:Thiopeptide</td>
+              <td>29.0</td>
+              <td>59.5</td>
+              <td>57.0</td>
+              <td>5.69e-09</td>
+          </tr>
+    
+          <tr>
+              <td>ACR48335.1</td>
+              <td>NosF</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000610.5">BGC0000610.5</a></td>
+              <td>ribosomal:RiPP:Thiopeptide</td>
+              <td>27.0</td>
+              <td>67.3</td>
+              <td>54.0</td>
+              <td>6.44e-08</td>
+          </tr>
+    
+          <tr>
+              <td>ACS83785.1</td>
+              <td>dehydrogenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000613.5">BGC0000613.5</a></td>
+              <td>ribosomal:RiPP:Thiopeptide</td>
+              <td>29.0</td>
+              <td>70.3</td>
+              <td>51.0</td>
+              <td>5.89e-07</td>
+          </tr>
+    
+    </tbody>
+  </table>
+</body>

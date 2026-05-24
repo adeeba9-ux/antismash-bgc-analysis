@@ -1,0 +1,369 @@
+ClusterBlast scores for NZ_CP018133.1
+
+Table of genes, locations, strands and annotations of query cluster:
+BMJ37_RS09545	1925731	1926367	+	bifunctional 2-keto-4-hydroxyglutarate aldolase/2-keto-3-deoxy-6-phosphogluconate aldolase	
+BMJ37_RS09550	1926368	1927445	+	mannonate dehydratase	
+BMJ37_RS09555	1927441	1928278	+	SDR family oxidoreductase	
+BMJ37_RS09560	1928361	1929363	+	substrate-binding domain-containing protein	
+BMJ37_RS09565	1929439	1930711	+	MFS transporter	
+BMJ37_RS09570	1930829	1931645	+	hypothetical protein	
+BMJ37_RS09575	1931641	1932250	+	DUF4166 domain-containing protein	
+BMJ37_RS09580	1932243	1933881	+	YndJ family protein	
+BMJ37_RS09585	1934034	1936200	+	DUF1430 domain-containing protein	
+BMJ37_RS09590	1936196	1936817	+	ATP-binding cassette domain-containing protein	
+BMJ37_RS09595	1936830	1937040	+	bacteriocin-like WGxF protein	
+BMJ37_RS09600	1937344	1937611	+	hypothetical protein	
+BMJ37_RS09605	1938022	1939522	-	cellulase family glycosylhydrolase	
+BMJ37_RS09610	1939965	1940277	+	magnetosome magnetite crystal formation protein family	
+BMJ37_RS09615	1940327	1941728	-	sensor histidine kinase	
+BMJ37_RS09620	1941730	1942438	-	response regulator transcription factor	
+BMJ37_RS09625	1942581	1943853	-	glucuronoarabinoxylan endo-1,4-beta-xylanase XynC	
+BMJ37_RS09630	1943914	1945450	-	glycoside hydrolase family 43 protein	
+BMJ37_RS09635	1945623	1953483	-	bacillomycin D non-ribosomal peptide synthetase BamC	
+BMJ37_RS09640	1953566	1969658	-	bacillomycin D non-ribosomal peptide synthetase BamB	
+BMJ37_RS09645	1969702	1981651	-	bacillomycin D hybrid PKS/NRPS BamA	
+BMJ37_RS09650	1981670	1982873	-	bacillomycin D biosynthesis malonyl-CoA transacylase BamD	
+BMJ37_RS09655	1983431	1984217	-	3-hydroxybutyrate dehydrogenase	
+BMJ37_RS09660	1984229	1984892	-	CoA transferase subunit B	
+BMJ37_RS09665	1984909	1985611	-	CoA transferase subunit A	
+BMJ37_RS09670	1985635	1987081	-	GntP family permease	
+BMJ37_RS09675	1987383	1988580	-	cytochrome P450	
+BMJ37_RS09680	1988581	1989601	-	biotin synthase BioB	
+BMJ37_RS09685	1989603	1990305	-	dethiobiotin synthase	
+BMJ37_RS09690	1990301	1991462	-	8-amino-7-oxononanoate synthase	
+BMJ37_RS09695	1991451	1992798	-	adenosylmethionine--8-amino-7-oxononanoate transaminase	
+BMJ37_RS09700	1992797	1993565	-	6-carboxyhexanoate--CoA ligase	
+BMJ37_RS09705	1993842	1994250	+	GtrA family protein	
+BMJ37_RS09710	1994256	1995150	+	UTP--glucose-1-phosphate uridylyltransferase GalU	
+BMJ37_RS09715	1995224	1995815	+	undecaprenyl phosphate transporter UptA	
+BMJ37_RS09720	1995869	1997399	-	acyl-CoA carboxylase subunit beta	
+BMJ37_RS09725	1997416	1998196	-	enoyl-CoA hydratase	
+BMJ37_RS09730	1998209	1999109	-	hydroxymethylglutaryl-CoA lyase	
+BMJ37_RS09735	1999124	1999337	-	acetyl-CoA carboxylase biotin carboxyl carrier protein subunit	
+BMJ37_RS09740	1999333	2000683	-	acetyl-CoA carboxylase biotin carboxylase subunit	
+BMJ37_RS09745	2000704	2002345	-	AMP-binding protein	
+BMJ37_RS09750	2002389	2003532	-	acyl-CoA dehydrogenase family protein	
+BMJ37_RS09755	2003672	2005211	-	glycoside hydrolase family 10-like protein	
+BMJ37_RS09760	2005331	2005712	-	DUF1360 domain-containing protein	
+BMJ37_RS09765	2005786	2009590	-	non-ribosomal peptide synthetase	
+BMJ37_RS09770	2009608	2020384	-	non-ribosomal peptide synthetase	
+BMJ37_RS09775	2020409	2028058	-	amino acid adenylation domain-containing protein	
+BMJ37_RS09780	2028073	2035771	-	non-ribosomal peptide synthetase	
+BMJ37_RS09785	2035796	2043455	-	non-ribosomal peptide synthetase	
+BMJ37_RS09790	2043934	2045410	-	D-alanyl-D-alanine carboxypeptidase/D-alanyl-D-alanine endopeptidase	
+BMJ37_RS09795	2045428	2046397	-	aldose 1-epimerase	
+BMJ37_RS09800	2046511	2047900	-	MATE family efflux transporter	
+BMJ37_RS09805	2048128	2048671	+	IseA DL-endopeptidase inhibitor family protein	
+BMJ37_RS09815	2048931	2049477	-	site-specific integrase	
+BMJ37_RS09820	2049791	2050022	-	excisionase family DNA-binding protein	
+BMJ37_RS09825	2050265	2052041	+	gamma-glutamyltransferase	
+BMJ37_RS09830	2052087	2053263	-	MFS transporter	
+BMJ37_RS09835	2053405	2053708	-	ArsR/SmtB family transcription factor	
+BMJ37_RS09840	2053739	2053985	-	His/Gly/Thr/Pro-type tRNA ligase C-terminal domain-containing protein	
+BMJ37_RS09845	2054036	2054903	-	LysR family transcriptional regulator	
+BMJ37_RS09850	2055021	2056002	+	zinc-binding dehydrogenase	
+BMJ37_RS09855	2056029	2056740	-	hypothetical protein	
+BMJ37_RS09860	2056858	2058340	-	glutamate synthase small subunit	
+BMJ37_RS09865	2058356	2062916	-	glutamate synthase large subunit	
+
+
+Significant hits: 
+1. BGC0001095.5	fengycin
+2. BGC0000407.5	plipastatin
+3. BGC0001090.5	bacillomycin D
+4. BGC0001103.5	mycosubtilin
+5. BGC0001098.5	iturin
+6. BGC0000402.4	paenilarvin A/paenilarvin B/paenilarvin C
+7. BGC0001728.4	paenilipoheptin
+8. BGC0000400.5	paenibacterin
+9. BGC0000449.5	tridecaptin
+10. BGC0001843.2	tridecaptin M
+11. BGC0001715.4	octapeptin C4
+12. BGC0001536.4	brevicidine
+13. BGC0002284.3	corynecin III/corynecin I/corynecin II
+14. BGC0000774.4	lipopolysaccharide
+
+
+Details:
+
+>>
+1. BGC0001095.5
+Source: fengycin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 16
+Cumulative BLAST score: 35349.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS09640	RBAM_018430	51	2446	47.249673690098824	0.0
+BMJ37_RS09720	RBAM_018330	99	986	100.0	0.0
+BMJ37_RS09725	RBAM_018340	99	487	100.0	9.65e-177
+BMJ37_RS09730	RBAM_018350	99	595	100.0	2.19e-218
+BMJ37_RS09735	RBAM_018360	100	135	100.0	8.26e-44
+BMJ37_RS09740	RBAM_018370	99	871	100.0	0.0
+BMJ37_RS09745	RBAM_018380	97	1068	100.0	0.0
+BMJ37_RS09750	RBAM_018390	100	732	100.0	1.31e-269
+BMJ37_RS09755	RBAM_018400	97	1035	100.0	0.0
+BMJ37_RS09760	RBAM_018410	99	250	100.0	2.89e-87
+BMJ37_RS09765	RBAM_018420	98	2471	100.0	0.0
+BMJ37_RS09770	RBAM_018430	98	4118	100.0	0.0
+BMJ37_RS09770	RBAM_018440	46	1776	98.68482855800845	0.0
+BMJ37_RS09775	RBAM_018440	98	1735	95.8109559613319	0.0
+BMJ37_RS09775	RBAM_018460	59	944	95.91836734693877	2.78e-316
+BMJ37_RS09780	RBAM_018450	98	4981	100.0	0.0
+BMJ37_RS09785	RBAM_018460	97	4886	100.0	0.0
+BMJ37_RS09785	RBAM_018440	58	2669	101.01880877742946	0.0
+BMJ37_RS09785	RBAM_018430	50	2227	101.41065830721003	0.0
+BMJ37_RS09790	RBAM_018470	99	937	100.0	0.0
+
+
+
+>>
+2. BGC0000407.5
+Source: plipastatin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 14
+Cumulative BLAST score: 22909.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS09640	AEW31022.1	47	2248	47.641245571508485	0.0
+BMJ37_RS09740	AEW31027.1	74	649	98.21826280623608	1.7e-234
+BMJ37_RS09745	AEW31026.1	75	847	100.0	1.09e-309
+BMJ37_RS09750	AEW31025.1	87	641	100.0	8.4e-234
+BMJ37_RS09755	AEW31024.1	72	749	100.390625	3.06e-272
+BMJ37_RS09760	AEW31023.1	73	176	96.82539682539682	3.48e-58
+BMJ37_RS09765	AEW31015.1	62	1582	99.4475138121547	0.0
+BMJ37_RS09770	AEW31022.1	64	2790	100.75152653828087	0.0
+BMJ37_RS09770	AEW31021.1	46	1773	99.10756223579145	0.0
+BMJ37_RS09775	AEW31021.1	67	1189	95.91836734693877	0.0
+BMJ37_RS09780	AEW31020.1	62	3209	100.1559454191033	0.0
+BMJ37_RS09785	AEW31019.1	63	3173	100.58777429467085	0.0
+BMJ37_RS09785	AEW31021.1	46	2106	101.25391849529781	0.0
+BMJ37_RS09790	AEW31018.1	61	619	100.0	2.38e-221
+BMJ37_RS09795	AEW31017.1	62	419	98.13664596273291	1.1e-147
+BMJ37_RS09800	AEW31016.1	85	739	99.35064935064936	6.89e-270
+
+
+
+>>
+3. BGC0001090.5
+Source: bacillomycin D
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 11
+Cumulative BLAST score: 34880.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS09625	RBAM_018140	99	870	100.0	0.0
+BMJ37_RS09630	RBAM_018150	97	994	99.80430528375733	0.0
+BMJ37_RS09635	RBAM_018160	98	5106	100.0	0.0
+BMJ37_RS09635	RBAM_018170	50	2259	90.41618938526155	0.0
+BMJ37_RS09640	RBAM_018170	98	10419	100.0	0.0
+BMJ37_RS09640	RBAM_018160	50	2292	44.15439119895581	0.0
+BMJ37_RS09645	RBAM_018180	98	7776	100.0	0.0
+BMJ37_RS09650	RBAM_018190	99	783	100.0	4.75e-289
+BMJ37_RS09655	RBAM_018200	99	496	100.0	2.47e-180
+BMJ37_RS09660	RBAM_018210	99	432	100.0	1.51e-156
+BMJ37_RS09665	RBAM_018220	100	462	100.0	5.24e-168
+BMJ37_RS09670	RBAM_018230	98	876	100.0	0.0
+BMJ37_RS09770	RBAM_018170	52	2115	101.50305307656176	0.0
+
+
+
+>>
+4. BGC0001103.5
+Source: mycosubtilin
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 10
+Cumulative BLAST score: 26278.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS09635	AAF08797.1	75	3863	99.5418098510882	0.0
+BMJ37_RS09635	AAF08796.1	49	2239	91.14165712103856	0.0
+BMJ37_RS09640	AAF08796.1	71	7540	100.5593884020138	0.0
+BMJ37_RS09640	AAF08797.1	54	2528	44.04251351855305	0.0
+BMJ37_RS09645	AAF08795.1	79	6308	100.05022601707685	0.0
+BMJ37_RS09650	AAF08794.1	80	644	100.0	3.33e-234
+BMJ37_RS09735	AAF08803.1	80	108	98.57142857142858	8.73e-33
+BMJ37_RS09740	AAF08802.1	74	647	98.21826280623608	9.82e-234
+BMJ37_RS09745	AAF08801.1	75	842	100.0	1.04e-307
+BMJ37_RS09750	AAF08800.1	87	640	100.0	2.4e-233
+BMJ37_RS09755	AAF08799.1	71	744	100.0	4.12e-270
+BMJ37_RS09760	AAF08798.1	73	175	96.82539682539682	9.97e-58
+
+
+
+>>
+5. BGC0001098.5
+Source: iturin
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 8
+Cumulative BLAST score: 27237.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS09635	BAB69700.1	68	3527	100.80183276059564	0.0
+BMJ37_RS09635	BAB69699.1	49	2241	90.41618938526155	0.0
+BMJ37_RS09640	BAB69699.1	81	8562	100.39157188140966	0.0
+BMJ37_RS09640	BAB69700.1	49	2262	44.13574491888868	0.0
+BMJ37_RS09645	BAB69698.1	98	7769	100.0	0.0
+BMJ37_RS09650	BAB69697.1	99	778	100.0	4.55e-287
+BMJ37_RS09655	BAB69696.1	98	491	100.0	2.37e-178
+BMJ37_RS09660	BAB69695.1	99	432	100.0	1.51e-156
+BMJ37_RS09665	BAB69694.1	98	457	100.0	5.03e-166
+BMJ37_RS09670	BAB69693.1	99	718	81.08108108108108	2.96e-262
+
+
+
+>>
+6. BGC0000402.4
+Source: paenilarvin A/paenilarvin B/paenilarvin C
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 20390.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS09635	ERIC2_c18750	60	3058	100.38182512409317	0.0
+BMJ37_RS09635	ERIC2_c18760	50	2282	90.56891943489882	0.0
+BMJ37_RS09640	ERIC2_c18760	64	6765	100.65261980234943	0.0
+BMJ37_RS09640	ERIC2_c18750	50	2307	44.15439119895581	0.0
+BMJ37_RS09645	ERIC2_c18770	69	5472	100.42692114515319	0.0
+BMJ37_RS09650	ERIC2_c18780	62	506	99.5	6.56e-180
+
+
+
+>>
+7. BGC0001728.4
+Source: paenilipoheptin
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 4052.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS09635	PPE_RS24100	47	1944	84.19243986254295	0.0
+BMJ37_RS09645	PPE_RS11475	49	1837	50.652938221999	0.0
+BMJ37_RS09650	PPE_RS11470	46	271	72.0	1.48e-87
+
+
+
+>>
+8. BGC0000400.5
+Source: paenibacterin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 11565.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS09635	AGM16413.1	54	2314	83.65788468881252	0.0
+BMJ37_RS09635	AGM16412.1	48	2159	91.52348224513173	0.0
+BMJ37_RS09640	AGM16413.1	49	5095	101.3984710050345	0.0
+BMJ37_RS09640	AGM16414.1	50	1997	40.108148424389334	0.0
+
+
+
+>>
+9. BGC0000449.5
+Source: tridecaptin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 9264.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS09635	AHF21228.1	53	2274	84.19243986254295	0.0
+BMJ37_RS09635	AHF21229.1	46	2173	98.89270714012982	0.0
+BMJ37_RS09640	AHF21228.1	48	4817	99.25414879731494	0.0
+
+
+
+>>
+10. BGC0001843.2
+Source: tridecaptin M
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 9103.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS09635	EGM68_11575	51	2175	84.87972508591065	0.0
+BMJ37_RS09635	EGM68_11580	46	2167	99.19816723940436	0.0
+BMJ37_RS09640	EGM68_11575	47	4761	102.68506432966625	0.0
+
+
+
+>>
+11. BGC0001715.4
+Source: octapeptin C4
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 5770.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS09635	CUX79061.1	50	2275	90.22527682321497	0.0
+BMJ37_RS09640	CUX79060.1	47	3495	76.95319783703152	0.0
+
+
+
+>>
+12. BGC0001536.4
+Source: brevicidine
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 9451.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS09635	ATY37608.1	48	2189	91.29438717067583	0.0
+BMJ37_RS09640	ATY37608.1	52	5310	96.47585306731307	0.0
+BMJ37_RS09640	ATY37609.1	48	1952	40.53701286593325	0.0
+
+
+
+>>
+13. BGC0002284.3
+Source: corynecin III/corynecin I/corynecin II
+Type: other:other
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 1254.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS09660	CPI83_19995	60	240	89.0909090909091	1.34e-80
+BMJ37_RS09665	CPI83_20000	57	269	104.72103004291846	3.71e-91
+BMJ37_RS09740	CPI83_20020	49	406	97.7728285077951	7.01e-136
+BMJ37_RS09750	CPI83_20015	50	339	98.68421052631578	1.32e-114
+
+
+
+>>
+14. BGC0000774.4
+Source: lipopolysaccharide
+Type: saccharide:lipopolysaccharide
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 532.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS09660	AAK53493.1	63	243	89.0909090909091	9.3e-82
+BMJ37_RS09665	AAK53462.1	60	289	99.14163090128756	3.46e-99
+

@@ -1,0 +1,64 @@
+ClusterBlast scores for NZ_CP018133.1
+
+Table of genes, locations, strands and annotations of query cluster:
+BMJ37_RS08865	1750933	1751728	+	TIGR00282 family metallophosphoesterase	
+BMJ37_RS08870	1751927	1752188	+	stage V sporulation protein SpoVS	
+BMJ37_RS08875	1752445	1753492	+	L-threonine 3-dehydrogenase	
+BMJ37_RS08880	1753504	1754683	+	glycine C-acetyltransferase	
+BMJ37_RS08885	1754826	1756356	+	tRNA (N6-isopentenyl adenosine(37)-C2)-methylthiotransferase MiaB	
+BMJ37_RS08890	1756358	1756790	+	regulatory iron-sulfur-containing complex subunit RicA	
+BMJ37_RS08895	1757042	1757588	+	outer spore coat protein CotE	
+BMJ37_RS08900	1757706	1760292	+	DNA mismatch repair protein MutS	
+BMJ37_RS08905	1760307	1762182	+	DNA mismatch repair endonuclease MutL	
+BMJ37_RS08915	1762428	1762969	+	tyrosine-type recombinase/integrase	
+BMJ37_RS08920	1763460	1763643	+	hypothetical protein	
+BMJ37_RS08925	1763722	1764118	+	hypothetical protein	
+BMJ37_RS08930	1764159	1764684	+	hypothetical protein	
+BMJ37_RS08935	1764822	1765163	+	HNH endonuclease signature motif containing protein	
+BMJ37_RS08940	1765362	1765647	-	hypothetical protein	
+BMJ37_RS08945	1765652	1767365	-	ribonuclease YeeF family protein	
+BMJ37_RS08950	1767779	1767989	-	hypothetical protein	
+BMJ37_RS08960	1768704	1769382	+	MBL fold metallo-hydrolase	
+BMJ37_RS08965	1769696	1770566	+	ACP S-malonyltransferase	
+BMJ37_RS08970	1770702	1771677	+	acyltransferase domain-containing protein	
+BMJ37_RS08975	1771678	1773919	+	ACP S-malonyltransferase	
+BMJ37_RS08980	1773984	1774233	+	acyl carrier protein	
+BMJ37_RS08985	1774284	1775547	+	hydroxymethylglutaryl-CoA synthase family protein	
+BMJ37_RS08990	1775543	1776317	+	enoyl-CoA hydratase/isomerase	
+BMJ37_RS08995	1776326	1777076	+	polyketide synthase	
+BMJ37_RS09000	1777115	1792064	+	non-ribosomal peptide synthetase	
+BMJ37_RS09005	1792065	1805481	+	type I polyketide synthase	
+BMJ37_RS09010	1805498	1816034	+	type I polyketide synthase	
+BMJ37_RS09015	1816023	1832325	+	non-ribosomal peptide synthetase	
+BMJ37_RS09020	1832338	1839796	+	beta-ketoacyl synthase N-terminal-like domain-containing protein	
+BMJ37_RS09025	1839931	1841143	-	cytochrome P450 family protein	
+BMJ37_RS09030	1841431	1841866	+	NucA/NucB deoxyribonuclease domain-containing protein	
+BMJ37_RS09035	1841925	1842681	+	YoaK family protein	
+BMJ37_RS09040	1842714	1843077	-	protein YmzB	
+BMJ37_RS09045	1843269	1844598	-	serine protease AprX	
+BMJ37_RS09050	1844776	1845009	+	hypothetical protein	
+BMJ37_RS09055	1845264	1845972	+	poly-gamma-glutamate hydrolase family protein	
+BMJ37_RS09060	1846031	1846484	+	OsmC family protein	
+BMJ37_RS09065	1846497	1846851	-	SMR family multidrug efflux transporter EbrB	
+BMJ37_RS09070	1846868	1847183	-	SMR family multidrug efflux transporter EbrA	
+BMJ37_RS09075	1847320	1847575	-	hypothetical protein	
+BMJ37_RS09080	1847712	1848117	+	YmaF family protein	
+BMJ37_RS09085	1848215	1849160	+	tRNA (adenosine(37)-N6)-dimethylallyltransferase MiaA	
+BMJ37_RS09090	1849199	1849421	+	RNA chaperone Hfq	
+BMJ37_RS09095	1849517	1849793	+	YmzC family protein	
+BMJ37_RS09100	1849875	1850091	+	hypothetical protein	
+BMJ37_RS09105	1850350	1850743	+	class Ib ribonucleoside-diphosphate reductase assembly flavoprotein NrdI	
+BMJ37_RS09110	1850702	1852805	+	class 1b ribonucleoside-diphosphate reductase subunit alpha	
+BMJ37_RS09115	1852822	1853812	+	class 1b ribonucleoside-diphosphate reductase subunit beta	
+BMJ37_RS09120	1853860	1854480	+	hypothetical protein	
+BMJ37_RS09125	1854529	1855288	-	N-acetylmuramoyl-L-alanine amidase	
+BMJ37_RS09135	1855594	1856563	+	stage V sporulation protein K	
+BMJ37_RS09140	1856692	1857955	+	GTPase HflX	
+BMJ37_RS09145	1857971	1859237	+	methionine gamma-lyase family protein	
+BMJ37_RS09150	1859346	1859751	+	transcriptional repressor GlnR	
+
+
+Significant hits: 
+
+
+Details:

@@ -1,0 +1,68 @@
+ClusterBlast scores for NZ_CP018133.1
+
+Table of genes, locations, strands and annotations of query cluster:
+BMJ37_RS18280	3690888	3691077	+	2-hydroxymuconate tautomerase	
+BMJ37_RS18285	3691114	3691534	-	MarR family transcriptional regulator	
+BMJ37_RS18295	3691902	3693297	+	amino acid permease	
+BMJ37_RS18300	3693361	3693862	-	YwgA family protein	
+BMJ37_RS18305	3693901	3695203	-	HD domain-containing protein	
+BMJ37_RS18310	3695362	3695587	-	YuzB family protein	
+BMJ37_RS18315	3695789	3696563	+	RsfA family transcriptional regulator	
+BMJ37_RS18320	3696823	3697138	+	PadR family transcriptional regulator	
+BMJ37_RS18325	3697138	3697693	+	HAAS signaling domain-containing protein	
+BMJ37_RS18330	3697790	3698711	+	ATP-binding cassette domain-containing protein	
+BMJ37_RS18335	3698707	3699661	+	ABC transporter permease	
+BMJ37_RS18340	3699650	3700487	-	hypothetical protein	
+BMJ37_RS18345	3700477	3701275	-	hypothetical protein	
+BMJ37_RS18350	3701243	3702167	-	DUF6895 family protein	
+BMJ37_RS18355	3702215	3702395	-	hypothetical protein	
+BMJ37_RS18360	3702547	3703411	-	octanoyl-[GcvH]:protein N-octanoyltransferase	
+BMJ37_RS18365	3703457	3704357	-	cysJI operon transcriptional regulator CysL	
+BMJ37_RS18370	3704472	3705450	+	YeiH family protein	
+BMJ37_RS18375	3705486	3706458	-	phosphate acetyltransferase	
+BMJ37_RS18380	3706714	3707479	+	hydrogen peroxide-dependent heme synthase	
+BMJ37_RS18385	3707598	3708378	+	NADPH-dependent reductase BacG	
+BMJ37_RS18390	3708394	3709594	-	transaminase BacF	
+BMJ37_RS18395	3709606	3710788	-	bacilysin exporter BacE	
+BMJ37_RS18400	3710784	3712203	-	alanine--anticapsin ligase	
+BMJ37_RS18405	3712220	3712982	-	dihydroanticapsin 7-dehydrogenase	
+BMJ37_RS18410	3712978	3713689	-	3-((4R)-4-hydroxycyclohexa-1, 5-dien-1-yl)-2-oxopropanoate isomerase	
+BMJ37_RS18415	3713678	3714293	-	bacilysin biosynthesis protein BacA	
+BMJ37_RS18420	3714454	3715693	-	MFS transporter	
+BMJ37_RS18425	3715915	3717118	+	multidrug effflux MFS transporter	
+BMJ37_RS18430	3717150	3718569	-	amino acid permease	
+BMJ37_RS18435	3718593	3720276	-	M20 family metallopeptidase	
+BMJ37_RS18440	3720347	3721895	-	L-glutamate gamma-semialdehyde dehydrogenase	
+BMJ37_RS18445	3722102	3723389	-	Glu/Leu/Phe/Val family dehydrogenase	
+BMJ37_RS18450	3723620	3724556	-	sensor histidine kinase	
+BMJ37_RS18455	3724557	3725256	-	response regulator transcription factor	
+BMJ37_RS18460	3725447	3726314	-	DUF4097 family beta strand repeat-containing protein	
+BMJ37_RS18465	3726334	3727039	-	ABC transporter permease	
+BMJ37_RS18470	3727104	3728031	-	ABC transporter ATP-binding protein	
+BMJ37_RS18475	3728352	3728808	-	dTDP-4-dehydrorhamnose 3,5-epimerase family protein	
+BMJ37_RS18480	3728804	3729653	-	dTDP-4-dehydrorhamnose reductase	
+BMJ37_RS18485	3729673	3730621	-	dTDP-glucose 4,6-dehydratase	
+BMJ37_RS18490	3730623	3731361	-	sugar phosphate nucleotidyltransferase	
+
+
+Significant hits: 
+1. AP012495	bacilysin tetrahydrotyrosine
+
+
+Details:
+
+>>
+1. AP012495
+Source: bacilysin tetrahydrotyrosine
+Type: H4Tyr
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 1810.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS18385	AP012495_1_ywfH	84	456	100.0	1.71e-166
+BMJ37_RS18390	AP012495_1_ywfG	90	723	100.0	0.0
+BMJ37_RS18410	AP012495_1_bacB	90	455	99.57627118644068	5.7e-167
+BMJ37_RS18415	AP012495_1_bacA	83	176	49.01960784313725	2.43e-59
+

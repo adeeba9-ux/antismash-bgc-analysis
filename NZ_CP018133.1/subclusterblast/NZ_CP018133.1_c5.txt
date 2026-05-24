@@ -1,0 +1,31 @@
+ClusterBlast scores for NZ_CP018133.1
+
+Table of genes, locations, strands and annotations of query cluster:
+BMJ37_RS05655	1107489	1107783	+	hypothetical protein	
+BMJ37_RS05660	1107826	1108045	-	spore germination protein	
+BMJ37_RS05665	1108084	1108480	-	spore germination protein GerPE	
+BMJ37_RS05670	1108479	1108656	-	hypothetical protein	
+BMJ37_RS05675	1108652	1109270	-	spore germination protein GerPC	
+BMJ37_RS05680	1109305	1109542	-	spore germination protein GerPB	
+BMJ37_RS05685	1109554	1109776	-	spore germination protein	
+BMJ37_RS05690	1109965	1110181	-	aspartyl-phosphate phosphatase Spo0E family protein	
+BMJ37_RS05695	1110398	1111304	+	fumarylacetoacetate hydrolase family protein	
+BMJ37_RS05700	1111397	1111754	+	YisL family protein	
+BMJ37_RS05705	1111953	1112496	-	DUF2777 family protein	
+BMJ37_RS05710	1112671	1114513	+	asparagine synthase (glutamine-hydrolyzing)	
+BMJ37_RS05715	1114598	1115339	+	squalene/phytoene synthase family protein	
+BMJ37_RS05720	1115373	1116741	-	MATE family efflux transporter	
+BMJ37_RS05725	1116863	1117727	+	AraC family transcriptional regulator	
+BMJ37_RS05730	1117763	1118789	+	LacI family DNA-binding transcriptional regulator	
+BMJ37_RS05735	1119011	1120043	+	scyllo-inositol 2-dehydrogenase	
+BMJ37_RS05740	1120088	1120583	-	DinB family protein	
+BMJ37_RS05750	1120746	1121373	-	pentapeptide repeat-containing protein	
+BMJ37_RS05755	1121596	1122037	-	GNAT family N-acetyltransferase	
+BMJ37_RS05760	1122119	1123961	-	bifunctional homocysteine S-methyltransferase/methylenetetrahydrofolate reductase	
+BMJ37_RS05765	1124272	1124764	-	YajQ family cyclic di-GMP-binding protein	
+
+
+Significant hits: 
+
+
+Details:

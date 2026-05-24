@@ -1,0 +1,73 @@
+ClusterBlast scores for NZ_CP018133.1
+
+Table of genes, locations, strands and annotations of query cluster:
+BMJ37_RS09545	1925731	1926367	+	bifunctional 2-keto-4-hydroxyglutarate aldolase/2-keto-3-deoxy-6-phosphogluconate aldolase	
+BMJ37_RS09550	1926368	1927445	+	mannonate dehydratase	
+BMJ37_RS09555	1927441	1928278	+	SDR family oxidoreductase	
+BMJ37_RS09560	1928361	1929363	+	substrate-binding domain-containing protein	
+BMJ37_RS09565	1929439	1930711	+	MFS transporter	
+BMJ37_RS09570	1930829	1931645	+	hypothetical protein	
+BMJ37_RS09575	1931641	1932250	+	DUF4166 domain-containing protein	
+BMJ37_RS09580	1932243	1933881	+	YndJ family protein	
+BMJ37_RS09585	1934034	1936200	+	DUF1430 domain-containing protein	
+BMJ37_RS09590	1936196	1936817	+	ATP-binding cassette domain-containing protein	
+BMJ37_RS09595	1936830	1937040	+	bacteriocin-like WGxF protein	
+BMJ37_RS09600	1937344	1937611	+	hypothetical protein	
+BMJ37_RS09605	1938022	1939522	-	cellulase family glycosylhydrolase	
+BMJ37_RS09610	1939965	1940277	+	magnetosome magnetite crystal formation protein family	
+BMJ37_RS09615	1940327	1941728	-	sensor histidine kinase	
+BMJ37_RS09620	1941730	1942438	-	response regulator transcription factor	
+BMJ37_RS09625	1942581	1943853	-	glucuronoarabinoxylan endo-1,4-beta-xylanase XynC	
+BMJ37_RS09630	1943914	1945450	-	glycoside hydrolase family 43 protein	
+BMJ37_RS09635	1945623	1953483	-	bacillomycin D non-ribosomal peptide synthetase BamC	
+BMJ37_RS09640	1953566	1969658	-	bacillomycin D non-ribosomal peptide synthetase BamB	
+BMJ37_RS09645	1969702	1981651	-	bacillomycin D hybrid PKS/NRPS BamA	
+BMJ37_RS09650	1981670	1982873	-	bacillomycin D biosynthesis malonyl-CoA transacylase BamD	
+BMJ37_RS09655	1983431	1984217	-	3-hydroxybutyrate dehydrogenase	
+BMJ37_RS09660	1984229	1984892	-	CoA transferase subunit B	
+BMJ37_RS09665	1984909	1985611	-	CoA transferase subunit A	
+BMJ37_RS09670	1985635	1987081	-	GntP family permease	
+BMJ37_RS09675	1987383	1988580	-	cytochrome P450	
+BMJ37_RS09680	1988581	1989601	-	biotin synthase BioB	
+BMJ37_RS09685	1989603	1990305	-	dethiobiotin synthase	
+BMJ37_RS09690	1990301	1991462	-	8-amino-7-oxononanoate synthase	
+BMJ37_RS09695	1991451	1992798	-	adenosylmethionine--8-amino-7-oxononanoate transaminase	
+BMJ37_RS09700	1992797	1993565	-	6-carboxyhexanoate--CoA ligase	
+BMJ37_RS09705	1993842	1994250	+	GtrA family protein	
+BMJ37_RS09710	1994256	1995150	+	UTP--glucose-1-phosphate uridylyltransferase GalU	
+BMJ37_RS09715	1995224	1995815	+	undecaprenyl phosphate transporter UptA	
+BMJ37_RS09720	1995869	1997399	-	acyl-CoA carboxylase subunit beta	
+BMJ37_RS09725	1997416	1998196	-	enoyl-CoA hydratase	
+BMJ37_RS09730	1998209	1999109	-	hydroxymethylglutaryl-CoA lyase	
+BMJ37_RS09735	1999124	1999337	-	acetyl-CoA carboxylase biotin carboxyl carrier protein subunit	
+BMJ37_RS09740	1999333	2000683	-	acetyl-CoA carboxylase biotin carboxylase subunit	
+BMJ37_RS09745	2000704	2002345	-	AMP-binding protein	
+BMJ37_RS09750	2002389	2003532	-	acyl-CoA dehydrogenase family protein	
+BMJ37_RS09755	2003672	2005211	-	glycoside hydrolase family 10-like protein	
+BMJ37_RS09760	2005331	2005712	-	DUF1360 domain-containing protein	
+BMJ37_RS09765	2005786	2009590	-	non-ribosomal peptide synthetase	
+BMJ37_RS09770	2009608	2020384	-	non-ribosomal peptide synthetase	
+BMJ37_RS09775	2020409	2028058	-	amino acid adenylation domain-containing protein	
+BMJ37_RS09780	2028073	2035771	-	non-ribosomal peptide synthetase	
+BMJ37_RS09785	2035796	2043455	-	non-ribosomal peptide synthetase	
+BMJ37_RS09790	2043934	2045410	-	D-alanyl-D-alanine carboxypeptidase/D-alanyl-D-alanine endopeptidase	
+BMJ37_RS09795	2045428	2046397	-	aldose 1-epimerase	
+BMJ37_RS09800	2046511	2047900	-	MATE family efflux transporter	
+BMJ37_RS09805	2048128	2048671	+	IseA DL-endopeptidase inhibitor family protein	
+BMJ37_RS09815	2048931	2049477	-	site-specific integrase	
+BMJ37_RS09820	2049791	2050022	-	excisionase family DNA-binding protein	
+BMJ37_RS09825	2050265	2052041	+	gamma-glutamyltransferase	
+BMJ37_RS09830	2052087	2053263	-	MFS transporter	
+BMJ37_RS09835	2053405	2053708	-	ArsR/SmtB family transcription factor	
+BMJ37_RS09840	2053739	2053985	-	His/Gly/Thr/Pro-type tRNA ligase C-terminal domain-containing protein	
+BMJ37_RS09845	2054036	2054903	-	LysR family transcriptional regulator	
+BMJ37_RS09850	2055021	2056002	+	zinc-binding dehydrogenase	
+BMJ37_RS09855	2056029	2056740	-	hypothetical protein	
+BMJ37_RS09860	2056858	2058340	-	glutamate synthase small subunit	
+BMJ37_RS09865	2058356	2062916	-	glutamate synthase large subunit	
+
+
+Significant hits: 
+
+
+Details:

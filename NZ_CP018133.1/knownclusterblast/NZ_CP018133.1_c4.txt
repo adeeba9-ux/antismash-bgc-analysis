@@ -1,0 +1,80 @@
+ClusterBlast scores for NZ_CP018133.1
+
+Table of genes, locations, strands and annotations of query cluster:
+BMJ37_RS05025	982010	982445	-	nitric oxide-sensing transcriptional repressor NsrR	
+BMJ37_RS05030	982576	984091	-	mechanosensitive ion channel	
+BMJ37_RS05035	984260	985667	+	SpoVR family protein	
+BMJ37_RS05040	985704	987084	-	alkaline phosphatase	
+BMJ37_RS05045	987542	988367	+	C40 family peptidase	
+BMJ37_RS05050	988435	989311	-	transcriptional regulator CitR	
+BMJ37_RS05055	989420	990524	+	citrate synthase/methylcitrate synthase	
+BMJ37_RS05060	990603	991473	+	SDR family oxidoreductase	
+BMJ37_RS05065	991807	993211	+	branched-chain amino acid transporter BcaP	
+BMJ37_RS05070	993325	994681	+	sodium-dependent transporter	
+BMJ37_RS05075	994717	995008	-	anti-sigma-M factor	
+BMJ37_RS05080	994995	996072	-	anti-sigma factor	
+BMJ37_RS05085	996061	996553	-	RNA polymerase sigma factor SigM	
+BMJ37_RS05090	996793	997393	+	lysophospholipid acyltransferase family protein	
+BMJ37_RS05095	997438	998773	-	hemolysin family protein	
+BMJ37_RS05100	998834	999260	-	Cu(I)-responsive transcriptional regulator	
+BMJ37_RS05105	999439	1000624	+	pyridoxal phosphate-dependent aminotransferase	
+BMJ37_RS05110	1000656	1001901	+	beta-ketoacyl synthase N-terminal-like domain-containing protein	
+BMJ37_RS05115	1002131	1003520	+	hemolysin family protein	
+BMJ37_RS05120	1003533	1003893	-	fluoride efflux transporter CrcB	
+BMJ37_RS05125	1003889	1004285	-	fluoride efflux transporter FluC	
+BMJ37_RS05130	1004286	1005003	-	glycerophosphodiester phosphodiesterase	
+BMJ37_RS05135	1005172	1005277	+	YhdX family protein	
+BMJ37_RS05140	1005437	1006553	+	mechanosensitive ion channel family protein	
+BMJ37_RS05145	1006616	1007348	+	NAD-dependent protein deacylase	
+BMJ37_RS05150	1007380	1008229	-	polysaccharide deacetylase family protein	
+BMJ37_RS05155	1008485	1009337	+	D-amino-acid transaminase	
+BMJ37_RS05160	1009379	1009964	-	TetR/AcrR family transcriptional regulator	
+BMJ37_RS05165	1010072	1010624	+	hypothetical protein	
+BMJ37_RS05170	1010662	1011163	-	universal stress protein	
+BMJ37_RS05175	1011581	1013339	+	multidrug ABC transporter ATP-binding protein BmrC	
+BMJ37_RS05180	1013335	1015357	+	multidrug resistance ABC transporter ATP-binding protein/permease BmrD	
+BMJ37_RS05185	1015396	1016017	-	NAD(P)-dependent oxidoreductase	
+BMJ37_RS20205	1016045	1016171	-	hypothetical protein	
+BMJ37_RS05195	1016272	1016479	-	alpha/beta-type small acid-soluble spore protein	
+BMJ37_RS05205	1016703	1016919	-	YheE family protein	
+BMJ37_RS05210	1017001	1018360	-	YheC/YheD family endospore coat-associated protein	
+BMJ37_RS05215	1018349	1019441	-	YheC/YheD family endospore coat-associated protein	
+BMJ37_RS05220	1019679	1020813	+	DUF445 domain-containing protein	
+BMJ37_RS05225	1020898	1021249	+	YlbF/YmcA family competence regulator	
+
+
+Significant hits: 
+1. BGC0000693.5	butirosin A/butirosin B
+2. BGC0002122.2	gramicidin S
+
+
+Details:
+
+>>
+1. BGC0000693.5
+Source: butirosin A/butirosin B
+Type: saccharide
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1038.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS05175	BAE07080.1	54	640	98.11965811965811	9.99e-227
+BMJ37_RS05180	BAE07081.1	47	398	68.20208023774146	2.37e-132
+
+
+
+>>
+2. BGC0002122.2
+Source: gramicidin S
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 496.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS05160	AF333_17695	70	273	100.0	4.33e-94
+BMJ37_RS05165	AF333_17700	57	223	97.26775956284153	4.31e-75
+

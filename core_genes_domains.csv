@@ -1,0 +1,363 @@
+Region,Locus Tag,Gene,Product,Domain,Domain Subtype,Domain ID,HMMER Score,E-value,Substrate (A-domain),Start (bp),End (bp)
+1,BMJ37_RS01940,srfAA,surfactin non-ribosomal peptide synthetase SrfAA,Condensation,Condensation_Starter,nrpspksdomains_BMJ37_RS01940_Condensation_Starter.1,289.4,1.10E-88,—,368338,369232
+1,BMJ37_RS01940,srfAA,surfactin non-ribosomal peptide synthetase SrfAA,AMP-binding,,nrpspksdomains_BMJ37_RS01940_AMP-binding.1,369.6,5.20E-113,Glu (score=1.00),369721,370927
+1,BMJ37_RS01940,srfAA,surfactin non-ribosomal peptide synthetase SrfAA,PCP,,nrpspksdomains_BMJ37_RS01940_PCP.1,79.8,4.10E-25,—,371254,371461
+1,BMJ37_RS01940,srfAA,surfactin non-ribosomal peptide synthetase SrfAA,Condensation,Condensation_LCL,nrpspksdomains_BMJ37_RS01940_Condensation_LCL.1,342.0,8.00E-105,—,371506,372364
+1,BMJ37_RS01940,srfAA,surfactin non-ribosomal peptide synthetase SrfAA,AMP-binding,,nrpspksdomains_BMJ37_RS01940_AMP-binding.2,345.8,9.20E-106,Leu (score=1.00),372859,374050
+1,BMJ37_RS01940,srfAA,surfactin non-ribosomal peptide synthetase SrfAA,PCP,,nrpspksdomains_BMJ37_RS01940_PCP.2,93.9,1.60E-29,—,374371,374575
+1,BMJ37_RS01940,srfAA,surfactin non-ribosomal peptide synthetase SrfAA,Condensation,Condensation_LCL,nrpspksdomains_BMJ37_RS01940_Condensation_LCL.2,343.1,3.80E-105,—,374620,375478
+1,BMJ37_RS01940,srfAA,surfactin non-ribosomal peptide synthetase SrfAA,AMP-binding,,nrpspksdomains_BMJ37_RS01940_AMP-binding.3,338.4,1.60E-103,Leu (score=1.00),375976,377143
+1,BMJ37_RS01940,srfAA,surfactin non-ribosomal peptide synthetase SrfAA,PCP,,nrpspksdomains_BMJ37_RS01940_PCP.3,83.8,2.30E-26,—,377458,377662
+1,BMJ37_RS01940,srfAA,surfactin non-ribosomal peptide synthetase SrfAA,Epimerization,,nrpspksdomains_BMJ37_RS01940_Epimerization.1,555.2,6.30E-169,—,377692,378589
+1,BMJ37_RS01940,srfAA,surfactin non-ribosomal peptide synthetase SrfAA,TIGR01720,,nrpspksdomains_BMJ37_RS01940_TIGR01720.1,169.5,1.50E-52,—,378604,379066
+1,BMJ37_RS20115,srfAB,surfactin non-ribosomal peptide synthetase SrfAB,NRPS-COM_Nterm,,nrpspksdomains_BMJ37_RS20115_NRPS-COM_Nterm.1,45.5,9.60E-15,—,379102,379189
+1,BMJ37_RS20115,srfAB,surfactin non-ribosomal peptide synthetase SrfAB,Condensation,Condensation_DCL,nrpspksdomains_BMJ37_RS20115_Condensation_DCL.1,364.5,1.20E-111,—,379120,380020
+1,BMJ37_RS20115,srfAB,surfactin non-ribosomal peptide synthetase SrfAB,AMP-binding,,nrpspksdomains_BMJ37_RS20115_AMP-binding.1,363.4,4.20E-111,Val (score=1.00),380512,381694
+1,BMJ37_RS20115,srfAB,surfactin non-ribosomal peptide synthetase SrfAB,PCP,,nrpspksdomains_BMJ37_RS20115_PCP.1,72.5,7.80E-23,—,382012,382216
+1,BMJ37_RS20115,srfAB,surfactin non-ribosomal peptide synthetase SrfAB,Condensation,Condensation_LCL,nrpspksdomains_BMJ37_RS20115_Condensation_LCL.1,337.7,1.70E-103,—,382261,383113
+1,BMJ37_RS20115,srfAB,surfactin non-ribosomal peptide synthetase SrfAB,AMP-binding,,nrpspksdomains_BMJ37_RS20115_AMP-binding.2,378.4,1.20E-115,Asp (score=1.00),383608,384814
+1,BMJ37_RS20115,srfAB,surfactin non-ribosomal peptide synthetase SrfAB,PCP,,nrpspksdomains_BMJ37_RS20115_PCP.2,72.1,1.00E-22,—,385132,385339
+1,BMJ37_RS20115,srfAB,surfactin non-ribosomal peptide synthetase SrfAB,Condensation,Condensation_LCL,nrpspksdomains_BMJ37_RS20115_Condensation_LCL.2,339.3,5.30E-104,—,385384,386248
+1,BMJ37_RS20115,srfAB,surfactin non-ribosomal peptide synthetase SrfAB,AMP-binding,,nrpspksdomains_BMJ37_RS20115_AMP-binding.3,334.6,2.20E-102,Leu (score=1.00),386743,387910
+1,BMJ37_RS20115,srfAB,surfactin non-ribosomal peptide synthetase SrfAB,PCP,,nrpspksdomains_BMJ37_RS20115_PCP.3,83.8,2.30E-26,—,388225,388429
+1,BMJ37_RS20115,srfAB,surfactin non-ribosomal peptide synthetase SrfAB,Epimerization,,nrpspksdomains_BMJ37_RS20115_Epimerization.1,540.2,2.10E-164,—,388459,389368
+1,BMJ37_RS20115,srfAB,surfactin non-ribosomal peptide synthetase SrfAB,TIGR01720,,nrpspksdomains_BMJ37_RS20115_TIGR01720.1,171.1,4.80E-53,—,389383,389830
+1,BMJ37_RS01950,srfAC,surfactin non-ribosomal peptide synthetase SrfAC,NRPS-COM_Nterm,,nrpspksdomains_BMJ37_RS01950_NRPS-COM_Nterm.1,54.5,1.60E-17,—,389897,389993
+1,BMJ37_RS01950,srfAC,surfactin non-ribosomal peptide synthetase SrfAC,Condensation,Condensation_DCL,nrpspksdomains_BMJ37_RS01950_Condensation_DCL.1,390.1,2.10E-119,—,389924,390821
+1,BMJ37_RS01950,srfAC,surfactin non-ribosomal peptide synthetase SrfAC,AMP-binding,,nrpspksdomains_BMJ37_RS01950_AMP-binding.1,369.9,4.50E-113,Leu (score=1.00),391304,392498
+1,BMJ37_RS01950,srfAC,surfactin non-ribosomal peptide synthetase SrfAC,PCP,,nrpspksdomains_BMJ37_RS01950_PCP.1,73.9,2.80E-23,—,392816,393020
+1,BMJ37_RS01950,srfAC,surfactin non-ribosomal peptide synthetase SrfAC,Thioesterase,,nrpspksdomains_BMJ37_RS01950_Thioesterase.1,119.1,1.30E-36,—,393074,393659
+1,BMJ37_RS01955,srfAD,surfactin biosynthesis thioesterase SrfAD,Thioesterase,,nrpspksdomains_BMJ37_RS01955_Thioesterase.1,178.8,7.40E-55,—,393795,394458
+1,BMJ37_RS01960,,aminotransferase class I/II-fold pyridoxal phosphate-dependent enzyme,Aminotran_1_2,,nrpspksdomains_BMJ37_RS01960_Aminotran_1_2.1,96.0,8.20E-30,—,394828,395866
+1,BMJ37_RS01965,,4'-phosphopantetheinyl transferase family protein,ACPS,,nrpspksdomains_BMJ37_RS01965_ACPS.1,77.8,2.30E-24,—,396128,396317
+2,BMJ37_RS03510,,pyridoxal phosphate-dependent aminotransferase,Aminotran_1_2,,nrpspksdomains_BMJ37_RS03510_Aminotran_1_2.1,226.3,2.10E-69,—,678078,679146
+3,BMJ37_RS03910,,"GDP-mannose 4,6-dehydratase",NAD_binding_4,,nrpspksdomains_BMJ37_RS03910_NAD_binding_4.1,51.6,2.30E-16,—,761028,761634
+4,BMJ37_RS05060,,SDR family oxidoreductase,PKS_KR,,nrpspksdomains_BMJ37_RS05060_PKS_KR.1,29.5,2.10E-09,—,990741,991194
+4,BMJ37_RS05105,,pyridoxal phosphate-dependent aminotransferase,Aminotran_1_2,,nrpspksdomains_BMJ37_RS05105_Aminotran_1_2.1,182.2,5.30E-56,—,999550,1000576
+4,BMJ37_RS05110,,beta-ketoacyl synthase N-terminal-like domain-containing protein,PKS_KS,Enediyne-KS,nrpspksdomains_BMJ37_RS05110_PKS_KS.1,148.1,1.20E-45,—,1000902,1001880
+4,BMJ37_RS05155,dat,D-amino-acid transaminase,Aminotran_4,,nrpspksdomains_BMJ37_RS05155_Aminotran_4.1,133.1,4.40E-41,—,1008611,1009298
+6,BMJ37_RS07615,fabD,ACP S-malonyltransferase,PKS_AT,,nrpspksdomains_BMJ37_RS07615_PKS_AT.1,199.4,2.90E-61,—,1456560,1457394
+6,BMJ37_RS07620,,SDR family NAD(P)-dependent oxidoreductase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS07620_PKS_KS.1,560.0,1.10E-170,—,1458906,1460175
+6,BMJ37_RS07620,,SDR family NAD(P)-dependent oxidoreductase,PKS_KR,,nrpspksdomains_BMJ37_RS07620_PKS_KR.1,172.9,2.10E-53,—,1462377,1462932
+6,BMJ37_RS07620,,SDR family NAD(P)-dependent oxidoreductase,PKS_PP,,nrpspksdomains_BMJ37_RS07620_PKS_PP.1,38.2,4.20E-12,—,1463214,1463394
+6,BMJ37_RS07620,,SDR family NAD(P)-dependent oxidoreductase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS07620_PKS_KS.2,554.1,7.30E-169,—,1463523,1464828
+6,BMJ37_RS07620,,SDR family NAD(P)-dependent oxidoreductase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS07620_Trans-AT_docking.1,100.1,5.10E-31,—,1464870,1465341
+6,BMJ37_RS07620,,SDR family NAD(P)-dependent oxidoreductase,PKS_DH2,,nrpspksdomains_BMJ37_RS07620_PKS_DH2.1,129.2,5.30E-40,—,1465434,1466076
+6,BMJ37_RS07620,,SDR family NAD(P)-dependent oxidoreductase,PKS_KR,,nrpspksdomains_BMJ37_RS07620_PKS_KR.2,197.0,8.80E-61,—,1466937,1467480
+6,BMJ37_RS07620,,SDR family NAD(P)-dependent oxidoreductase,PP-binding,,nrpspksdomains_BMJ37_RS07620_PP-binding.1,40.4,8.50E-13,—,1467735,1467933
+6,BMJ37_RS07620,,SDR family NAD(P)-dependent oxidoreductase,PP-binding,,nrpspksdomains_BMJ37_RS07620_PP-binding.2,54.1,4.70E-17,—,1468026,1468221
+6,BMJ37_RS07620,,SDR family NAD(P)-dependent oxidoreductase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS07620_PKS_KS.3,556.7,1.10E-169,—,1468377,1469685
+6,BMJ37_RS07620,,SDR family NAD(P)-dependent oxidoreductase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS07620_Trans-AT_docking.2,103.3,5.20E-32,—,1469727,1470165
+6,BMJ37_RS07620,,SDR family NAD(P)-dependent oxidoreductase,PKS_DH2,,nrpspksdomains_BMJ37_RS07620_PKS_DH2.2,130.9,1.50E-40,—,1470273,1470900
+6,BMJ37_RS07625,,type I polyketide synthase,PKS_KR,,nrpspksdomains_BMJ37_RS07625_PKS_KR.1,170.3,1.30E-52,—,1471970,1472507
+6,BMJ37_RS07625,,type I polyketide synthase,PP-binding,,nrpspksdomains_BMJ37_RS07625_PP-binding.1,49.3,1.50E-15,—,1472771,1472966
+6,BMJ37_RS07625,,type I polyketide synthase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS07625_PKS_KS.1,563.6,9.70E-172,—,1473116,1474388
+6,BMJ37_RS07625,,type I polyketide synthase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS07625_Trans-AT_docking.1,146.0,3.60E-45,—,1474433,1474880
+6,BMJ37_RS07625,,type I polyketide synthase,PKS_DH2,,nrpspksdomains_BMJ37_RS07625_PKS_DH2.1,132.3,5.80E-41,—,1475000,1475654
+6,BMJ37_RS07630,,type I polyketide synthase,PKS_KR,,nrpspksdomains_BMJ37_RS07630_PKS_KR.1,166.5,2.00E-51,—,1476781,1477324
+6,BMJ37_RS07630,,type I polyketide synthase,PP-binding,,nrpspksdomains_BMJ37_RS07630_PP-binding.1,43.3,1.10E-13,—,1477588,1477780
+6,BMJ37_RS07630,,type I polyketide synthase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS07630_PKS_KS.1,564.4,5.30E-172,—,1477954,1479205
+6,BMJ37_RS07630,,type I polyketide synthase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS07630_Trans-AT_docking.1,113.9,2.90E-35,—,1479253,1479682
+6,BMJ37_RS07630,,type I polyketide synthase,PKS_DH2,,nrpspksdomains_BMJ37_RS07630_PKS_DH2.1,22.4,2.30E-07,—,1479829,1480339
+6,BMJ37_RS07630,,type I polyketide synthase,PKS_KR,,nrpspksdomains_BMJ37_RS07630_PKS_KR.2,176.6,1.60E-54,—,1481203,1481755
+6,BMJ37_RS07630,,type I polyketide synthase,PP-binding,,nrpspksdomains_BMJ37_RS07630_PP-binding.2,50.4,6.50E-16,—,1482016,1482214
+6,BMJ37_RS07630,,type I polyketide synthase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS07630_PKS_KS.2,558.1,4.50E-170,—,1482391,1483687
+6,BMJ37_RS07630,,type I polyketide synthase,PP-binding,,nrpspksdomains_BMJ37_RS07630_PP-binding.3,45.5,2.20E-14,—,1483855,1484056
+6,BMJ37_RS07630,,type I polyketide synthase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS07630_Trans-AT_docking.2,98.4,1.70E-30,—,1484116,1484488
+6,BMJ37_RS07635,,SDR family NAD(P)-dependent oxidoreductase,PKS_KR,,nrpspksdomains_BMJ37_RS07635_PKS_KR.1,187.6,6.50E-58,—,1485476,1486016
+6,BMJ37_RS07635,,SDR family NAD(P)-dependent oxidoreductase,PP-binding,,nrpspksdomains_BMJ37_RS07635_PP-binding.1,45.7,1.90E-14,—,1486277,1486469
+6,BMJ37_RS07635,,SDR family NAD(P)-dependent oxidoreductase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS07635_PKS_KS.1,579.9,1.10E-176,—,1486604,1487864
+6,BMJ37_RS07635,,SDR family NAD(P)-dependent oxidoreductase,PKS_DHt,,nrpspksdomains_BMJ37_RS07635_PKS_DHt.1,272.5,1.20E-83,—,1487948,1488845
+6,BMJ37_RS07635,,SDR family NAD(P)-dependent oxidoreductase,PKS_KR,,nrpspksdomains_BMJ37_RS07635_PKS_KR.2,152.0,5.50E-47,—,1489058,1489661
+6,BMJ37_RS07635,,SDR family NAD(P)-dependent oxidoreductase,PP-binding,,nrpspksdomains_BMJ37_RS07635_PP-binding.2,54.5,3.40E-17,—,1489916,1490111
+6,BMJ37_RS07635,,SDR family NAD(P)-dependent oxidoreductase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS07635_PKS_KS.2,535.1,4.20E-163,—,1490258,1491509
+6,BMJ37_RS07640,,type I polyketide synthase,PKS_DH2,,nrpspksdomains_BMJ37_RS07640_PKS_DH2.1,72.5,1.10E-22,—,1491730,1492420
+6,BMJ37_RS07640,,type I polyketide synthase,PP-binding,,nrpspksdomains_BMJ37_RS07640_PP-binding.1,45.5,2.10E-14,—,1492660,1492855
+6,BMJ37_RS07640,,type I polyketide synthase,ACP,,nrpspksdomains_BMJ37_RS07640_ACP.1,49.4,1.30E-15,—,1492978,1493170
+6,BMJ37_RS07640,,type I polyketide synthase,PKS_KR,,nrpspksdomains_BMJ37_RS07640_PKS_KR.1,172.6,2.60E-53,—,1493947,1494502
+6,BMJ37_RS07640,,type I polyketide synthase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS07640_PKS_KS.1,551.8,3.70E-168,—,1494742,1496005
+6,BMJ37_RS07640,,type I polyketide synthase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS07640_Trans-AT_docking.1,104.4,2.40E-32,—,1496041,1496473
+6,BMJ37_RS07645,,SDR family NAD(P)-dependent oxidoreductase,PKS_KR,,nrpspksdomains_BMJ37_RS07645_PKS_KR.1,165.2,4.80E-51,—,1498224,1498764
+6,BMJ37_RS07645,,SDR family NAD(P)-dependent oxidoreductase,PP-binding,,nrpspksdomains_BMJ37_RS07645_PP-binding.1,39.0,2.40E-12,—,1499022,1499214
+6,BMJ37_RS07645,,SDR family NAD(P)-dependent oxidoreductase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS07645_PKS_KS.1,542.7,2.00E-165,—,1499388,1500651
+6,BMJ37_RS07645,,SDR family NAD(P)-dependent oxidoreductase,PP-binding,,nrpspksdomains_BMJ37_RS07645_PP-binding.2,25.6,3.60E-08,—,1500834,1501026
+6,BMJ37_RS07645,,SDR family NAD(P)-dependent oxidoreductase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS07645_Trans-AT_docking.1,108.3,1.50E-33,—,1501068,1501479
+6,BMJ37_RS07645,,SDR family NAD(P)-dependent oxidoreductase,PKS_KR,,nrpspksdomains_BMJ37_RS07645_PKS_KR.2,143.8,1.80E-44,—,1502217,1502817
+6,BMJ37_RS07645,,SDR family NAD(P)-dependent oxidoreductase,PP-binding,,nrpspksdomains_BMJ37_RS07645_PP-binding.3,57.1,5.40E-18,—,1503069,1503267
+6,BMJ37_RS07645,,SDR family NAD(P)-dependent oxidoreductase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS07645_PKS_KS.2,522.7,2.50E-159,—,1503390,1504632
+6,BMJ37_RS07650,,alpha/beta fold hydrolase,PKS_DH2,,nrpspksdomains_BMJ37_RS07650_PKS_DH2.1,67.6,3.40E-21,—,1504856,1505522
+6,BMJ37_RS07650,,alpha/beta fold hydrolase,ACP,,nrpspksdomains_BMJ37_RS07650_ACP.1,47.3,6.10E-15,—,1505738,1505936
+6,BMJ37_RS07650,,alpha/beta fold hydrolase,ACP,,nrpspksdomains_BMJ37_RS07650_ACP.2,46.4,1.20E-14,—,1506017,1506215
+6,BMJ37_RS07650,,alpha/beta fold hydrolase,PKS_KR,,nrpspksdomains_BMJ37_RS07650_PKS_KR.1,160.7,1.20E-49,—,1506962,1507517
+6,BMJ37_RS07650,,alpha/beta fold hydrolase,Abhydrolase_1,,nrpspksdomains_BMJ37_RS07650_Abhydrolase_1.1,46.9,8.60E-15,—,1508000,1508396
+6,BMJ37_RS07695,,aminotransferase class I/II-fold pyridoxal phosphate-dependent enzyme,Aminotran_1_2,,nrpspksdomains_BMJ37_RS07695_Aminotran_1_2.1,32.2,2.00E-10,—,1517843,1518251
+7,BMJ37_RS08875,tdh,L-threonine 3-dehydrogenase,PKS_ER,,nrpspksdomains_BMJ37_RS08875_PKS_ER.1,74.0,3.90E-23,—,1752520,1753483
+7,BMJ37_RS08880,,glycine C-acetyltransferase,Aminotran_1_2,,nrpspksdomains_BMJ37_RS08880_Aminotran_1_2.1,235.3,3.90E-72,—,1753624,1754650
+7,BMJ37_RS08965,fabD,ACP S-malonyltransferase,PKS_AT,,nrpspksdomains_BMJ37_RS08965_PKS_AT.1,190.1,1.90E-58,—,1769708,1770551
+7,BMJ37_RS08970,,acyltransferase domain-containing protein,PKS_AT,,nrpspksdomains_BMJ37_RS08970_PKS_AT.1,223.6,1.20E-68,—,1770723,1771581
+7,BMJ37_RS08975,fabD,ACP S-malonyltransferase,PKS_AT,,nrpspksdomains_BMJ37_RS08975_PKS_AT.1,193.5,1.80E-59,—,1771690,1772524
+7,BMJ37_RS08980,,acyl carrier protein,PP-binding,,nrpspksdomains_BMJ37_RS08980_PP-binding.1,34.7,5.30E-11,—,1774014,1774203
+7,BMJ37_RS08990,,enoyl-CoA hydratase/isomerase,ECH,,nrpspksdomains_BMJ37_RS08990_ECH.1,187.3,9.90E-58,—,1775564,1776281
+7,BMJ37_RS08995,,polyketide synthase,ECH,,nrpspksdomains_BMJ37_RS08995_ECH.1,201.4,4.70E-62,—,1776353,1777064
+7,BMJ37_RS09000,,non-ribosomal peptide synthetase,CAL_domain,,nrpspksdomains_BMJ37_RS09000_CAL_domain.1,251.2,3.90E-77,—,1777337,1778543
+7,BMJ37_RS09000,,non-ribosomal peptide synthetase,PP-binding,,nrpspksdomains_BMJ37_RS09000_PP-binding.1,48.6,2.30E-15,—,1778891,1779071
+7,BMJ37_RS09000,,non-ribosomal peptide synthetase,Condensation,Condensation_LCL,nrpspksdomains_BMJ37_RS09000_Condensation_LCL.1,211.4,5.00E-65,—,1779158,1780037
+7,BMJ37_RS09000,,non-ribosomal peptide synthetase,AMP-binding,,nrpspksdomains_BMJ37_RS09000_AMP-binding.1,370.7,2.50E-113,Gly (score=1.00),1780550,1781735
+7,BMJ37_RS09000,,non-ribosomal peptide synthetase,PCP,,nrpspksdomains_BMJ37_RS09000_PCP.1,62.2,1.20E-19,—,1782065,1782269
+7,BMJ37_RS09000,,non-ribosomal peptide synthetase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS09000_PKS_KS.1,460.2,2.20E-140,—,1782371,1783649
+7,BMJ37_RS09000,,non-ribosomal peptide synthetase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS09000_Trans-AT_docking.1,182.5,2.20E-56,—,1783682,1784132
+7,BMJ37_RS09000,,non-ribosomal peptide synthetase,PKS_DH2,,nrpspksdomains_BMJ37_RS09000_PKS_DH2.1,190.9,7.20E-59,—,1784243,1784918
+7,BMJ37_RS09000,,non-ribosomal peptide synthetase,PKS_KR,,nrpspksdomains_BMJ37_RS09000_PKS_KR.1,178.6,3.80E-55,—,1785599,1786157
+7,BMJ37_RS09000,,non-ribosomal peptide synthetase,PP-binding,,nrpspksdomains_BMJ37_RS09000_PP-binding.2,60.0,6.40E-19,—,1786409,1786604
+7,BMJ37_RS09000,,non-ribosomal peptide synthetase,PP-binding,,nrpspksdomains_BMJ37_RS09000_PP-binding.3,56.5,8.10E-18,—,1786685,1786883
+7,BMJ37_RS09000,,non-ribosomal peptide synthetase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS09000_PKS_KS.2,556.2,1.70E-169,—,1787039,1788350
+7,BMJ37_RS09000,,non-ribosomal peptide synthetase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS09000_Trans-AT_docking.2,179.9,1.30E-55,—,1788392,1788857
+7,BMJ37_RS09000,,non-ribosomal peptide synthetase,PKS_KR,,nrpspksdomains_BMJ37_RS09000_PKS_KR.2,166.1,2.70E-51,—,1789499,1790093
+7,BMJ37_RS09000,,non-ribosomal peptide synthetase,PP-binding,,nrpspksdomains_BMJ37_RS09000_PP-binding.4,53.4,7.50E-17,—,1790366,1790567
+7,BMJ37_RS09000,,non-ribosomal peptide synthetase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS09000_PKS_KS.3,395.3,1.10E-120,—,1790711,1791917
+7,BMJ37_RS09005,,type I polyketide synthase,PKS_DH2,,nrpspksdomains_BMJ37_RS09005_PKS_DH2.1,49.8,9.40E-16,—,1792104,1792674
+7,BMJ37_RS09005,,type I polyketide synthase,PP-binding,,nrpspksdomains_BMJ37_RS09005_PP-binding.1,39.4,1.80E-12,—,1793004,1793202
+7,BMJ37_RS09005,,type I polyketide synthase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS09005_PKS_KS.1,557.1,9.20E-170,—,1793310,1794621
+7,BMJ37_RS09005,,type I polyketide synthase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS09005_Trans-AT_docking.1,141.0,1.30E-43,—,1794672,1795098
+7,BMJ37_RS09005,,type I polyketide synthase,PKS_DH2,,nrpspksdomains_BMJ37_RS09005_PKS_DH2.2,220.7,5.60E-68,—,1795206,1795869
+7,BMJ37_RS09005,,type I polyketide synthase,PKS_KR,,nrpspksdomains_BMJ37_RS09005_PKS_KR.1,165.0,5.80E-51,—,1796535,1797093
+7,BMJ37_RS09005,,type I polyketide synthase,PP-binding,,nrpspksdomains_BMJ37_RS09005_PP-binding.2,50.0,8.90E-16,—,1797363,1797555
+7,BMJ37_RS09005,,type I polyketide synthase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS09005_PKS_KS.2,577.7,5.00E-176,—,1797747,1799061
+7,BMJ37_RS09005,,type I polyketide synthase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS09005_Trans-AT_docking.2,193.9,6.40E-60,—,1799103,1799568
+7,BMJ37_RS09005,,type I polyketide synthase,ACP_beta,,nrpspksdomains_BMJ37_RS09005_ACP_beta.1,97.0,1.30E-30,—,1799790,1799988
+7,BMJ37_RS09005,,type I polyketide synthase,ACP_beta,,nrpspksdomains_BMJ37_RS09005_ACP_beta.2,92.8,2.60E-29,—,1800195,1800393
+7,BMJ37_RS09005,,type I polyketide synthase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS09005_PKS_KS.3,558.1,4.30E-170,—,1800573,1801833
+7,BMJ37_RS09005,,type I polyketide synthase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS09005_Trans-AT_docking.3,172.4,2.80E-53,—,1801872,1802322
+7,BMJ37_RS09005,,type I polyketide synthase,PKS_KR,,nrpspksdomains_BMJ37_RS09005_PKS_KR.2,158.3,6.50E-49,—,1802979,1803561
+7,BMJ37_RS09005,,type I polyketide synthase,PP-binding,,nrpspksdomains_BMJ37_RS09005_PP-binding.3,61.2,2.80E-19,—,1803816,1804014
+7,BMJ37_RS09005,,type I polyketide synthase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS09005_PKS_KS.4,394.0,2.80E-120,—,1804131,1805337
+7,BMJ37_RS09010,,type I polyketide synthase,PKS_DH2,,nrpspksdomains_BMJ37_RS09010_PKS_DH2.1,45.4,2.10E-14,—,1805537,1806080
+7,BMJ37_RS09010,,type I polyketide synthase,PP-binding,,nrpspksdomains_BMJ37_RS09010_PP-binding.1,41.8,3.10E-13,—,1806371,1806566
+7,BMJ37_RS09010,,type I polyketide synthase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS09010_PKS_KS.1,570.2,9.70E-174,—,1806668,1807973
+7,BMJ37_RS09010,,type I polyketide synthase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS09010_Trans-AT_docking.1,129.6,4.10E-40,—,1808018,1808426
+7,BMJ37_RS09010,,type I polyketide synthase,PKS_DH2,,nrpspksdomains_BMJ37_RS09010_PKS_DH2.2,253.4,5.80E-78,—,1808528,1809212
+7,BMJ37_RS09010,,type I polyketide synthase,PKS_KR,,nrpspksdomains_BMJ37_RS09010_PKS_KR.1,134.3,1.50E-41,—,1809998,1810535
+7,BMJ37_RS09010,,type I polyketide synthase,MT,cMT,nrpspksdomains_BMJ37_RS09010_cMT.1,248.4,2.60E-76,—,1811186,1811843
+7,BMJ37_RS09010,,type I polyketide synthase,PP-binding,,nrpspksdomains_BMJ37_RS09010_PP-binding.2,52.5,1.40E-16,—,1811981,1812179
+7,BMJ37_RS09010,,type I polyketide synthase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS09010_PKS_KS.2,536.0,2.20E-163,—,1812356,1813598
+7,BMJ37_RS09010,,type I polyketide synthase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS09010_Trans-AT_docking.2,186.2,1.50E-57,—,1813637,1814096
+7,BMJ37_RS09010,,type I polyketide synthase,PKS_KR,,nrpspksdomains_BMJ37_RS09010_PKS_KR.2,157.8,8.80E-49,—,1814834,1815374
+7,BMJ37_RS09010,,type I polyketide synthase,PP-binding,,nrpspksdomains_BMJ37_RS09010_PP-binding.3,41.5,4.00E-13,—,1815644,1815839
+7,BMJ37_RS09015,,non-ribosomal peptide synthetase,Condensation,Condensation_LCL,nrpspksdomains_BMJ37_RS09015_Condensation_LCL.1,247.1,6.70E-76,—,1816119,1817001
+7,BMJ37_RS09015,,non-ribosomal peptide synthetase,AMP-binding,,nrpspksdomains_BMJ37_RS09015_AMP-binding.1,377.0,3.10E-115,Ala (score=1.00),1817499,1818711
+7,BMJ37_RS09015,,non-ribosomal peptide synthetase,PCP,,nrpspksdomains_BMJ37_RS09015_PCP.1,56.2,9.50E-18,—,1819038,1819242
+7,BMJ37_RS09015,,non-ribosomal peptide synthetase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS09015_PKS_KS.1,457.7,1.30E-139,—,1819338,1820613
+7,BMJ37_RS09015,,non-ribosomal peptide synthetase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS09015_Trans-AT_docking.1,138.6,7.00E-43,—,1820655,1821090
+7,BMJ37_RS09015,,non-ribosomal peptide synthetase,PKS_DH2,,nrpspksdomains_BMJ37_RS09015_PKS_DH2.1,207.4,6.60E-64,—,1821186,1821879
+7,BMJ37_RS09015,,non-ribosomal peptide synthetase,PKS_KR,,nrpspksdomains_BMJ37_RS09015_PKS_KR.1,167.4,1.00E-51,—,1822569,1823127
+7,BMJ37_RS09015,,non-ribosomal peptide synthetase,ACP,,nrpspksdomains_BMJ37_RS09015_ACP.1,53.0,9.90E-17,—,1823382,1823589
+7,BMJ37_RS09015,,non-ribosomal peptide synthetase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS09015_PKS_KS.2,566.8,9.70E-173,—,1823751,1825050
+7,BMJ37_RS09015,,non-ribosomal peptide synthetase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS09015_Trans-AT_docking.2,192.6,1.60E-59,—,1825092,1825548
+7,BMJ37_RS09015,,non-ribosomal peptide synthetase,PKS_DH2,,nrpspksdomains_BMJ37_RS09015_PKS_DH2.2,218.5,2.80E-67,—,1825668,1826334
+7,BMJ37_RS09015,,non-ribosomal peptide synthetase,PKS_KR,,nrpspksdomains_BMJ37_RS09015_PKS_KR.2,183.4,1.20E-56,—,1827006,1827564
+7,BMJ37_RS09015,,non-ribosomal peptide synthetase,PKS_PP,,nrpspksdomains_BMJ37_RS09015_PKS_PP.1,56.8,6.70E-18,—,1827798,1828026
+7,BMJ37_RS09015,,non-ribosomal peptide synthetase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS09015_PKS_KS.3,541.5,4.70E-165,—,1828182,1829484
+7,BMJ37_RS09015,,non-ribosomal peptide synthetase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS09015_Trans-AT_docking.3,162.9,2.40E-50,—,1829523,1829970
+7,BMJ37_RS09015,,non-ribosomal peptide synthetase,PKS_DH2,,nrpspksdomains_BMJ37_RS09015_PKS_DH2.3,237.3,4.80E-73,—,1830084,1830759
+7,BMJ37_RS09015,,non-ribosomal peptide synthetase,PKS_KR,,nrpspksdomains_BMJ37_RS09015_PKS_KR.3,144.2,1.40E-44,—,1831521,1832058
+7,BMJ37_RS09020,,beta-ketoacyl synthase N-terminal-like domain-containing protein,MT,cMT,nrpspksdomains_BMJ37_RS09020_cMT.1,275.8,1.40E-84,—,1832710,1833367
+7,BMJ37_RS09020,,beta-ketoacyl synthase N-terminal-like domain-containing protein,PKS_PP,,nrpspksdomains_BMJ37_RS09020_PKS_PP.1,44.5,4.70E-14,—,1833475,1833685
+7,BMJ37_RS09020,,beta-ketoacyl synthase N-terminal-like domain-containing protein,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS09020_PKS_KS.1,438.3,9.80E-134,—,1833880,1835176
+7,BMJ37_RS09020,,beta-ketoacyl synthase N-terminal-like domain-containing protein,PKS_DH2,,nrpspksdomains_BMJ37_RS09020_PKS_DH2.1,40.1,9.10E-13,—,1835623,1836226
+7,BMJ37_RS09020,,beta-ketoacyl synthase N-terminal-like domain-containing protein,PKS_PP,,nrpspksdomains_BMJ37_RS09020_PKS_PP.2,43.8,7.80E-14,—,1836460,1836673
+7,BMJ37_RS09020,,beta-ketoacyl synthase N-terminal-like domain-containing protein,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS09020_PKS_KS.2,431.6,1.10E-131,—,1836808,1838047
+7,BMJ37_RS09020,,beta-ketoacyl synthase N-terminal-like domain-containing protein,Trans-AT_docking,,nrpspksdomains_BMJ37_RS09020_Trans-AT_docking.1,147.0,1.80E-45,—,1838083,1838548
+7,BMJ37_RS09020,,beta-ketoacyl synthase N-terminal-like domain-containing protein,PP-binding,,nrpspksdomains_BMJ37_RS09020_PP-binding.1,40.5,8.10E-13,—,1838623,1838800
+7,BMJ37_RS09020,,beta-ketoacyl synthase N-terminal-like domain-containing protein,Thioesterase,,nrpspksdomains_BMJ37_RS09020_Thioesterase.1,140.3,4.30E-43,—,1838881,1839700
+8,BMJ37_RS09555,,SDR family oxidoreductase,PKS_KR,,nrpspksdomains_BMJ37_RS09555_PKS_KR.1,25.3,4.10E-08,—,1927474,1927996
+8,BMJ37_RS09635,bamC,bacillomycin D non-ribosomal peptide synthetase BamC,Thioesterase,,nrpspksdomains_BMJ37_RS09635_Thioesterase.1,84.9,3.80E-26,—,1945716,1946337
+8,BMJ37_RS09635,bamC,bacillomycin D non-ribosomal peptide synthetase BamC,PCP,,nrpspksdomains_BMJ37_RS09635_PCP.2,57.5,3.60E-18,—,1946397,1946601
+8,BMJ37_RS09635,bamC,bacillomycin D non-ribosomal peptide synthetase BamC,AMP-binding,,nrpspksdomains_BMJ37_RS09635_AMP-binding.2,397.7,1.60E-121,Thr (score=1.00),1946919,1948116
+8,BMJ37_RS09635,bamC,bacillomycin D non-ribosomal peptide synthetase BamC,Condensation,Condensation_DCL,nrpspksdomains_BMJ37_RS09635_Condensation_DCL.1,372.6,4.30E-114,—,1948608,1949508
+8,BMJ37_RS09635,bamC,bacillomycin D non-ribosomal peptide synthetase BamC,TIGR01720,,nrpspksdomains_BMJ37_RS09635_TIGR01720.1,150.9,7.80E-47,—,1949541,1949985
+8,BMJ37_RS09635,bamC,bacillomycin D non-ribosomal peptide synthetase BamC,Epimerization,,nrpspksdomains_BMJ37_RS09635_Epimerization.1,548.7,5.70E-167,—,1950009,1950912
+8,BMJ37_RS09635,bamC,bacillomycin D non-ribosomal peptide synthetase BamC,PCP,,nrpspksdomains_BMJ37_RS09635_PCP.1,75.1,1.20E-23,—,1950951,1951146
+8,BMJ37_RS09635,bamC,bacillomycin D non-ribosomal peptide synthetase BamC,AMP-binding,,nrpspksdomains_BMJ37_RS09635_AMP-binding.1,397.9,1.40E-121,Ser (score=1.00),1951461,1952682
+8,BMJ37_RS09640,bamB,bacillomycin D non-ribosomal peptide synthetase BamB,Condensation,Condensation_LCL,nrpspksdomains_BMJ37_RS09640_Condensation_LCL.2,328.8,8.80E-101,—,1954034,1954892
+8,BMJ37_RS09640,bamB,bacillomycin D non-ribosomal peptide synthetase BamB,PCP,,nrpspksdomains_BMJ37_RS09640_PCP.4,82.7,5.00E-26,—,1954937,1955141
+8,BMJ37_RS09640,bamB,bacillomycin D non-ribosomal peptide synthetase BamB,AMP-binding,,nrpspksdomains_BMJ37_RS09640_AMP-binding.4,379.7,4.70E-116,Glu (score=1.00),1955462,1956683
+8,BMJ37_RS09640,bamB,bacillomycin D non-ribosomal peptide synthetase BamB,Condensation,Condensation_LCL,nrpspksdomains_BMJ37_RS09640_Condensation_LCL.1,341.4,1.20E-104,—,1957181,1958039
+8,BMJ37_RS09640,bamB,bacillomycin D non-ribosomal peptide synthetase BamB,PCP,,nrpspksdomains_BMJ37_RS09640_PCP.3,80.2,3.00E-25,—,1958087,1958288
+8,BMJ37_RS09640,bamB,bacillomycin D non-ribosomal peptide synthetase BamB,AMP-binding,,nrpspksdomains_BMJ37_RS09640_AMP-binding.3,338.1,2.00E-103,Pro (score=1.00),1958609,1959800
+8,BMJ37_RS09640,bamB,bacillomycin D non-ribosomal peptide synthetase BamB,Condensation,Condensation_DCL,nrpspksdomains_BMJ37_RS09640_Condensation_DCL.2,369.3,4.30E-113,—,1960286,1961186
+8,BMJ37_RS09640,bamB,bacillomycin D non-ribosomal peptide synthetase BamB,TIGR01720,,nrpspksdomains_BMJ37_RS09640_TIGR01720.2,161.4,4.50E-50,—,1961216,1961663
+8,BMJ37_RS09640,bamB,bacillomycin D non-ribosomal peptide synthetase BamB,Epimerization,,nrpspksdomains_BMJ37_RS09640_Epimerization.2,541.6,8.40E-165,—,1961678,1962581
+8,BMJ37_RS09640,bamB,bacillomycin D non-ribosomal peptide synthetase BamB,PCP,,nrpspksdomains_BMJ37_RS09640_PCP.2,71.5,1.50E-22,—,1962614,1962815
+8,BMJ37_RS09640,bamB,bacillomycin D non-ribosomal peptide synthetase BamB,AMP-binding,,nrpspksdomains_BMJ37_RS09640_AMP-binding.2,370.3,3.40E-113,Asn (score=1.00),1963136,1964321
+8,BMJ37_RS09640,bamB,bacillomycin D non-ribosomal peptide synthetase BamB,Condensation,Condensation_DCL,nrpspksdomains_BMJ37_RS09640_Condensation_DCL.1,359.3,4.90E-110,—,1964813,1965713
+8,BMJ37_RS09640,bamB,bacillomycin D non-ribosomal peptide synthetase BamB,TIGR01720,,nrpspksdomains_BMJ37_RS09640_TIGR01720.1,146.5,1.80E-45,—,1965743,1966199
+8,BMJ37_RS09640,bamB,bacillomycin D non-ribosomal peptide synthetase BamB,Epimerization,,nrpspksdomains_BMJ37_RS09640_Epimerization.1,524.5,1.20E-159,—,1966211,1967111
+8,BMJ37_RS09640,bamB,bacillomycin D non-ribosomal peptide synthetase BamB,PCP,,nrpspksdomains_BMJ37_RS09640_PCP.1,76.2,5.30E-24,—,1967156,1967351
+8,BMJ37_RS09640,bamB,bacillomycin D non-ribosomal peptide synthetase BamB,AMP-binding,,nrpspksdomains_BMJ37_RS09640_AMP-binding.1,381.4,1.40E-116,Tyr (score=1.00),1967672,1968854
+8,BMJ37_RS09645,bamA,bacillomycin D hybrid PKS/NRPS BamA,Condensation,Condensation_LCL,nrpspksdomains_BMJ37_RS09645_Condensation_LCL.3,335.5,8.00E-103,—,1970170,1971022
+8,BMJ37_RS09645,bamA,bacillomycin D hybrid PKS/NRPS BamA,PCP,,nrpspksdomains_BMJ37_RS09645_PCP.3,67.8,2.30E-21,—,1971085,1971277
+8,BMJ37_RS09645,bamA,bacillomycin D hybrid PKS/NRPS BamA,AMP-binding,,nrpspksdomains_BMJ37_RS09645_AMP-binding.1,368.7,1.00E-112,Asn (score=1.00),1971598,1972783
+8,BMJ37_RS09645,bamA,bacillomycin D hybrid PKS/NRPS BamA,Condensation,Condensation_LCL,nrpspksdomains_BMJ37_RS09645_Condensation_LCL.2,303.1,6.00E-93,—,1973278,1974136
+8,BMJ37_RS09645,bamA,bacillomycin D hybrid PKS/NRPS BamA,PCP,,nrpspksdomains_BMJ37_RS09645_PCP.2,68.3,1.50E-21,—,1974181,1974388
+8,BMJ37_RS09645,bamA,bacillomycin D hybrid PKS/NRPS BamA,Condensation,Condensation_LCL,nrpspksdomains_BMJ37_RS09645_Condensation_LCL.1,216.8,1.10E-66,—,1974910,1975798
+8,BMJ37_RS09645,bamA,bacillomycin D hybrid PKS/NRPS BamA,Aminotran_3,,nrpspksdomains_BMJ37_RS09645_Aminotran_3.1,185.6,4.20E-57,—,1976044,1977034
+8,BMJ37_RS09645,bamA,bacillomycin D hybrid PKS/NRPS BamA,PP-binding,,nrpspksdomains_BMJ37_RS09645_PP-binding.1,44.3,5.20E-14,—,1977571,1977772
+8,BMJ37_RS09645,bamA,bacillomycin D hybrid PKS/NRPS BamA,Trans-AT_docking,,nrpspksdomains_BMJ37_RS09645_Trans-AT_docking.1,102.6,8.70E-32,—,1977859,1978336
+8,BMJ37_RS09645,bamA,bacillomycin D hybrid PKS/NRPS BamA,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS09645_PKS_KS.1,517.9,7.00E-158,—,1978375,1979641
+8,BMJ37_RS09645,bamA,bacillomycin D hybrid PKS/NRPS BamA,PCP,,nrpspksdomains_BMJ37_RS09645_PCP.1,77.0,3.10E-24,—,1979698,1979905
+8,BMJ37_RS09645,bamA,bacillomycin D hybrid PKS/NRPS BamA,CAL_domain,,nrpspksdomains_BMJ37_RS09645_CAL_domain.1,903.4,4.00E-274,—,1980217,1981543
+8,BMJ37_RS09650,bamD,bacillomycin D biosynthesis malonyl-CoA transacylase BamD,PKS_AT,,nrpspksdomains_BMJ37_RS09650_PKS_AT.1,212.2,3.70E-65,—,1982003,1982855
+8,BMJ37_RS09655,,3-hydroxybutyrate dehydrogenase,PKS_KR,,nrpspksdomains_BMJ37_RS09655_PKS_KR.1,55.3,2.50E-17,—,1983719,1984193
+8,BMJ37_RS09690,bioF,8-amino-7-oxononanoate synthase,Aminotran_1_2,,nrpspksdomains_BMJ37_RS09690_Aminotran_1_2.1,214.4,8.50E-66,—,1990340,1991345
+8,BMJ37_RS09695,bioA,adenosylmethionine--8-amino-7-oxononanoate transaminase,Aminotran_3,,nrpspksdomains_BMJ37_RS09695_Aminotran_3.1,353.3,4.00E-108,—,1991661,1992711
+8,BMJ37_RS09725,,enoyl-CoA hydratase,ECH,,nrpspksdomains_BMJ37_RS09725_ECH.1,229.6,1.20E-70,—,1997443,1998166
+8,BMJ37_RS09745,,AMP-binding protein,AMP-binding,,nrpspksdomains_BMJ37_RS09745_AMP-binding.1,351.2,2.10E-107,Z-ahmohOrn (score=0.60),2001010,2002309
+8,BMJ37_RS09765,,non-ribosomal peptide synthetase,Thioesterase,,nrpspksdomains_BMJ37_RS09765_Thioesterase.1,104.0,5.30E-32,—,2005843,2006419
+8,BMJ37_RS09765,,non-ribosomal peptide synthetase,PCP,,nrpspksdomains_BMJ37_RS09765_PCP.1,68.9,9.90E-22,—,2006479,2006680
+8,BMJ37_RS09765,,non-ribosomal peptide synthetase,AMP-binding,,nrpspksdomains_BMJ37_RS09765_AMP-binding.1,354.3,2.40E-108,Ile (score=1.00),2006992,2008171
+8,BMJ37_RS09765,,non-ribosomal peptide synthetase,Condensation,Condensation_DCL,nrpspksdomains_BMJ37_RS09765_Condensation_DCL.1,373.0,3.30E-114,—,2008666,2009569
+8,BMJ37_RS09765,,non-ribosomal peptide synthetase,NRPS-COM_Nterm,,nrpspksdomains_BMJ37_RS09765_NRPS-COM_Nterm.1,52.9,4.70E-17,—,2009503,2009590
+8,BMJ37_RS09770,,non-ribosomal peptide synthetase,PCP,,nrpspksdomains_BMJ37_RS09770_PCP.2,79.8,4.10E-25,—,2014171,2014375
+8,BMJ37_RS09770,,non-ribosomal peptide synthetase,AMP-binding,,nrpspksdomains_BMJ37_RS09770_AMP-binding.2,355.5,1.00E-108,Gln (score=1.00),2014681,2015884
+8,BMJ37_RS09770,,non-ribosomal peptide synthetase,Condensation,Condensation_LCL,nrpspksdomains_BMJ37_RS09770_Condensation_LCL.1,332.6,5.90E-102,—,2016382,2017219
+8,BMJ37_RS09770,,non-ribosomal peptide synthetase,PCP,,nrpspksdomains_BMJ37_RS09770_PCP.1,81.1,1.50E-25,—,2017261,2017468
+8,BMJ37_RS09770,,non-ribosomal peptide synthetase,AMP-binding,,nrpspksdomains_BMJ37_RS09770_AMP-binding.1,343.4,4.80E-105,Pro (score=1.00),2017786,2018977
+8,BMJ37_RS09770,,non-ribosomal peptide synthetase,Condensation,Condensation_DCL,nrpspksdomains_BMJ37_RS09770_Condensation_DCL.1,371.0,1.30E-113,—,2019475,2020363
+8,BMJ37_RS09770,,non-ribosomal peptide synthetase,NRPS-COM_Nterm,,nrpspksdomains_BMJ37_RS09770_NRPS-COM_Nterm.1,59.5,4.10E-19,—,2020294,2020384
+8,BMJ37_RS09775,,amino acid adenylation domain-containing protein,AMP-binding,,nrpspksdomains_BMJ37_RS09775_AMP-binding.1,355.8,8.50E-109,Glu (score=1.00),2025439,2026654
+8,BMJ37_RS09775,,amino acid adenylation domain-containing protein,Condensation,Condensation_DCL,nrpspksdomains_BMJ37_RS09775_Condensation_DCL.1,382.7,3.50E-117,—,2027149,2028037
+8,BMJ37_RS09775,,amino acid adenylation domain-containing protein,NRPS-COM_Nterm,,nrpspksdomains_BMJ37_RS09775_NRPS-COM_Nterm.1,51.2,1.70E-16,—,2027968,2028052
+8,BMJ37_RS09780,,non-ribosomal peptide synthetase,TIGR01720,,nrpspksdomains_BMJ37_RS09780_TIGR01720.1,151.0,7.20E-47,—,2028097,2028550
+8,BMJ37_RS09780,,non-ribosomal peptide synthetase,Epimerization,,nrpspksdomains_BMJ37_RS09780_Epimerization.1,518.4,8.70E-158,—,2028583,2029501
+8,BMJ37_RS09780,,non-ribosomal peptide synthetase,PCP,,nrpspksdomains_BMJ37_RS09780_PCP.2,59.7,7.50E-19,—,2029534,2029732
+8,BMJ37_RS09780,,non-ribosomal peptide synthetase,AMP-binding,,nrpspksdomains_BMJ37_RS09780_AMP-binding.2,376.3,4.90E-115,Thr (score=1.00),2030056,2031244
+8,BMJ37_RS09780,,non-ribosomal peptide synthetase,Condensation,Condensation_LCL,nrpspksdomains_BMJ37_RS09780_Condensation_LCL.1,339.5,4.80E-104,—,2031739,2032600
+8,BMJ37_RS09780,,non-ribosomal peptide synthetase,PCP,,nrpspksdomains_BMJ37_RS09780_PCP.1,73.8,3.00E-23,—,2032645,2032852
+8,BMJ37_RS09780,,non-ribosomal peptide synthetase,AMP-binding,,nrpspksdomains_BMJ37_RS09780_AMP-binding.1,342.4,1.00E-104,Tyr (score=1.00),2033170,2034349
+8,BMJ37_RS09780,,non-ribosomal peptide synthetase,Condensation,Condensation_DCL,nrpspksdomains_BMJ37_RS09780_Condensation_DCL.1,356.3,3.90E-109,—,2034844,2035750
+8,BMJ37_RS09780,,non-ribosomal peptide synthetase,NRPS-COM_Nterm,,nrpspksdomains_BMJ37_RS09780_NRPS-COM_Nterm.1,53.5,3.10E-17,—,2035681,2035771
+8,BMJ37_RS09785,,non-ribosomal peptide synthetase,TIGR01720,,nrpspksdomains_BMJ37_RS09785_TIGR01720.1,114.0,1.80E-35,—,2035823,2036249
+8,BMJ37_RS09785,,non-ribosomal peptide synthetase,Epimerization,,nrpspksdomains_BMJ37_RS09785_Epimerization.1,487.8,1.50E-148,—,2036279,2037197
+8,BMJ37_RS09785,,non-ribosomal peptide synthetase,PCP,,nrpspksdomains_BMJ37_RS09785_PCP.2,68.3,1.50E-21,—,2037230,2037425
+8,BMJ37_RS09785,,non-ribosomal peptide synthetase,AMP-binding,,nrpspksdomains_BMJ37_RS09785_AMP-binding.2,346.3,6.30E-106,Orn (score=1.00),2037740,2038955
+8,BMJ37_RS09785,,non-ribosomal peptide synthetase,Condensation,Condensation_LCL,nrpspksdomains_BMJ37_RS09785_Condensation_LCL.1,333.0,4.70E-102,—,2039456,2040296
+8,BMJ37_RS09785,,non-ribosomal peptide synthetase,PCP,,nrpspksdomains_BMJ37_RS09785_PCP.1,79.5,5.00E-25,—,2040341,2040545
+8,BMJ37_RS09785,,non-ribosomal peptide synthetase,AMP-binding,,nrpspksdomains_BMJ37_RS09785_AMP-binding.1,349.3,8.00E-107,Glu (score=1.00),2040851,2042066
+8,BMJ37_RS09785,,non-ribosomal peptide synthetase,Condensation,Condensation_Starter,nrpspksdomains_BMJ37_RS09785_Condensation_Starter.1,280.8,4.50E-86,—,2042558,2043446
+8,BMJ37_RS09850,,zinc-binding dehydrogenase,PKS_ER,,nrpspksdomains_BMJ37_RS09850_PKS_ER.1,111.9,1.10E-34,—,2055057,2055981
+11,BMJ37_RS11600,,alpha/beta hydrolase,Abhydrolase_1,,nrpspksdomains_BMJ37_RS11600_Abhydrolase_1.1,51.2,4.30E-16,—,2349112,2349391
+11,BMJ37_RS11670,,SDR family NAD(P)-dependent oxidoreductase,PKS_KR,,nrpspksdomains_BMJ37_RS11670_PKS_KR.1,21.9,4.50E-07,—,2358857,2359334
+11,BMJ37_RS11685,,polyketide synthase,ECH,,nrpspksdomains_BMJ37_RS11685_ECH.1,167.2,1.30E-51,—,2361607,2362321
+11,BMJ37_RS11700,,beta-ketoacyl synthase N-terminal-like domain-containing protein,Thioesterase,,nrpspksdomains_BMJ37_RS11700_Thioesterase.1,118.2,2.40E-36,—,2365065,2365899
+11,BMJ37_RS11700,,beta-ketoacyl synthase N-terminal-like domain-containing protein,ACP_beta,,nrpspksdomains_BMJ37_RS11700_ACP_beta.2,94.2,9.10E-30,—,2366025,2366223
+11,BMJ37_RS11700,,beta-ketoacyl synthase N-terminal-like domain-containing protein,ACP_beta,,nrpspksdomains_BMJ37_RS11700_ACP_beta.1,97.3,1.00E-30,—,2366337,2366538
+11,BMJ37_RS11700,,beta-ketoacyl synthase N-terminal-like domain-containing protein,Trans-AT_docking,,nrpspksdomains_BMJ37_RS11700_Trans-AT_docking.1,102.4,1.00E-31,—,2366781,2367252
+11,BMJ37_RS11700,,beta-ketoacyl synthase N-terminal-like domain-containing protein,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS11700_PKS_KS.1,547.3,8.10E-167,—,2367285,2368512
+11,BMJ37_RS11700,,beta-ketoacyl synthase N-terminal-like domain-containing protein,PKS_ER,,nrpspksdomains_BMJ37_RS11700_PKS_ER.1,284.8,2.70E-87,—,2368608,2369544
+11,BMJ37_RS11700,,beta-ketoacyl synthase N-terminal-like domain-containing protein,ACP,,nrpspksdomains_BMJ37_RS11700_ACP.1,48.3,2.90E-15,—,2369751,2369958
+11,BMJ37_RS11700,,beta-ketoacyl synthase N-terminal-like domain-containing protein,MT,cMT,nrpspksdomains_BMJ37_RS11700_cMT.1,247.0,7.00E-76,—,2370123,2370780
+11,BMJ37_RS11705,,type I polyketide synthase,PKS_KR,,nrpspksdomains_BMJ37_RS11705_PKS_KR.1,149.8,2.60E-46,—,2371451,2371988
+11,BMJ37_RS11705,,type I polyketide synthase,PKS_DH2,,nrpspksdomains_BMJ37_RS11705_PKS_DH2.3,204.4,5.50E-63,—,2372786,2373464
+11,BMJ37_RS11705,,type I polyketide synthase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS11705_Trans-AT_docking.1,208.4,2.20E-64,—,2373572,2374034
+11,BMJ37_RS11705,,type I polyketide synthase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS11705_PKS_KS.1,543.4,1.30E-165,—,2374070,2375345
+11,BMJ37_RS11705,,type I polyketide synthase,PKS_DH2,,nrpspksdomains_BMJ37_RS11705_PKS_DH2.2,39.2,1.70E-12,—,2375555,2376200
+11,BMJ37_RS11705,,type I polyketide synthase,PP-binding,,nrpspksdomains_BMJ37_RS11705_PP-binding.1,43.3,1.10E-13,—,2376296,2376488
+11,BMJ37_RS11705,,type I polyketide synthase,PKS_DH2,,nrpspksdomains_BMJ37_RS11705_PKS_DH2.1,51.8,2.30E-16,—,2376647,2377283
+11,BMJ37_RS11710,,type I polyketide synthase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS11710_PKS_KS.2,403.3,4.30E-123,—,2377548,2378775
+11,BMJ37_RS11710,,type I polyketide synthase,PP-binding,,nrpspksdomains_BMJ37_RS11710_PP-binding.1,59.1,1.30E-18,—,2378910,2379108
+11,BMJ37_RS11710,,type I polyketide synthase,PKS_KR,,nrpspksdomains_BMJ37_RS11710_PKS_KR.2,163.5,1.60E-50,—,2379351,2379939
+11,BMJ37_RS11710,,type I polyketide synthase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS11710_Trans-AT_docking.1,165.2,4.40E-51,—,2380665,2381088
+11,BMJ37_RS11710,,type I polyketide synthase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS11710_PKS_KS.1,517.6,8.70E-158,—,2381136,2382417
+11,BMJ37_RS11710,,type I polyketide synthase,PKS_KR,,nrpspksdomains_BMJ37_RS11710_PKS_KR.1,178.3,4.60E-55,—,2382687,2383233
+11,BMJ37_RS11710,,type I polyketide synthase,ACP,,nrpspksdomains_BMJ37_RS11710_ACP.1,61.7,2.00E-19,—,2383851,2384061
+11,BMJ37_RS11710,,type I polyketide synthase,PKS_DH2,,nrpspksdomains_BMJ37_RS11710_PKS_DH2.1,70.7,3.90E-22,—,2384331,2385000
+11,BMJ37_RS11715,,SDR family NAD(P)-dependent oxidoreductase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS11715_PKS_KS.4,507.2,1.30E-154,—,2385214,2386465
+11,BMJ37_RS11715,,SDR family NAD(P)-dependent oxidoreductase,PP-binding,,nrpspksdomains_BMJ37_RS11715_PP-binding.4,50.3,7.10E-16,—,2386585,2386786
+11,BMJ37_RS11715,,SDR family NAD(P)-dependent oxidoreductase,PKS_KR,,nrpspksdomains_BMJ37_RS11715_PKS_KR.3,136.9,2.30E-42,—,2387047,2387629
+11,BMJ37_RS11715,,SDR family NAD(P)-dependent oxidoreductase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS11715_Trans-AT_docking.3,198.0,3.70E-61,—,2388286,2388745
+11,BMJ37_RS11715,,SDR family NAD(P)-dependent oxidoreductase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS11715_PKS_KS.3,571.0,5.20E-174,—,2388793,2390080
+11,BMJ37_RS11715,,SDR family NAD(P)-dependent oxidoreductase,PKS_PP,,nrpspksdomains_BMJ37_RS11715_PKS_PP.1,53.9,5.50E-17,—,2390233,2390485
+11,BMJ37_RS11715,,SDR family NAD(P)-dependent oxidoreductase,PKS_KR,,nrpspksdomains_BMJ37_RS11715_PKS_KR.2,173.0,2.00E-53,—,2390689,2391250
+11,BMJ37_RS11715,,SDR family NAD(P)-dependent oxidoreductase,PKS_DH2,,nrpspksdomains_BMJ37_RS11715_PKS_DH2.2,221.7,2.90E-68,—,2391871,2392537
+11,BMJ37_RS11715,,SDR family NAD(P)-dependent oxidoreductase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS11715_Trans-AT_docking.2,155.9,3.30E-48,—,2392651,2393128
+11,BMJ37_RS11715,,SDR family NAD(P)-dependent oxidoreductase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS11715_PKS_KS.2,467.6,1.30E-142,—,2393164,2394376
+11,BMJ37_RS11715,,SDR family NAD(P)-dependent oxidoreductase,PP-binding,,nrpspksdomains_BMJ37_RS11715_PP-binding.3,52.0,2.00E-16,—,2394547,2394733
+11,BMJ37_RS11715,,SDR family NAD(P)-dependent oxidoreductase,PKS_KR,,nrpspksdomains_BMJ37_RS11715_PKS_KR.1,163.7,1.40E-50,—,2395018,2395576
+11,BMJ37_RS11715,,SDR family NAD(P)-dependent oxidoreductase,PKS_DH2,,nrpspksdomains_BMJ37_RS11715_PKS_DH2.1,92.4,9.10E-29,—,2396368,2396986
+11,BMJ37_RS11715,,SDR family NAD(P)-dependent oxidoreductase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS11715_Trans-AT_docking.1,159.5,2.60E-49,—,2397082,2397520
+11,BMJ37_RS11715,,SDR family NAD(P)-dependent oxidoreductase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS11715_PKS_KS.1,550.3,1.00E-167,—,2397556,2398810
+11,BMJ37_RS11715,,SDR family NAD(P)-dependent oxidoreductase,PP-binding,,nrpspksdomains_BMJ37_RS11715_PP-binding.2,54.1,4.60E-17,—,2398993,2399191
+11,BMJ37_RS11715,,SDR family NAD(P)-dependent oxidoreductase,PP-binding,,nrpspksdomains_BMJ37_RS11715_PP-binding.1,50.2,7.70E-16,—,2399287,2399479
+11,BMJ37_RS11715,,SDR family NAD(P)-dependent oxidoreductase,MT,cMT,nrpspksdomains_BMJ37_RS11715_cMT.1,249.4,1.30E-76,—,2399614,2400271
+11,BMJ37_RS11720,,type I polyketide synthase,PKS_KR,,nrpspksdomains_BMJ37_RS11720_PKS_KR.1,135.5,6.40E-42,—,2400910,2401447
+11,BMJ37_RS11720,,type I polyketide synthase,PKS_DH2,,nrpspksdomains_BMJ37_RS11720_PKS_DH2.2,215.3,2.60E-66,—,2402245,2402917
+11,BMJ37_RS11720,,type I polyketide synthase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS11720_Trans-AT_docking.1,158.7,4.50E-49,—,2403025,2403415
+11,BMJ37_RS11720,,type I polyketide synthase,PP-binding,,nrpspksdomains_BMJ37_RS11720_PP-binding.2,48.5,2.60E-15,—,2403472,2403670
+11,BMJ37_RS11720,,type I polyketide synthase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS11720_PKS_KS.1,536.0,2.20E-163,—,2403856,2405167
+11,BMJ37_RS11720,,type I polyketide synthase,PP-binding,,nrpspksdomains_BMJ37_RS11720_PP-binding.1,47.6,4.90E-15,—,2405302,2405500
+11,BMJ37_RS11720,,type I polyketide synthase,PKS_DH2,,nrpspksdomains_BMJ37_RS11720_PKS_DH2.1,54.4,3.70E-17,—,2405872,2406421
+11,BMJ37_RS11725,,type I polyketide synthase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS11725_PKS_KS.2,390.8,2.60E-119,—,2406637,2407843
+11,BMJ37_RS11725,,type I polyketide synthase,PP-binding,,nrpspksdomains_BMJ37_RS11725_PP-binding.2,55.5,1.70E-17,—,2407966,2408167
+11,BMJ37_RS11725,,type I polyketide synthase,PKS_KR,,nrpspksdomains_BMJ37_RS11725_PKS_KR.1,140.0,2.60E-43,—,2408395,2408974
+11,BMJ37_RS11725,,type I polyketide synthase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS11725_Trans-AT_docking.1,200.1,8.20E-62,—,2409631,2410084
+11,BMJ37_RS11725,,type I polyketide synthase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS11725_PKS_KS.1,549.1,2.30E-167,—,2410129,2411428
+11,BMJ37_RS11725,,type I polyketide synthase,PP-binding,,nrpspksdomains_BMJ37_RS11725_PP-binding.1,35.8,2.30E-11,—,2411596,2411788
+11,BMJ37_RS11725,,type I polyketide synthase,PKS_DH2,,nrpspksdomains_BMJ37_RS11725_PKS_DH2.1,107.6,2.20E-33,—,2411950,2412601
+11,BMJ37_RS11730,,type I polyketide synthase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS11730_Trans-AT_docking.2,176.0,2.10E-54,—,2412952,2413417
+11,BMJ37_RS11730,,type I polyketide synthase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS11730_PKS_KS.3,563.8,8.30E-172,—,2413462,2414770
+11,BMJ37_RS11730,,type I polyketide synthase,PP-binding,,nrpspksdomains_BMJ37_RS11730_PP-binding.2,57.5,3.80E-18,—,2414911,2415109
+11,BMJ37_RS11730,,type I polyketide synthase,PKS_KR,,nrpspksdomains_BMJ37_RS11730_PKS_KR.2,173.1,1.90E-53,—,2415358,2415919
+11,BMJ37_RS11730,,type I polyketide synthase,PKS_DH2,,nrpspksdomains_BMJ37_RS11730_PKS_DH2.2,223.9,6.20E-69,—,2416540,2417206
+11,BMJ37_RS11730,,type I polyketide synthase,Trans-AT_docking,,nrpspksdomains_BMJ37_RS11730_Trans-AT_docking.1,188.3,3.40E-58,—,2417326,2417791
+11,BMJ37_RS11730,,type I polyketide synthase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS11730_PKS_KS.2,531.9,4.00E-162,—,2417845,2419099
+11,BMJ37_RS11730,,type I polyketide synthase,PP-binding,,nrpspksdomains_BMJ37_RS11730_PP-binding.1,47.6,5.00E-15,—,2419249,2419444
+11,BMJ37_RS11730,,type I polyketide synthase,PKS_PP,,nrpspksdomains_BMJ37_RS11730_PKS_PP.2,47.1,7.30E-15,—,2419573,2419780
+11,BMJ37_RS11730,,type I polyketide synthase,MT,cMT,nrpspksdomains_BMJ37_RS11730_cMT.1,216.5,1.20E-66,—,2419894,2420551
+11,BMJ37_RS11730,,type I polyketide synthase,PKS_KR,,nrpspksdomains_BMJ37_RS11730_PKS_KR.1,138.3,8.70E-43,—,2421196,2421733
+11,BMJ37_RS11730,,type I polyketide synthase,PKS_DH2,,nrpspksdomains_BMJ37_RS11730_PKS_DH2.1,106.4,4.90E-33,—,2422543,2423185
+11,BMJ37_RS11730,,type I polyketide synthase,PKS_KS,Trans-AT-KS,nrpspksdomains_BMJ37_RS11730_PKS_KS.1,566.7,1.10E-172,—,2423767,2425039
+11,BMJ37_RS11730,,type I polyketide synthase,PKS_PP,,nrpspksdomains_BMJ37_RS11730_PKS_PP.1,33.2,1.60E-10,—,2425168,2425378
+11,BMJ37_RS11735,,SDR family oxidoreductase,PKS_KR,,nrpspksdomains_BMJ37_RS11735_PKS_KR.1,38.1,4.60E-12,—,2425651,2426152
+11,BMJ37_RS11740,,long-chain fatty acid--CoA ligase,AMP-binding,,nrpspksdomains_BMJ37_RS11740_AMP-binding.1,191.2,7.80E-59,"2,3-dohHda (score=0.90)",2426457,2427501
+11,BMJ37_RS11755,fabD,ACP S-malonyltransferase,PKS_AT,,nrpspksdomains_BMJ37_RS11755_PKS_AT.1,181.4,8.80E-56,—,2430276,2431107
+11,BMJ37_RS11785,,alpha/beta fold hydrolase,Abhydrolase_1,,nrpspksdomains_BMJ37_RS11785_Abhydrolase_1.1,51.2,4.40E-16,—,2435421,2435784
+13,BMJ37_RS15400,,amino acid adenylation domain-containing protein,Thioesterase,,nrpspksdomains_BMJ37_RS15400_Thioesterase.1,126.7,6.00E-39,—,3112795,3113482
+13,BMJ37_RS15400,,amino acid adenylation domain-containing protein,PCP,,nrpspksdomains_BMJ37_RS15400_PCP.2,87.6,1.40E-27,—,3113539,3113746
+13,BMJ37_RS15400,,amino acid adenylation domain-containing protein,AMP-binding,,nrpspksdomains_BMJ37_RS15400_AMP-binding.2,364.2,2.30E-111,Thr (score=1.00),3114067,3115315
+13,BMJ37_RS15400,,amino acid adenylation domain-containing protein,Condensation,Condensation_LCL,nrpspksdomains_BMJ37_RS15400_Condensation_LCL.1,363.7,2.00E-111,—,3115825,3116728
+13,BMJ37_RS15400,,amino acid adenylation domain-containing protein,PCP,,nrpspksdomains_BMJ37_RS15400_PCP.1,84.9,1.00E-26,—,3116770,3116974
+13,BMJ37_RS15400,,amino acid adenylation domain-containing protein,AMP-binding,,nrpspksdomains_BMJ37_RS15400_AMP-binding.1,377.8,1.70E-115,Gly (score=1.00),3117289,3118486
+13,BMJ37_RS15400,,amino acid adenylation domain-containing protein,Condensation,Condensation_Starter,nrpspksdomains_BMJ37_RS15400_Condensation_Starter.1,341.8,1.20E-104,—,3118972,3119842
+13,BMJ37_RS15405,,isochorismatase,PP-binding,,nrpspksdomains_BMJ37_RS15405_PP-binding.1,36.1,1.90E-11,—,3119925,3120111
+13,BMJ37_RS15410,,"(2,3-dihydroxybenzoyl)adenylate synthase",AMP-binding,,nrpspksdomains_BMJ37_RS15410_AMP-binding.1,280.5,6.20E-86,"2,3-dohBza (score=1.00)",3121134,3122346
+13,BMJ37_RS15420,,"2,3-dihydro-2,3-dihydroxybenzoate dehydrogenase",PKS_KR,,nrpspksdomains_BMJ37_RS15420_PKS_KR.1,49.8,1.20E-15,—,3123971,3124436
+13,BMJ37_RS15520,,SDR family oxidoreductase,PKS_KR,,nrpspksdomains_BMJ37_RS15520_PKS_KR.1,27.9,6.40E-09,—,3141350,3141848
+14,BMJ37_RS17090,,thioesterase II family protein,Thioesterase,,nrpspksdomains_BMJ37_RS17090_Thioesterase.1,130.7,3.70E-40,—,3440129,3440801
+14,BMJ37_RS17110,,non-ribosomal peptide synthetase,TIGR01720,,nrpspksdomains_BMJ37_RS17110_TIGR01720.1,91.2,2.00E-28,—,3446367,3446769
+14,BMJ37_RS17110,,non-ribosomal peptide synthetase,Epimerization,,nrpspksdomains_BMJ37_RS17110_Epimerization.1,351.4,2.50E-107,—,3446778,3447663
+14,BMJ37_RS17110,,non-ribosomal peptide synthetase,PCP,,nrpspksdomains_BMJ37_RS17110_PCP.2,54.5,3.20E-17,—,3447708,3447903
+14,BMJ37_RS17110,,non-ribosomal peptide synthetase,AMP-binding,,nrpspksdomains_BMJ37_RS17110_AMP-binding.2,337.4,3.30E-103,Asn (score=1.00),3448224,3449388
+14,BMJ37_RS17110,,non-ribosomal peptide synthetase,Condensation,Condensation_LCL,nrpspksdomains_BMJ37_RS17110_Condensation_LCL.1,303.9,3.40E-93,—,3449889,3450732
+14,BMJ37_RS17110,,non-ribosomal peptide synthetase,PCP,,nrpspksdomains_BMJ37_RS17110_PCP.1,67.2,3.60E-21,—,3450777,3450981
+14,BMJ37_RS17110,,non-ribosomal peptide synthetase,AMP-binding,,nrpspksdomains_BMJ37_RS17110_AMP-binding.1,370.1,3.70E-113,4-ohGln (score=0.70),3451299,3452451
+14,BMJ37_RS17115,,non-ribosomal peptide synthetase,Condensation,Condensation_LCL,nrpspksdomains_BMJ37_RS17115_Condensation_LCL.3,124.7,1.30E-38,—,3453374,3453824
+14,BMJ37_RS17115,,non-ribosomal peptide synthetase,PCP,,nrpspksdomains_BMJ37_RS17115_PCP.3,51.4,2.80E-16,—,3453872,3454073
+14,BMJ37_RS17115,,non-ribosomal peptide synthetase,AMP-binding,,nrpspksdomains_BMJ37_RS17115_AMP-binding.4,364.9,1.40E-111,Ser (score=0.80),3454385,3455564
+14,BMJ37_RS17115,,non-ribosomal peptide synthetase,Condensation,Condensation_LCL,nrpspksdomains_BMJ37_RS17115_Condensation_LCL.2,280.5,4.40E-86,—,3456062,3456914
+14,BMJ37_RS17115,,non-ribosomal peptide synthetase,PCP,,nrpspksdomains_BMJ37_RS17115_PCP.2,51.0,4.00E-16,—,3456959,3457166
+14,BMJ37_RS17115,,non-ribosomal peptide synthetase,AMP-binding,,nrpspksdomains_BMJ37_RS17115_AMP-binding.3,310.5,4.70E-95,Cys (score=1.00),3457496,3458648
+14,BMJ37_RS17115,,non-ribosomal peptide synthetase,Condensation,Condensation_LCL,nrpspksdomains_BMJ37_RS17115_Condensation_LCL.1,279.1,1.20E-85,—,3459989,3460829
+14,BMJ37_RS17115,,non-ribosomal peptide synthetase,PP-binding,,nrpspksdomains_BMJ37_RS17115_PP-binding.2,48.7,2.20E-15,—,3460886,3461078
+14,BMJ37_RS17115,,non-ribosomal peptide synthetase,AMP-binding,,nrpspksdomains_BMJ37_RS17115_AMP-binding.2,372.3,8.40E-114,Ser (score=0.70),3461405,3462602
+14,BMJ37_RS17115,,non-ribosomal peptide synthetase,Condensation,Condensation_DCL,nrpspksdomains_BMJ37_RS17115_Condensation_DCL.1,295.5,1.30E-90,—,3463082,3463970
+14,BMJ37_RS17115,,non-ribosomal peptide synthetase,TIGR01720,,nrpspksdomains_BMJ37_RS17115_TIGR01720.1,105.5,7.50E-33,—,3464033,3464468
+14,BMJ37_RS17115,,non-ribosomal peptide synthetase,Epimerization,,nrpspksdomains_BMJ37_RS17115_Epimerization.1,311.3,3.50E-95,—,3464483,3465350
+14,BMJ37_RS17115,,non-ribosomal peptide synthetase,PCP,,nrpspksdomains_BMJ37_RS17115_PCP.1,53.2,7.80E-17,—,3465392,3465590
+14,BMJ37_RS17115,,non-ribosomal peptide synthetase,AMP-binding,,nrpspksdomains_BMJ37_RS17115_AMP-binding.1,307.9,2.90E-94,Cys (score=1.00),3465920,3467072
+14,BMJ37_RS17115,,non-ribosomal peptide synthetase,Heterocyclization,,nrpspksdomains_BMJ37_RS17115_Heterocyclization.1,298.9,1.40E-91,—,3467555,3468449
+14,BMJ37_RS17115,,non-ribosomal peptide synthetase,PP-binding,,nrpspksdomains_BMJ37_RS17115_PP-binding.1,37.0,9.90E-12,—,3468518,3468704
+14,BMJ37_RS17115,,non-ribosomal peptide synthetase,CAL_domain,,nrpspksdomains_BMJ37_RS17115_CAL_domain.1,232.9,1.30E-71,—,3469040,3469958
+15,BMJ37_RS18390,,transaminase BacF,Aminotran_1_2,,nrpspksdomains_BMJ37_RS18390_Aminotran_1_2.1,253.0,1.60E-77,—,3708448,3709498
+15,BMJ37_RS18405,bacC,dihydroanticapsin 7-dehydrogenase,PKS_KR,,nrpspksdomains_BMJ37_RS18405_PKS_KR.1,35.4,3.10E-11,—,3712637,3712964
+15,BMJ37_RS18480,rfbD,dTDP-4-dehydrorhamnose reductase,NAD_binding_4,,nrpspksdomains_BMJ37_RS18480_NAD_binding_4.1,28.1,3.50E-09,—,3729179,3729497
+15,BMJ37_RS18485,rfbB,"dTDP-glucose 4,6-dehydratase",NAD_binding_4,,nrpspksdomains_BMJ37_RS18485_NAD_binding_4.1,60.2,5.50E-19,—,3730072,3730603

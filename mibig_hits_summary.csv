@@ -1,0 +1,31 @@
+Region,BGC Type(s),Rank,MIBiG Accession,Known Compound,Cluster Type (MIBiG),Similarity (%),Gene Hits,Core Gene Hits,BLAST Score,Novel Candidate
+1,NRPS,1,BGC0000433.5,surfactin,NRPS:Type I,82,19,3,30437.0,False
+1,NRPS,2,BGC0000381.5,lichenysin,NRPS:Type I,35,5,3,11034.0,True
+2,phosphonate,1,No hit,—,—,0,0,0,0.0,True
+3,RRE-containing; azole-containing-RiPP,1,BGC0000569.5,plantazolicin,ribosomal:RiPP:LAP,100,12,3,5436.0,False
+3,RRE-containing; azole-containing-RiPP,2,BGC0001173.5,plantazolicin,ribosomal:RiPP:LAP,83,10,3,3441.0,False
+4,PKS-like,1,BGC0000693.5,butirosin A/butirosin B,saccharide,7,2,0,1038.0,True
+4,PKS-like,2,BGC0002122.2,gramicidin S,NRPS:Type I,6,2,0,496.0,True
+5,terpene,1,No hit,—,—,0,0,0,0.0,True
+6,transAT-PKS,1,BGC0000181.5,macrolactin H,PKS,100,10,7,34956.0,False
+6,transAT-PKS,2,BGC0001383.3,macrolactin H/macrolactin B/macrolactin 1c/macrolactin E,PKS,100,9,7,34181.0,False
+6,transAT-PKS,3,BGC0001069.5,chivosazol,NRPS:Type I+PKS:Trans-AT type I,33,3,3,2841.0,True
+7,transAT-PKS; T3PKS; NRPS,1,BGC0001089.5,bacillaene,NRPS:Type I+PKS:Type I,100,14,9,46663.0,False
+7,transAT-PKS; T3PKS; NRPS,2,BGC0001520.3,aurantinin B/aurantinin C/aurantinin D,PKS,28,8,4,5281.0,True
+7,transAT-PKS; T3PKS; NRPS,3,BGC0001470.5,macrobrevin,PKS:Trans-AT type I,40,7,4,3968.0,True
+8,NRPS; transAT-PKS; betalactone,1,BGC0001095.5,fengycin,NRPS:Type I,100,16,8,35349.0,False
+8,NRPS; transAT-PKS; betalactone,2,BGC0000407.5,plipastatin,NRPS:Type I,100,14,7,22909.0,False
+8,NRPS; transAT-PKS; betalactone,3,BGC0001090.5,bacillomycin D,NRPS:Type I+PKS,100,11,5,34880.0,False
+9,terpene,1,No hit,—,—,0,0,0,0.0,True
+10,T3PKS,1,No hit,—,—,0,0,0,0.0,True
+11,transAT-PKS,1,BGC0000176.5,difficidin,PKS,100,15,8,44664.0,False
+11,transAT-PKS,2,BGC0001520.3,aurantinin B/aurantinin C/aurantinin D,PKS,21,5,3,4606.0,True
+11,transAT-PKS,3,BGC0001089.5,bacillaene,NRPS:Type I+PKS:Type I,42,5,3,6646.0,True
+12,terpene-precursor,1,No hit,—,—,0,0,0,0.0,True
+13,terpene-precursor; NRP-metallophore; NRPS; RiPP-like,1,BGC0000309.5,bacillibactin,NRPS:Type I,100,7,3,6026.0,False
+13,terpene-precursor; NRP-metallophore; NRPS; RiPP-like,2,BGC0002695.2,bacillibactin/bacillibactin E/bacillibactin F,NRPS:Type I,70,7,3,5378.0,False
+13,terpene-precursor; NRP-metallophore; NRPS; RiPP-like,3,BGC0000401.5,paenibactin,NRPS:Type I,100,6,3,5101.0,False
+14,NRPS,1,No hit,—,—,0,0,0,0.0,True
+15,other,1,BGC0001184.4,bacilysin,other:other,100,7,1,4632.0,False
+15,other,2,BGC0000888.5,bacilysin,other:other,100,5,1,2832.0,False
+15,other,3,BGC0000796.3,S-layer glycan,saccharide,14,3,0,839.0,True

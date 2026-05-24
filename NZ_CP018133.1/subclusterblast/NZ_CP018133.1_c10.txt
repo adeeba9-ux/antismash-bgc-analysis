@@ -1,0 +1,60 @@
+ClusterBlast scores for NZ_CP018133.1
+
+Table of genes, locations, strands and annotations of query cluster:
+BMJ37_RS10660	2189575	2190061	-	dihydrofolate reductase	
+BMJ37_RS10665	2190057	2190852	-	thymidylate synthase	
+BMJ37_RS10670	2190951	2191560	-	YpjP family protein	
+BMJ37_RS10675	2191822	2192593	-	class I SAM-dependent methyltransferase	
+BMJ37_RS10680	2192632	2193067	-	BrxA/BrxB family bacilliredoxin	
+BMJ37_RS10685	2193148	2194825	-	dihydroxy-acid dehydratase	
+BMJ37_RS10690	2195077	2196211	-	conserved virulence factor C family protein	
+BMJ37_RS10695	2196279	2196888	-	HD domain-containing protein	
+BMJ37_RS10700	2196899	2197382	-	glutathione peroxidase	
+BMJ37_RS10705	2197665	2198571	+	homoserine O-acetyltransferase MetA	
+BMJ37_RS10710	2198795	2199938	+	diglucosyl diacylglycerol synthase	
+BMJ37_RS19895	2200032	2200144	+	hypothetical protein	
+BMJ37_RS10715	2200159	2200360	+	cold-shock protein CspD	
+BMJ37_RS10720	2200411	2200594	-	hypothetical protein	
+BMJ37_RS10725	2200755	2201013	+	DUF2564 family protein	
+BMJ37_RS10730	2201039	2201222	-	zinc-finger domain-containing protein	
+BMJ37_RS10735	2201224	2201896	-	ribonuclease H family protein	
+BMJ37_RS10740	2201977	2202658	+	queuosine precursor transporter	
+BMJ37_RS10745	2202664	2203057	+	reverse transcriptase-like protein	
+BMJ37_RS10750	2203108	2203237	+	small, acid-soluble spore protein L	
+BMJ37_RS10755	2203242	2204130	-	5'-3' exonuclease	
+BMJ37_RS10760	2204223	2204367	-	hypothetical protein	
+BMJ37_RS10765	2204443	2204701	-	YpbS family protein	
+BMJ37_RS10770	2204768	2208350	-	dynamin GTPase	
+BMJ37_RS10775	2208532	2208628	-	Fur-regulated basic protein FbpC	
+BMJ37_RS10780	2208700	2209207	-	isoprenylcysteine carboxyl methyltransferase family protein	
+BMJ37_RS10785	2209206	2210307	-	type III polyketide synthase	
+BMJ37_RS10790	2210473	2211082	+	GNAT family N-acetyltransferase	
+BMJ37_RS10795	2211110	2211419	-	MGMT family protein	
+BMJ37_RS10800	2211641	2211905	+	hypothetical protein	
+BMJ37_RS10815	2212633	2213197	-	cysteine hydrolase family protein	
+BMJ37_RS10825	2213719	2215024	-	xanthine permease PbuX	
+BMJ37_RS10830	2215020	2215605	-	xanthine phosphoribosyltransferase	
+BMJ37_RS10835	2215936	2217439	-	carboxypeptidase M32	
+BMJ37_RS10840	2217550	2219470	-	ATP-dependent DNA helicase	
+BMJ37_RS10845	2219573	2219765	-	hypothetical protein	
+BMJ37_RS10850	2219931	2220084	+	YpzG family protein	
+BMJ37_RS10855	2220124	2221291	-	THUMP domain-containing class I SAM-dependent RNA methyltransferase	
+BMJ37_RS10865	2221824	2222124	-	cell division regulator GpsB	
+BMJ37_RS10870	2222203	2222752	-	SLOG family protein	
+BMJ37_RS10875	2222840	2223077	-	spore coat protein CotD	
+BMJ37_RS19900	2223160	2223268	-	hypothetical protein	
+BMJ37_RS10880	2223389	2224628	-	ribonuclease H-like domain-containing protein	
+BMJ37_RS10885	2224647	2226894	-	DEAD/DEAH box helicase	
+BMJ37_RS10890	2226992	2227499	-	PTS sugar transporter subunit IIA	
+BMJ37_RS10895	2227637	2228051	+	Hsp20/alpha crystallin family protein	
+BMJ37_RS10900	2228080	2228548	-	YppG family protein	
+BMJ37_RS10905	2228734	2228917	+	YppF family protein	
+BMJ37_RS10910	2228955	2229324	-	YppE family protein	
+BMJ37_RS10915	2229369	2229615	-	DUF5446 family protein	
+BMJ37_RS10920	2229820	2229925	+	acid-soluble spore protein SspM	
+
+
+Significant hits: 
+
+
+Details:

@@ -1,0 +1,919 @@
+ClusterBlast scores for NZ_CP018133.1
+
+Table of genes, locations, strands and annotations of query cluster:
+BMJ37_RS15220	3079292	3079511	-	hypothetical protein	
+BMJ37_RS15225	3079753	3082156	+	Na+/H+ antiporter subunit A	
+BMJ37_RS15230	3082152	3082584	+	Na(+)/H(+) antiporter subunit B	
+BMJ37_RS15235	3082583	3082925	+	Na(+)/H(+) antiporter subunit C	
+BMJ37_RS15240	3082917	3084399	+	Na+/H+ antiporter subunit D	
+BMJ37_RS15245	3084404	3084881	+	Na+/H+ antiporter subunit E	
+BMJ37_RS15250	3084880	3085165	+	Na(+)/H(+) antiporter subunit F1	
+BMJ37_RS15255	3085148	3085523	+	monovalent cation/H(+) antiporter subunit G	
+BMJ37_RS15260	3085562	3085946	-	hotdog fold thioesterase	
+BMJ37_RS15265	3085967	3086612	-	two-component system response regulator ComA	
+BMJ37_RS15270	3086692	3088984	-	sensor histidine kinase	
+BMJ37_RS15275	3088995	3089160	-	competence pheromone ComX	
+BMJ37_RS15280	3089159	3090071	-	polyprenyl synthetase family protein	
+BMJ37_RS15285	3090222	3090363	-	degradation enzyme regulation protein DegQ	
+BMJ37_RS15295	3090828	3091170	+	YuzC family spore coat inner layer protein	
+BMJ37_RS15300	3091176	3092400	-	EAL and HDOD domain-containing protein	
+BMJ37_RS15305	3092529	3093996	-	nicotinate phosphoribosyltransferase	
+BMJ37_RS15310	3094013	3094565	-	cysteine hydrolase family protein	
+BMJ37_RS15315	3094661	3095060	-	YueI family protein	
+BMJ37_RS15320	3095125	3095374	-	YueH family protein	
+BMJ37_RS15325	3095445	3095667	-	spore germination protein	
+BMJ37_RS15330	3095728	3096835	-	AI-2E family transporter	
+BMJ37_RS15335	3096970	3097207	-	DUF2642 domain-containing protein	
+BMJ37_RS15340	3097344	3097875	-	HD domain-containing protein	
+BMJ37_RS15345	3098039	3098771	-	(S)-benzoin forming benzil reductase	
+BMJ37_RS15350	3098831	3099305	-	type VII secretion protein EssA	
+BMJ37_RS15355	3099312	3102438	-	type VII secretion protein EsaA	
+BMJ37_RS15360	3102434	3106910	-	type VII secretion protein EssC	
+BMJ37_RS15365	3106964	3108251	-	type VII secretion protein EssB	
+BMJ37_RS15370	3108265	3108505	-	ESX secretion system protein YukD	
+BMJ37_RS15375	3108580	3108874	-	WXG100 family type VII secretion target	
+BMJ37_RS15380	3109188	3110418	+	PucR family transcriptional regulator	
+BMJ37_RS15385	3110521	3111652	+	alanine dehydrogenase	
+BMJ37_RS15390	3111770	3112448	+	YukJ family protein	
+BMJ37_RS15395	3112492	3112708	-	MbtH family protein	
+BMJ37_RS15400	3112726	3119854	-	amino acid adenylation domain-containing protein	
+BMJ37_RS15405	3119868	3120795	-	isochorismatase	
+BMJ37_RS15410	3120813	3122439	-	(2,3-dihydroxybenzoyl)adenylate synthase	
+BMJ37_RS15415	3122457	3123654	-	isochorismate synthase DhbC	
+BMJ37_RS15420	3123677	3124463	-	2,3-dihydro-2,3-dihydroxybenzoate dehydrogenase	
+BMJ37_RS15425	3124598	3125468	-	alpha/beta hydrolase	
+BMJ37_RS15430	3125644	3126241	-	sulfite oxidase-like oxidoreductase	
+BMJ37_RS15435	3126340	3126934	+	biotin transporter BioY	
+BMJ37_RS15440	3126980	3128309	-	Na+/H+ antiporter NhaC family protein	
+BMJ37_RS15445	3128441	3129932	-	leucyl aminopeptidase	
+BMJ37_RS15450	3130079	3130556	+	divergent PAP2 family protein	
+BMJ37_RS15455	3130585	3131227	-	3D domain-containing protein	
+BMJ37_RS15460	3131327	3131648	-	YuiB family protein	
+BMJ37_RS19930	3131716	3131842	-	YuiA family protein	
+BMJ37_RS15465	3132016	3133237	-	NAD(P)/FAD-dependent oxidoreductase	
+BMJ37_RS15475	3133548	3134544	+	ferredoxin--NADP reductase 2	
+BMJ37_RS20060	3134584	3134728	-	hypothetical protein	
+BMJ37_RS15480	3134945	3135926	+	GMP reductase	
+BMJ37_RS15485	3135987	3136209	-	DUF5970 family protein	
+BMJ37_RS15490	3136225	3136753	-	stage II sporulation protein M	
+BMJ37_RS15495	3136749	3137454	-	ABC transporter ATP-binding protein	
+BMJ37_RS15500	3137446	3139102	-	hypothetical protein	
+BMJ37_RS15505	3139184	3139520	-	uberolysin/carnocyclin family circular bacteriocin	
+BMJ37_RS15510	3139587	3140160	-	hypothetical protein	
+BMJ37_RS15515	3140418	3140958	-	GNAT family N-acetyltransferase	
+BMJ37_RS15520	3141332	3142094	+	SDR family oxidoreductase	
+BMJ37_RS15525	3142236	3142599	-	HesB/IscA family protein	
+BMJ37_RS15530	3142675	3143530	-	diaminopimelate epimerase	
+
+
+Significant hits: 
+1. BGC0000309.5	bacillibactin
+2. BGC0002695.2	bacillibactin/bacillibactin E/bacillibactin F
+3. BGC0000401.5	paenibactin
+4. BGC0001185.5	bacillibactin
+5. BGC0000616.4	amylocyclicin
+6. BGC0000368.5	griseobactin
+7. BGC0002324.3	myxochelin B/myxochelin N/myxochelin O/myxochelin P/myxochelin Q/myxochelin A
+8. BGC0001345.5	myxochelin A/myxochelin B
+9. BGC0002492.3	myxochelin B/myxochelin A
+10. BGC0002688.2	benarthin/dibenarthin
+11. BGC0002528.3	aminochelin/azotochelin/protochelin
+12. BGC0000359.5	Fuscachelin A/Fuscachelin B/Fuscachelin C
+13. BGC0000392.5	mirubactin
+14. BGC0002491.3	myxochelin B/myxochelin A/pseudochelin A
+15. BGC0001890.3	Amphi-enterobactin 1/amphi-enterobactin 2/amphi-enterobactin 3/amphi-enterobactin 4
+16. BGC0002014.3	pepticinnamin E
+17. BGC0002373.3	bonnevillamide D/bonnevillamide E
+18. BGC0002689.2	2,3-dihydroxybenzoylserine
+19. BGC0002413.3	frederiksenibactin
+20. BGC0001502.4	amonabactin P 750
+21. BGC0002679.2	chromobactin
+22. BGC0001437.5	obafluorin
+23. BGC0001444.5	caboxamycin
+24. BGC0001213.5	nataxazole
+25. BGC0002493.3	parabactin
+26. BGC0001370.4	lipopeptide 8D1-1/lipopeptide 8D1-2
+27. BGC0000315.5	CDA1b/CDA2a/CDA2b/CDA3a/CDA3b/CDA4a/CDA4b
+28. BGC0001214.5	marformycin A/marformycin B/marformycin C/marformycin D/marformycin E/marformycin F
+29. BGC0000374.5	hormaomycin/hormaomycin A1/hormaomycin A2/hormaomycin A3/hormaomycin A4/hormaomycin A5/hormaomycin A6
+30. BGC0001967.4	acyldepsipeptide 1
+31. BGC0000379.5	glycinocin A
+32. BGC0000296.5	actinomycin D
+33. BGC0000341.5	enduracidin A/enduracidin B
+34. BGC0000415.5	quinomycin
+35. BGC0000460.5	vulnibactin
+36. BGC0001292.5	A33853
+37. BGC0001783.5	streptonigrin
+38. BGC0001848.4	diazaquinomycin H/diazaquinomycin J
+39. BGC0001850.4	diazaquinomycin A/diazaquinomycin E/diazaquinomycin F/diazaquinomycin G
+40. BGC0001731.5	paulomycin
+41. BGC0001732.5	paulomycin
+42. BGC0000032.5	A23187
+43. BGC0001675.5	murayaquinone
+44. BGC0001652.5	limazepine C/limazepine D/limazepine E/limazepine F/limazepine A
+45. BGC0000352.5	fimsbactin A
+46. BGC0002476.2	enterobactin
+47. BGC0002696.2	heterobactin B/heterobactin S2
+48. BGC0000371.5	heterobactin A/heterobactin S2
+49. BGC0002494.3	vibriobactin
+50. BGC0000454.5	vanchrobactin
+
+
+Details:
+
+>>
+1. BGC0000309.5
+Source: bacillibactin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 7
+Cumulative BLAST score: 6026.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15395	BSU_31959	58	93	94.36619718309859	7.26e-27
+BMJ37_RS15400	BSU_31960	70	3347	100.12631578947368	0.0
+BMJ37_RS15405	BSU_31970	72	463	101.29870129870129	1.29e-165
+BMJ37_RS15410	BSU_31980	81	893	98.52125693160814	0.0
+BMJ37_RS15415	BSU_31990	65	512	99.2462311557789	3.08e-182
+BMJ37_RS15420	BSU_32000	70	359	100.0	2.91e-126
+BMJ37_RS15425	BSU_32010	64	359	93.07958477508652	3.21e-125
+
+
+
+>>
+2. BGC0002695.2
+Source: bacillibactin/bacillibactin E/bacillibactin F
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 7
+Cumulative BLAST score: 5378.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15395	HOO54_19910	55	87	90.14084507042254	1.48e-24
+BMJ37_RS15400	HOO54_19915	63	2993	100.29473684210527	0.0
+BMJ37_RS15405	HOO54_19920	58	382	99.67532467532467	5.99e-134
+BMJ37_RS15410	HOO54_19925	75	816	99.26062846580407	9.97e-298
+BMJ37_RS15415	HOO54_19930	59	456	100.75376884422111	3.14e-160
+BMJ37_RS15420	HOO54_19935	64	314	98.08429118773945	1.51e-108
+BMJ37_RS15425	HOO54_19940	60	330	94.11764705882352	9.83e-114
+
+
+
+>>
+3. BGC0000401.5
+Source: paenibactin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 6
+Cumulative BLAST score: 5101.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15400	AEI70245.1	63	2935	99.28421052631579	0.0
+BMJ37_RS15405	AEI70244.1	55	369	103.24675324675326	2.16e-128
+BMJ37_RS15410	AEI70243.1	72	784	98.52125693160814	9.52e-285
+BMJ37_RS15415	AEI70242.1	52	407	103.5175879396985	1.89e-140
+BMJ37_RS15420	AEI70241.1	66	323	98.46743295019157	8.14e-112
+BMJ37_RS15425	AEI70240.1	55	283	92.38754325259517	5.87e-95
+
+
+
+>>
+4. BGC0001185.5
+Source: bacillibactin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 7573.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15400	RBAM_029010	99	4634	100.0	0.0
+BMJ37_RS15405	RBAM_029020	98	606	100.0	3.37e-222
+BMJ37_RS15410	RBAM_029030	99	1084	100.0	0.0
+BMJ37_RS15415	RBAM_029040	99	767	100.0	5.07e-283
+BMJ37_RS15420	RBAM_029050	98	482	98.08429118773945	8.99e-175
+
+
+
+>>
+5. BGC0000616.4
+Source: amylocyclicin
+Type: ribosomal:unmodified
+Number of proteins with BLAST hits to this cluster: 6
+Cumulative BLAST score: 2393.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15485	RBAM_029190	100	131	100.0	4.87e-42
+BMJ37_RS15490	RBAM_029200	97	271	85.14285714285714	1.06e-94
+BMJ37_RS15495	RBAM_029210	98	441	100.0	1.37e-159
+BMJ37_RS15500	RBAM_029220	99	1025	100.0	0.0
+BMJ37_RS15505	RBAM_029230	100	187	100.0	5.78e-63
+BMJ37_RS15510	RBAM_029240	98	338	100.0	4.88e-120
+
+
+
+>>
+6. BGC0000368.5
+Source: griseobactin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 3507.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15400	CBA63680.1	47	1937	104.29473684210527	0.0
+BMJ37_RS15405	CBA63658.1	51	237	67.53246753246754	5.39e-78
+BMJ37_RS15410	CBA63660.1	67	703	97.78188539741221	8.37e-253
+BMJ37_RS15415	CBA63662.1	51	365	96.73366834170855	4.15e-124
+BMJ37_RS15420	CBA63665.1	57	265	100.38314176245211	7.87e-89
+
+
+
+>>
+7. BGC0002324.3
+Source: myxochelin B/myxochelin N/myxochelin O/myxochelin P/myxochelin Q/myxochelin A
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 1873.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	JQX13_35815	57	351	96.1038961038961	1.17e-121
+BMJ37_RS15410	JQX13_35810	70	762	98.33641404805915	5.54e-276
+BMJ37_RS15415	JQX13_35805	54	426	101.00502512562815	6.27e-148
+BMJ37_RS15420	JQX13_35800	68	334	98.46743295019157	2.77e-116
+
+
+
+>>
+8. BGC0001345.5
+Source: myxochelin A/myxochelin B
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 1845.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	AAG31129.1	53	334	99.02597402597402	1.03e-114
+BMJ37_RS15410	AAG31128.1	70	777	98.33641404805915	5.02e-282
+BMJ37_RS15415	AAG31127.1	54	421	101.25628140703517	4.13e-146
+BMJ37_RS15420	AAG31126.1	64	313	98.85057471264368	6.34e-108
+
+
+
+>>
+9. BGC0002492.3
+Source: myxochelin B/myxochelin A
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 1802.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	MXAN_3644	54	348	99.02597402597402	1.67e-120
+BMJ37_RS15410	MXAN_3645	67	737	99.44547134935306	2.77e-266
+BMJ37_RS15415	MXAN_3646	55	409	97.48743718592965	1.78e-141
+BMJ37_RS15420	MXAN_3647	65	308	98.08429118773945	2.97e-106
+
+
+
+>>
+10. BGC0002688.2
+Source: benarthin/dibenarthin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 3251.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15400	EV45_RS28710	48	2045	104.25263157894737	0.0
+BMJ37_RS15405	EV45_RS28700	53	247	68.18181818181817	5.58e-82
+BMJ37_RS15410	EV45_RS28695	62	650	98.33641404805915	1.21e-232
+BMJ37_RS15415	EV45_RS28690	47	309	105.52763819095476	3.7e-102
+
+
+
+>>
+11. BGC0002528.3
+Source: aminochelin/azotochelin/protochelin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 1546.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	AvCA_21200	46	268	92.85714285714286	3.97e-89
+BMJ37_RS15410	AvCA_21210	63	694	97.78188539741221	2.91e-249
+BMJ37_RS15415	AvCA_21220	51	335	94.22110552763819	1.9e-112
+BMJ37_RS15420	AvCA_21180	53	249	96.93486590038314	6.32e-83
+
+
+
+>>
+12. BGC0000359.5
+Source: Fuscachelin A/Fuscachelin B/Fuscachelin C
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 1272.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15410	Tfu_1871	62	671	99.63031423290202	2.23e-240
+BMJ37_RS15415	Tfu_1872	47	335	97.48743718592965	1.37e-112
+BMJ37_RS15420	Tfu_1873	55	266	97.70114942528735	1.64e-89
+
+
+
+>>
+13. BGC0000392.5
+Source: mirubactin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 1096.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15410	Amir_2726	56	577	99.63031423290202	3.96e-203
+BMJ37_RS15415	Amir_2727	50	260	71.10552763819096	6.2e-82
+BMJ37_RS15420	Amir_2728	56	259	96.55172413793103	5.42e-87
+
+
+
+>>
+14. BGC0002491.3
+Source: myxochelin B/myxochelin A/pseudochelin A
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 1205.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	TW75_20435	48	279	99.02597402597402	1.93e-93
+BMJ37_RS15410	TW75_20430	51	506	100.0	2.15e-175
+BMJ37_RS15415	TW75_20480	46	214	62.562814070351756	1.62e-65
+BMJ37_RS15420	TW75_20450	46	206	96.93486590038314	5.94e-66
+
+
+
+>>
+15. BGC0001890.3
+Source: Amphi-enterobactin 1/amphi-enterobactin 2/amphi-enterobactin 3/amphi-enterobactin 4
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 1189.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	VIBHAR_01400	52	305	96.42857142857143	1.04e-103
+BMJ37_RS15410	VIBHAR_01399	54	569	98.70609981515712	4.43e-200
+BMJ37_RS15415	VIBHAR_01398	46	315	97.48743718592965	1.02e-104
+
+
+
+>>
+16. BGC0002014.3
+Source: pepticinnamin E
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1666.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15395	OK006_RS36470	61	93	92.95774647887323	6.88e-27
+BMJ37_RS15400	OK006_RS36465	46	1573	83.53684210526315	0.0
+
+
+
+>>
+17. BGC0002373.3
+Source: bonnevillamide D/bonnevillamide E
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1495.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15395	QVQ62849.1	61	93	92.95774647887323	7.87e-27
+BMJ37_RS15400	QVQ62855.1	47	1402	74.61052631578947	0.0
+
+
+
+>>
+18. BGC0002689.2
+Source: 2,3-dihydroxybenzoylserine
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 1100.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	Smlt2820	48	206	68.18181818181817	9.24e-66
+BMJ37_RS15410	Smlt2821	60	622	96.11829944547135	7.72e-221
+BMJ37_RS15420	Smlt2817	58	272	99.23371647509579	6.67e-92
+
+
+
+>>
+19. BGC0002413.3
+Source: frederiksenibactin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 1027.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	DJ58_4249	49	298	96.42857142857143	9.58e-101
+BMJ37_RS15410	DJ58_4250	51	531	100.0	5.17e-185
+BMJ37_RS15420	DJ58_4248	46	198	97.70114942528735	5.14e-63
+
+
+
+>>
+20. BGC0001502.4
+Source: amonabactin P 750
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 1002.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	AHA_2477	47	285	98.05194805194806	1.59e-95
+BMJ37_RS15410	AHA_2478	52	523	98.52125693160814	7.46e-182
+BMJ37_RS15420	AHA_2475	46	194	96.55172413793103	1.55e-61
+
+
+
+>>
+21. BGC0002679.2
+Source: chromobactin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 994.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	CV_1483	46	286	96.75324675324676	4.83e-96
+BMJ37_RS15410	CV_1484	50	507	97.96672828096118	6.46e-176
+BMJ37_RS15420	CV_1482	46	201	99.23371647509579	7.01e-64
+
+
+
+>>
+22. BGC0001437.5
+Source: obafluorin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 943.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	AQZ26588.1	49	192	69.48051948051948	1.96e-60
+BMJ37_RS15410	AQZ26587.1	53	552	97.04251386321626	3.28e-179
+BMJ37_RS15420	AQZ26590.1	48	199	95.01915708812261	4.23e-63
+
+
+
+>>
+23. BGC0001444.5
+Source: caboxamycin
+Type: other:shikimate-derived
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 1030.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	DT87_23875	51	234	68.18181818181817	7.52e-77
+BMJ37_RS15410	DT87_23850	49	518	101.10905730129389	5.57e-180
+BMJ37_RS15420	DT87_23870	59	278	97.70114942528735	2.01e-94
+
+
+
+>>
+24. BGC0001213.5
+Source: nataxazole
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 1001.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	CF54_07350	53	238	71.75324675324676	5.18e-78
+BMJ37_RS15410	CF54_07370	48	514	97.78188539741221	1.98e-178
+BMJ37_RS15420	CF54_07355	56	249	96.55172413793103	1.7e-82
+
+
+
+>>
+25. BGC0002493.3
+Source: parabactin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 913.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	Pden_2383	49	206	68.5064935064935	5.96e-66
+BMJ37_RS15410	Pden_2386	46	466	98.8909426987061	1.12e-159
+BMJ37_RS15420	Pden_2384	53	241	98.46743295019157	7.15e-80
+
+
+
+>>
+26. BGC0001370.4
+Source: lipopeptide 8D1-1/lipopeptide 8D1-2
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 2036.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15395	ALV82382.1	59	95	97.1830985915493	1.88e-27
+BMJ37_RS15400	ALV82356.1	49	1941	94.18947368421053	0.0
+
+
+
+>>
+27. BGC0000315.5
+Source: CDA1b/CDA2a/CDA2b/CDA3a/CDA3b/CDA4a/CDA4b
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1981.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15395	CAB38589.1	62	95	92.95774647887323	1.32e-27
+BMJ37_RS15400	CAB38518.1	47	1886	99.45263157894738	0.0
+
+
+
+>>
+28. BGC0001214.5
+Source: marformycin A/marformycin B/marformycin C/marformycin D/marformycin E/marformycin F
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1965.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15395	AJV88378.1	55	88	92.95774647887323	8.18e-25
+BMJ37_RS15400	AJV88375.1	48	1877	92.92631578947368	0.0
+
+
+
+>>
+29. BGC0000374.5
+Source: hormaomycin/hormaomycin A1/hormaomycin A2/hormaomycin A3/hormaomycin A4/hormaomycin A5/hormaomycin A6
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1959.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15395	AEH41800.1	50	82	92.95774647887323	1.46e-22
+BMJ37_RS15400	AEH41793.1	49	1877	89.6842105263158	0.0
+
+
+
+>>
+30. BGC0001967.4
+Source: acyldepsipeptide 1
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1895.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15395	QED88056.1	61	92	92.95774647887323	3.77e-26
+BMJ37_RS15400	QED88054.1	48	1803	89.47368421052632	0.0
+
+
+
+>>
+31. BGC0000379.5
+Source: glycinocin A
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1832.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15395	AEG64691.1	59	88	91.54929577464789	7.96e-25
+BMJ37_RS15400	AEG64697.1	47	1744	91.1157894736842	0.0
+
+
+
+>>
+32. BGC0000296.5
+Source: actinomycin D
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1816.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15395	ADG27355.1	64	92	88.73239436619718	1.92e-26
+BMJ37_RS15400	ADG27358.1	46	1724	89.85263157894737	0.0
+
+
+
+>>
+33. BGC0000341.5
+Source: enduracidin A/enduracidin B
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1774.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15395	ABD65966.1	59	87	92.95774647887323	2.11e-24
+BMJ37_RS15400	ABD65956.1	46	1687	90.82105263157895	0.0
+
+
+
+>>
+34. BGC0000415.5
+Source: quinomycin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1326.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15400	AET98905.1	46	820	46.61052631578947	3.58e-249
+BMJ37_RS15410	AET98914.1	48	506	97.22735674676525	1.4e-175
+
+
+
+>>
+35. BGC0000460.5
+Source: vulnibactin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 774.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15410	VV2_0836	54	577	99.26062846580407	2.53e-203
+BMJ37_RS15420	VV2_0834	46	197	96.55172413793103	1.44e-62
+
+
+
+>>
+36. BGC0001292.5
+Source: A33853
+Type: other:other
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 758.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15410	ALE27504.1	47	508	99.07578558225508	7.21e-176
+BMJ37_RS15420	ALE27507.1	53	250	102.68199233716476	6.15e-83
+
+
+
+>>
+37. BGC0001783.5
+Source: streptonigrin
+Type: other:other
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 512.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	AFW04565.1	50	218	66.55844155844156	2.07e-70
+BMJ37_RS15420	AFW04566.1	60	294	97.70114942528735	3.17e-100
+
+
+
+>>
+38. BGC0001848.4
+Source: diazaquinomycin H/diazaquinomycin J
+Type: other:other
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 494.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	MicB006_2898	47	219	69.15584415584416	1.08e-70
+BMJ37_RS15420	MicB006_2899	56	275	100.0	7.79e-93
+
+
+
+>>
+39. BGC0001850.4
+Source: diazaquinomycin A/diazaquinomycin E/diazaquinomycin F/diazaquinomycin G
+Type: other:shikimate-derived
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 492.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	StrepF001_25945	48	208	66.88311688311688	1.63e-66
+BMJ37_RS15420	StrepF001_25940	58	284	97.70114942528735	1.51e-96
+
+
+
+>>
+40. BGC0001731.5
+Source: paulomycin
+Type: other:other
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 484.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	AIE54186.1	49	232	67.20779220779221	4.73e-76
+BMJ37_RS15420	AIE54187.1	55	252	96.93486590038314	6.85e-84
+
+
+
+>>
+41. BGC0001732.5
+Source: paulomycin
+Type: other:other
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 484.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	AIE54239.1	49	232	67.20779220779221	6.7e-76
+BMJ37_RS15420	AIE54240.1	55	252	96.93486590038314	6.85e-84
+
+
+
+>>
+42. BGC0000032.5
+Source: A23187
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 480.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	AEH42480.1	46	193	66.23376623376623	1.42e-60
+BMJ37_RS15420	AEH42481.1	57	287	99.61685823754789	1.04e-97
+
+
+
+>>
+43. BGC0001675.5
+Source: murayaquinone
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 471.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	AQW35049.1	48	207	67.53246753246754	6.34e-66
+BMJ37_RS15420	AQW35050.1	55	264	96.93486590038314	9.37e-89
+
+
+
+>>
+44. BGC0001652.5
+Source: limazepine C/limazepine D/limazepine E/limazepine F/limazepine A
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 402.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	AWN56705.1	46	199	66.88311688311688	8.1e-63
+BMJ37_RS15420	AWN56704.1	47	203	99.23371647509579	8.12e-65
+
+
+
+>>
+45. BGC0000352.5
+Source: fimsbactin A
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 388.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	ACIAD2775	51	204	62.33766233766234	3.59e-65
+BMJ37_RS15420	ACIAD2774	46	184	96.55172413793103	1.82e-57
+
+
+
+>>
+46. BGC0002476.2
+Source: enterobactin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 856.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15260	b0597	47	97	96.06299212598425	1.72e-26
+BMJ37_RS15405	b0595	48	280	95.77922077922078	7.17e-94
+BMJ37_RS15410	b0594	48	479	99.26062846580407	7.22e-165
+
+
+
+>>
+47. BGC0002696.2
+Source: heterobactin B/heterobactin S2
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 885.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	AWH04_05490	56	258	70.12987012987013	3e-86
+BMJ37_RS15410	AWH04_05495	58	627	99.63031423290202	1.34e-222
+
+
+
+>>
+48. BGC0000371.5
+Source: heterobactin A/heterobactin S2
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 880.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	RER_26990	56	256	70.12987012987013	1.72e-85
+BMJ37_RS15410	RER_26980	58	624	99.63031423290202	1.09e-221
+
+
+
+>>
+49. BGC0002494.3
+Source: vibriobactin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 841.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	AAC45926.1	48	268	96.42857142857143	4.56e-89
+BMJ37_RS15410	AAC45927.1	55	573	98.15157116451016	1.09e-201
+
+
+
+>>
+50. BGC0000454.5
+Source: vanchrobactin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 802.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS15405	CAJ45637.1	47	262	94.8051948051948	9.54e-87
+BMJ37_RS15410	CAJ45636.1	53	540	98.15157116451016	1.54e-188
+

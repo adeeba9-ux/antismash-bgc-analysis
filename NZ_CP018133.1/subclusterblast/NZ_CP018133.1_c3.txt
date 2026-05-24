@@ -1,0 +1,28 @@
+ClusterBlast scores for NZ_CP018133.1
+
+Table of genes, locations, strands and annotations of query cluster:
+BMJ37_RS03835	744063	747246	+	bifunctional cytochrome P450/NADPH--P450 reductase	
+BMJ37_RS03840	747725	748319	+	hypothetical protein	
+BMJ37_RS03845	748311	748623	+	winged helix-turn-helix domain-containing protein	
+BMJ37_RS03850	748623	749514	+	ABC transporter ATP-binding protein	
+BMJ37_RS03855	749528	750269	+	ABC transporter permease	
+BMJ37_RS03860	750323	751046	+	pentapeptide repeat-containing protein	
+BMJ37_RS03865	751117	751243	-	TOMM peptide plantazolicin	
+BMJ37_RS03870	752228	752933	+	Rossmann-fold NAD(P)-binding domain-containing protein	
+BMJ37_RS03875	752945	753938	+	TOMM precursor leader peptide-binding protein	
+BMJ37_RS03880	753940	755287	+	YcaO-like family protein	
+BMJ37_RS03885	755313	756123	+	SagB/ThcOx family dehydrogenase	
+BMJ37_RS03890	756167	756797	+	CPBP family glutamic-type intramembrane protease	
+BMJ37_RS03895	756821	757634	+	class I SAM-dependent methyltransferase	
+BMJ37_RS03900	758082	760011	+	lipoteichoic acid synthase	
+BMJ37_RS03905	760227	760992	+	glucose-1-phosphate cytidylyltransferase	
+BMJ37_RS03910	760998	761967	+	GDP-mannose 4,6-dehydratase	
+BMJ37_RS03915	761991	762903	+	putative nucleotide-diphospho-sugar transferase	
+BMJ37_RS03920	762931	764092	+	glycosyltransferase family 2 protein	
+BMJ37_RS03925	764107	765046	+	putative nucleotide-diphospho-sugar transferase	
+
+
+Significant hits: 
+
+
+Details:

@@ -1,0 +1,16 @@
+Region,Contig,Start (bp),End (bp),Size (bp),BGC Type(s),Candidate Kind,Protoclusters,Genes in Region,On Contig Edge
+1,NZ_CP018133.1,348326,413734,65408,NRPS,single,1,39,False
+2,NZ_CP018133.1,672034,684182,12148,phosphonate,single,1,8,False
+3,NZ_CP018133.1,742945,766123,23178,RRE-containing; azole-containing-RiPP,single/neighbouring,2,19,False
+4,NZ_CP018133.1,980656,1021901,41245,PKS-like,single,1,40,False
+5,NZ_CP018133.1,1104598,1125339,20741,terpene,single,1,22,False
+6,NZ_CP018133.1,1436548,1524779,88231,transAT-PKS,single,1,46,False
+7,NZ_CP018133.1,1749696,1859796,110100,transAT-PKS; T3PKS; NRPS,chemical_hybrid,4,55,False
+8,NZ_CP018133.1,1925623,2063455,137832,NRPS; transAT-PKS; betalactone,chemical_hybrid/neighbouring,4,65,False
+9,NZ_CP018133.1,2087008,2108892,21884,terpene,single,1,22,False
+10,NZ_CP018133.1,2189206,2230307,41101,T3PKS,single,1,52,False
+11,NZ_CP018133.1,2344945,2451119,106174,transAT-PKS,single,1,61,False
+12,NZ_CP018133.1,2474447,2495338,20891,terpene-precursor,single,1,23,False
+13,NZ_CP018133.1,3079159,3144520,65361,terpene-precursor; NRP-metallophore; NRPS; RiPP-like,chemical_hybrid/single/neighbouring,4,63,False
+14,NZ_CP018133.1,3425119,3490462,65343,NRPS,single,1,36,False
+15,NZ_CP018133.1,3690784,3732203,41419,other,single,1,42,False

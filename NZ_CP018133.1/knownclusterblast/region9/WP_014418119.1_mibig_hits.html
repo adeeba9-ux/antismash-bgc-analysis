@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" type="text/css" href="../../css/style.css">
+
+<script type="text/javascript" src="../../js/jquery.js"></script>
+<script type="text/javascript" src="../../js/jquery.tablesorter.min.js"></script>
+
+<script type="text/javascript" >
+var counter = 1;
+function addInput(divName){
+     var newdiv = document.createElement('div');
+     newdiv.innerHTML = "<b>Locus " + (counter + 1) + "</b><br> GenBank accession: <input type='text' required name='myInputs[]'> Start nt: <input type='number' name='myStartCoords[]' placeholder='N/A'> End nt: <input type='number' name='myEndCoords[]' placeholder='N/A'> <br><br>";
+     document.getElementById(divName).appendChild(newdiv);
+     counter++;
+}
+</script>
+
+<script>
+$(document).ready(function()
+    {
+        $("#myTable").tablesorter();
+    }
+);
+
+</script>
+<style>
+table {
+    border-width: thin;
+    border-spacing: 2px;
+    border-style: none;
+    border-color: black;
+}
+</style>
+</head>
+<body>
+    <table id="myTable" class="tablesorter" border=1>
+    <thead>
+    <tr>
+        <th>MIBiG Protein</th>
+        <th>Description</th>
+        <th>MIBiG Cluster</th>
+        <th>MiBiG Product</th>
+        <th>% ID</th>
+        <th>% Coverage</th>
+        <th>BLAST Score</th>
+        <th>E-value</th>
+    </tr>
+    </thead>
+    <tbody>
+    
+          <tr>
+              <td>AVE17172.1</td>
+              <td>BkdC1</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001535.3">BGC0001535.3</a></td>
+              <td>other:other</td>
+              <td>28.0</td>
+              <td>113.3</td>
+              <td>144.0</td>
+              <td>3.96e-38</td>
+          </tr>
+    
+          <tr>
+              <td>AQW44895.1</td>
+              <td>phenylpyruvate_dehydrogenase_complex,_E2_component_and_acyl_carrier_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001737.3">BGC0001737.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>31.0</td>
+              <td>99.5</td>
+              <td>145.0</td>
+              <td>4.1e-38</td>
+          </tr>
+    
+          <tr>
+              <td>AGC45625.1</td>
+              <td>alpha_keto_acid_dehydrogenase_complex,_E2_component,_dihydrolipoamide_acetyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001394.5">BGC0001394.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>30.0</td>
+              <td>100.7</td>
+              <td>135.0</td>
+              <td>1.72e-34</td>
+          </tr>
+    
+          <tr>
+              <td>ANS62971.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001567.4">BGC0001567.4</a></td>
+              <td>NRPS:Type I</td>
+              <td>38.0</td>
+              <td>41.0</td>
+              <td>113.0</td>
+              <td>1.15e-26</td>
+          </tr>
+    
+          <tr>
+              <td>ACR50769.1</td>
+              <td>E2_dihydrolipoyl_acyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000163.5">BGC0000163.5</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>112.3</td>
+              <td>87.0</td>
+              <td>2.09e-18</td>
+          </tr>
+    
+          <tr>
+              <td>AGD80611.1</td>
+              <td>transketolase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000394.5">BGC0000394.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>29.0</td>
+              <td>43.1</td>
+              <td>82.0</td>
+              <td>3.05e-16</td>
+          </tr>
+    
+          <tr>
+              <td>WP_030624999.1</td>
+              <td>2-oxo_acid_dehydrogenase_subunit_E2</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001771.4">BGC0001771.4</a></td>
+              <td>NRPS:Type I</td>
+              <td>24.0</td>
+              <td>99.5</td>
+              <td>79.0</td>
+              <td>1.41e-15</td>
+          </tr>
+    
+          <tr>
+              <td>CAE15170.1</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001736.3">BGC0001736.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>23.0</td>
+              <td>95.9</td>
+              <td>63.0</td>
+              <td>2.84e-10</td>
+          </tr>
+    
+    </tbody>
+  </table>
+</body>

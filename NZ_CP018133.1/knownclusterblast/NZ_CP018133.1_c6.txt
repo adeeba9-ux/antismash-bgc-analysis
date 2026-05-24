@@ -1,0 +1,230 @@
+ClusterBlast scores for NZ_CP018133.1
+
+Table of genes, locations, strands and annotations of query cluster:
+BMJ37_RS07505	1436616	1437528	+	1-phosphofructokinase	
+BMJ37_RS07510	1437542	1439447	+	PTS fructose transporter subunit IIABC	
+BMJ37_RS07515	1439577	1440159	+	signal peptidase I sipT	
+BMJ37_RS07520	1440196	1440466	-	hypothetical protein	
+BMJ37_RS07525	1440628	1442248	+	ABC-F family ATP-binding cassette domain-containing protein	
+BMJ37_RS07530	1442358	1443255	+	ketopantoate reductase family protein	
+BMJ37_RS07535	1443283	1444516	-	aminopeptidase	
+BMJ37_RS07540	1444616	1444751	-	protein YkpC	
+BMJ37_RS07545	1444822	1445830	-	cell shape-determining protein MreBH	
+BMJ37_RS07555	1446100	1446385	+	transcriptional regulator AbhA	
+BMJ37_RS07560	1446557	1447862	+	ATP-binding protein	
+BMJ37_RS07565	1447863	1448691	+	gamma-glutamylcyclotransferase family protein	
+BMJ37_RS07570	1448731	1449397	+	Ktr system potassium transporter KtrC	
+BMJ37_RS07575	1449545	1451279	+	adenine deaminase	
+BMJ37_RS07580	1451310	1452978	-	ribonuclease J1	
+BMJ37_RS07585	1452983	1453193	-	DNA-dependent RNA polymerase subunit epsilon	
+BMJ37_RS07590	1453547	1454321	+	Cof-type HAD-IIB family hydrolase	
+BMJ37_RS07595	1454355	1454910	-	peptide deformylase	
+BMJ37_RS07600	1455022	1455202	-	YjcZ family sporulation protein	
+BMJ37_RS07605	1455446	1456085	+	YkyA family protein	
+BMJ37_RS07615	1456548	1458855	+	ACP S-malonyltransferase	
+BMJ37_RS07620	1458876	1471134	+	SDR family NAD(P)-dependent oxidoreductase	
+BMJ37_RS07625	1471133	1475906	+	type I polyketide synthase	
+BMJ37_RS07630	1475953	1484665	+	type I polyketide synthase	
+BMJ37_RS07635	1484657	1491662	+	SDR family NAD(P)-dependent oxidoreductase	
+BMJ37_RS07640	1491685	1497397	+	type I polyketide synthase	
+BMJ37_RS07645	1497396	1504779	+	SDR family NAD(P)-dependent oxidoreductase	
+BMJ37_RS07650	1504829	1508681	+	alpha/beta fold hydrolase	
+BMJ37_RS07655	1508713	1509805	+	serine hydrolase domain-containing protein	
+BMJ37_RS07660	1510275	1511391	+	pyruvate dehydrogenase (acetyl-transferring) E1 component subunit alpha	
+BMJ37_RS07665	1511394	1512372	+	pyruvate dehydrogenase complex E1 component subunit beta	
+BMJ37_RS07670	1512494	1513823	+	pyruvate dehydrogenase complex dihydrolipoyllysine-residue acetyltransferase	
+BMJ37_RS07675	1513827	1515240	+	dihydrolipoyl dehydrogenase	
+BMJ37_RS07680	1515287	1515662	-	hypothetical protein	
+BMJ37_RS07685	1515910	1516702	+	polysaccharide deacetylase family protein	
+BMJ37_RS07690	1516815	1516935	+	GapA-binding peptide SR1P	
+BMJ37_RS07695	1516982	1518455	-	aminotransferase class I/II-fold pyridoxal phosphate-dependent enzyme	
+BMJ37_RS07700	1518634	1518901	+	UPF0223 family protein	
+BMJ37_RS07705	1518935	1519568	-	DUF1054 domain-containing protein	
+BMJ37_RS07710	1519803	1519992	+	hypothetical protein	
+BMJ37_RS07720	1520125	1520923	+	inositol-1-monophosphatase	
+BMJ37_RS07725	1520909	1521362	+	GNAT family N-acetyltransferase	
+BMJ37_RS07730	1521413	1522979	-	M4 family metallopeptidase	
+BMJ37_RS07735	1523345	1523480	+	RNA polymerase sigma factor	
+BMJ37_RS07740	1523476	1523770	+	zf-HC2 domain-containing protein	
+BMJ37_RS07745	1523808	1524426	-	hypothetical protein	
+
+
+Significant hits: 
+1. BGC0000181.5	macrolactin H
+2. BGC0001383.3	macrolactin H/macrolactin B/macrolactin 1c/macrolactin E
+3. BGC0001069.5	chivosazol
+4. BGC0001089.5	bacillaene
+5. BGC0001520.3	aurantinin B/aurantinin C/aurantinin D
+6. BGC0000176.5	difficidin
+7. BGC0002087.3	gladiostatin A
+8. BGC0002083.3	gladiofungin A/gladiofungin B
+9. BGC0001099.5	kalimantacin A
+10. BGC0002810.2	hangtaimycin/deoxyhangtaimycin
+
+
+Details:
+
+>>
+1. BGC0000181.5
+Source: macrolactin H
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 10
+Cumulative BLAST score: 34956.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS07615	CAG23963.1	98	1477	100.0	0.0
+BMJ37_RS07620	CAG23964.1	97	7903	100.04895960832314	0.0
+BMJ37_RS07625	CAG23965.1	98	3071	100.0	0.0
+BMJ37_RS07630	CAG23966.1	98	5591	100.0	0.0
+BMJ37_RS07635	CAG23967.1	98	4528	100.0	0.0
+BMJ37_RS07640	CAG23968.1	98	3715	100.0	0.0
+BMJ37_RS07645	CAG23969.1	98	4791	100.0	0.0
+BMJ37_RS07650	CAG23970.2	98	2441	100.0	0.0
+BMJ37_RS07655	CAJ57404.1	98	725	100.0	3.03e-267
+BMJ37_RS07660	CAJ57405.1	100	714	100.0	6.67e-263
+
+
+
+>>
+2. BGC0001383.3
+Source: macrolactin H/macrolactin B/macrolactin 1c/macrolactin E
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 9
+Cumulative BLAST score: 34181.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS07615	AIJ04682.1	98	1479	100.0	0.0
+BMJ37_RS07620	AIJ04681.1	97	7852	100.0	0.0
+BMJ37_RS07625	AIJ04680.1	98	3056	100.0	0.0
+BMJ37_RS07630	AIJ04683.1	98	5594	100.0	0.0
+BMJ37_RS07635	AIJ04684.1	98	4531	100.0	0.0
+BMJ37_RS07640	AIJ04686.1	98	3713	100.0	0.0
+BMJ37_RS07645	AIJ04685.1	98	4787	100.0	0.0
+BMJ37_RS07650	AIJ04687.1	98	2442	100.0	0.0
+BMJ37_RS07655	AIJ04688.2	98	727	100.0	2.35e-268
+
+
+
+>>
+3. BGC0001069.5
+Source: chivosazol
+Type: NRPS:Type I+PKS:Trans-AT type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 2841.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS07615	AAY89048.1	48	719	102.734375	1.9e-251
+BMJ37_RS07625	AAY89051.1	47	631	45.9748427672956	4.29e-190
+BMJ37_RS07635	AAY89053.1	47	1491	75.40702656383891	0.0
+
+
+
+>>
+4. BGC0001089.5
+Source: bacillaene
+Type: NRPS:Type I+PKS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1664.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS07615	CAG23952.1	52	762	99.73958333333334	1.99e-269
+BMJ37_RS07625	CAG23958.2	47	902	66.98113207547169	1.18e-282
+
+
+
+>>
+5. BGC0001520.3
+Source: aurantinin B/aurantinin C/aurantinin D
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1459.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS07615	BG616_04330	51	760	99.86979166666666	3.7e-268
+BMJ37_RS07625	BG616_04370	51	699	44.9685534591195	4.78e-213
+
+
+
+>>
+6. BGC0000176.5
+Source: difficidin
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1426.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS07615	CAG23974.1	53	800	99.86979166666666	9.75e-284
+BMJ37_RS07625	CAG23978.1	46	626	49.308176100628934	3.51e-192
+
+
+
+>>
+7. BGC0002087.3
+Source: gladiostatin A
+Type: NRPS:Type I+PKS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1318.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS07615	ELY54_RS14425	48	681	100.390625	2.41e-232
+BMJ37_RS07625	ELY54_RS14405	47	637	46.100628930817614	4.44e-192
+
+
+
+>>
+8. BGC0002083.3
+Source: gladiofungin A/gladiofungin B
+Type: PKS:Trans-AT type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1312.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS07615	LvStA_05073	47	675	101.171875	3.6e-230
+BMJ37_RS07625	LvStA_05069	47	637	46.100628930817614	4.44e-192
+
+
+
+>>
+9. BGC0001099.5
+Source: kalimantacin A
+Type: NRPS:Type I+PKS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1243.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS07615	ADD82952.1	48	421	57.03125	2.8e-140
+BMJ37_RS07625	ADD82940.1	46	822	67.42138364779873	4.93e-255
+
+
+
+>>
+10. BGC0002810.2
+Source: hangtaimycin/deoxyhangtaimycin
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1007.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS07615	WJJ09227.1	46	404	57.8125	3.52e-129
+BMJ37_RS07625	WJJ09221.1	46	603	46.477987421383645	1.31e-180
+

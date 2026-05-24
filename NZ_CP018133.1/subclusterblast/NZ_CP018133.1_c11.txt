@@ -1,0 +1,70 @@
+ClusterBlast scores for NZ_CP018133.1
+
+Table of genes, locations, strands and annotations of query cluster:
+BMJ37_RS11570	2345220	2345574	+	helix-turn-helix domain-containing protein	
+BMJ37_RS11575	2345585	2346749	-	TIGR00375 family protein	
+BMJ37_RS11580	2346748	2347303	-	NUDIX hydrolase	
+BMJ37_RS11585	2347381	2347504	+	Z-ring formation inhibitor MciZ	
+BMJ37_RS11590	2347566	2348487	+	aldo/keto reductase	
+BMJ37_RS11595	2348519	2348744	-	YqkE family protein	
+BMJ37_RS11600	2348866	2349781	+	alpha/beta hydrolase	
+BMJ37_RS11605	2349820	2350060	-	DUF2552 family protein	
+BMJ37_RS11610	2350034	2350397	-	iron-sulfur cluster biosynthesis family protein	
+BMJ37_RS11615	2350468	2351437	-	GNAT family N-acetyltransferase	
+BMJ37_RS11620	2351433	2351778	-	antibiotic biosynthesis monooxygenase family protein	
+BMJ37_RS11625	2351790	2352261	-	GNAT family N-acetyltransferase	
+BMJ37_RS11630	2352476	2353703	+	DNA polymerase IV	
+BMJ37_RS11635	2353718	2354063	+	YolD-like family protein	
+BMJ37_RS11640	2354163	2354370	+	YqzH family protein	
+BMJ37_RS11645	2354443	2355514	+	AI-2E family transporter	
+BMJ37_RS11650	2355600	2355768	+	DUF4083 family protein	
+BMJ37_RS11655	2355769	2356159	-	VOC family protein	
+BMJ37_RS11660	2356183	2357143	-	type I pantothenate kinase	
+BMJ37_RS11665	2357218	2358568	-	D-serine ammonia-lyase	
+BMJ37_RS11670	2358584	2359361	-	SDR family NAD(P)-dependent oxidoreductase	
+BMJ37_RS11675	2359366	2360326	-	MBL fold metallo-hydrolase	
+BMJ37_RS11680	2360722	2361562	+	pyrroline-5-carboxylate reductase	
+BMJ37_RS11685	2361598	2362345	-	polyketide synthase	
+BMJ37_RS11690	2362404	2363652	-	hydroxymethylglutaryl-CoA synthase family protein	
+BMJ37_RS11695	2363709	2364864	-	cytochrome P450	
+BMJ37_RS11700	2364945	2371161	-	beta-ketoacyl synthase N-terminal-like domain-containing protein	
+BMJ37_RS11705	2371157	2377310	-	type I polyketide synthase	
+BMJ37_RS11710	2377332	2385051	-	type I polyketide synthase	
+BMJ37_RS11715	2385055	2400667	-	SDR family NAD(P)-dependent oxidoreductase	
+BMJ37_RS11720	2400718	2406445	-	type I polyketide synthase	
+BMJ37_RS11725	2406484	2412781	-	type I polyketide synthase	
+BMJ37_RS11730	2412799	2425390	-	type I polyketide synthase	
+BMJ37_RS11735	2425429	2426167	-	SDR family oxidoreductase	
+BMJ37_RS11740	2426181	2427546	-	long-chain fatty acid--CoA ligase	
+BMJ37_RS11745	2427542	2427815	-	acyl carrier protein	
+BMJ37_RS11750	2427839	2428820	-	LnmK family bifunctional acyltransferase/decarboxylase	
+BMJ37_RS11755	2428860	2431119	-	ACP S-malonyltransferase	
+BMJ37_RS11760	2431853	2432384	+	antiterminator LoaP	
+BMJ37_RS11765	2432419	2432653	+	cupin domain-containing protein	
+BMJ37_RS11770	2432728	2433607	-	LysR family transcriptional regulator	
+BMJ37_RS11775	2433745	2434069	+	GlpM family protein	
+BMJ37_RS11780	2434207	2435224	+	NADPH dehydrogenase NamA	
+BMJ37_RS11785	2435337	2436111	+	alpha/beta fold hydrolase	
+BMJ37_RS11790	2436160	2436310	-	50S ribosomal protein L33	
+BMJ37_RS11795	2436388	2437315	-	ribonuclease Z	
+BMJ37_RS11800	2437523	2438993	+	glucose-6-phosphate dehydrogenase	
+BMJ37_RS11805	2439083	2440493	-	NADP-dependent phosphogluconate dehydrogenase	
+BMJ37_RS11810	2440601	2441846	-	DNA polymerase IV	
+BMJ37_RS11815	2441921	2442203	+	hypothetical protein	
+BMJ37_RS11820	2442235	2443072	+	membrane protein insertase YidC	
+BMJ37_RS11825	2443187	2444303	-	tripeptidase T	
+BMJ37_RS11830	2444319	2445843	-	acyl-CoA carboxylase subunit beta	
+BMJ37_RS11835	2445829	2446258	-	methylmalonyl-CoA epimerase	
+BMJ37_RS20035	2446351	2446447	+	stressosome-associated protein Prli42	
+BMJ37_RS11840	2446460	2446991	-	L,D-transpeptidase	
+BMJ37_RS11845	2447060	2448014	-	aromatic acid exporter family protein	
+BMJ37_RS11850	2448090	2448813	-	arginine ABC transporter ATP-binding protein ArtM	
+BMJ37_RS11855	2448805	2449465	-	arginine ABC transporter permease ArtQ	
+BMJ37_RS11860	2449526	2450294	-	arginine ABC transporter substrate-binding protein ArtP	
+BMJ37_RS11865	2450539	2450977	-	bacilliredoxin BrxB	
+
+
+Significant hits: 
+
+
+Details:

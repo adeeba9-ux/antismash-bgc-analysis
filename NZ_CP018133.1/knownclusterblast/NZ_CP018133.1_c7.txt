@@ -1,0 +1,994 @@
+ClusterBlast scores for NZ_CP018133.1
+
+Table of genes, locations, strands and annotations of query cluster:
+BMJ37_RS08865	1750933	1751728	+	TIGR00282 family metallophosphoesterase	
+BMJ37_RS08870	1751927	1752188	+	stage V sporulation protein SpoVS	
+BMJ37_RS08875	1752445	1753492	+	L-threonine 3-dehydrogenase	
+BMJ37_RS08880	1753504	1754683	+	glycine C-acetyltransferase	
+BMJ37_RS08885	1754826	1756356	+	tRNA (N6-isopentenyl adenosine(37)-C2)-methylthiotransferase MiaB	
+BMJ37_RS08890	1756358	1756790	+	regulatory iron-sulfur-containing complex subunit RicA	
+BMJ37_RS08895	1757042	1757588	+	outer spore coat protein CotE	
+BMJ37_RS08900	1757706	1760292	+	DNA mismatch repair protein MutS	
+BMJ37_RS08905	1760307	1762182	+	DNA mismatch repair endonuclease MutL	
+BMJ37_RS08915	1762428	1762969	+	tyrosine-type recombinase/integrase	
+BMJ37_RS08920	1763460	1763643	+	hypothetical protein	
+BMJ37_RS08925	1763722	1764118	+	hypothetical protein	
+BMJ37_RS08930	1764159	1764684	+	hypothetical protein	
+BMJ37_RS08935	1764822	1765163	+	HNH endonuclease signature motif containing protein	
+BMJ37_RS08940	1765362	1765647	-	hypothetical protein	
+BMJ37_RS08945	1765652	1767365	-	ribonuclease YeeF family protein	
+BMJ37_RS08950	1767779	1767989	-	hypothetical protein	
+BMJ37_RS08960	1768704	1769382	+	MBL fold metallo-hydrolase	
+BMJ37_RS08965	1769696	1770566	+	ACP S-malonyltransferase	
+BMJ37_RS08970	1770702	1771677	+	acyltransferase domain-containing protein	
+BMJ37_RS08975	1771678	1773919	+	ACP S-malonyltransferase	
+BMJ37_RS08980	1773984	1774233	+	acyl carrier protein	
+BMJ37_RS08985	1774284	1775547	+	hydroxymethylglutaryl-CoA synthase family protein	
+BMJ37_RS08990	1775543	1776317	+	enoyl-CoA hydratase/isomerase	
+BMJ37_RS08995	1776326	1777076	+	polyketide synthase	
+BMJ37_RS09000	1777115	1792064	+	non-ribosomal peptide synthetase	
+BMJ37_RS09005	1792065	1805481	+	type I polyketide synthase	
+BMJ37_RS09010	1805498	1816034	+	type I polyketide synthase	
+BMJ37_RS09015	1816023	1832325	+	non-ribosomal peptide synthetase	
+BMJ37_RS09020	1832338	1839796	+	beta-ketoacyl synthase N-terminal-like domain-containing protein	
+BMJ37_RS09025	1839931	1841143	-	cytochrome P450 family protein	
+BMJ37_RS09030	1841431	1841866	+	NucA/NucB deoxyribonuclease domain-containing protein	
+BMJ37_RS09035	1841925	1842681	+	YoaK family protein	
+BMJ37_RS09040	1842714	1843077	-	protein YmzB	
+BMJ37_RS09045	1843269	1844598	-	serine protease AprX	
+BMJ37_RS09050	1844776	1845009	+	hypothetical protein	
+BMJ37_RS09055	1845264	1845972	+	poly-gamma-glutamate hydrolase family protein	
+BMJ37_RS09060	1846031	1846484	+	OsmC family protein	
+BMJ37_RS09065	1846497	1846851	-	SMR family multidrug efflux transporter EbrB	
+BMJ37_RS09070	1846868	1847183	-	SMR family multidrug efflux transporter EbrA	
+BMJ37_RS09075	1847320	1847575	-	hypothetical protein	
+BMJ37_RS09080	1847712	1848117	+	YmaF family protein	
+BMJ37_RS09085	1848215	1849160	+	tRNA (adenosine(37)-N6)-dimethylallyltransferase MiaA	
+BMJ37_RS09090	1849199	1849421	+	RNA chaperone Hfq	
+BMJ37_RS09095	1849517	1849793	+	YmzC family protein	
+BMJ37_RS09100	1849875	1850091	+	hypothetical protein	
+BMJ37_RS09105	1850350	1850743	+	class Ib ribonucleoside-diphosphate reductase assembly flavoprotein NrdI	
+BMJ37_RS09110	1850702	1852805	+	class 1b ribonucleoside-diphosphate reductase subunit alpha	
+BMJ37_RS09115	1852822	1853812	+	class 1b ribonucleoside-diphosphate reductase subunit beta	
+BMJ37_RS09120	1853860	1854480	+	hypothetical protein	
+BMJ37_RS09125	1854529	1855288	-	N-acetylmuramoyl-L-alanine amidase	
+BMJ37_RS09135	1855594	1856563	+	stage V sporulation protein K	
+BMJ37_RS09140	1856692	1857955	+	GTPase HflX	
+BMJ37_RS09145	1857971	1859237	+	methionine gamma-lyase family protein	
+BMJ37_RS09150	1859346	1859751	+	transcriptional repressor GlnR	
+
+
+Significant hits: 
+1. BGC0001089.5	bacillaene
+2. BGC0001520.3	aurantinin B/aurantinin C/aurantinin D
+3. BGC0001470.5	macrobrevin
+4. BGC0002455.3	lagriene
+5. BGC0001025.5	myxovirescin A1
+6. BGC0001099.5	kalimantacin A
+7. BGC0000178.5	elansolid A1
+8. BGC0002385.3	dumulmycin
+9. BGC0001031.5	oocydin A
+10. BGC0000967.5	calyculin A/phosphocalyculin A/calyculinamide A/dephosphonocalyculin A
+11. BGC0001032.3	oocydin A
+12. BGC0000182.5	pseudomonic acid A
+13. BGC0001115.5	thiomarinol
+14. BGC0001564.4	cusperin
+15. BGC0002055.3	mycalamide A
+16. BGC0002810.2	hangtaimycin/deoxyhangtaimycin
+17. BGC0002374.2	pulvomycin B/pulvomycin C/pulvomycin D
+18. BGC0001114.5	thailanstatin A
+19. BGC0000995.5	FR901464
+20. BGC0001113.5	spliceostatin/FR901464
+21. BGC0002153.2	lasonolide A
+22. BGC0000186.5	thailandamide/thailandamide lactone
+23. BGC0002814.2	21-methoxy-calyculinamide
+24. BGC0001751.3	pyxipyrrolone A/pyxipyrrolone B
+25. BGC0001110.5	psymberin/irciniastatin B
+26. BGC0001071.4	nosperin
+27. BGC0002059.3	spliceostatin L/spliceostatin M
+28. BGC0000176.5	difficidin
+29. BGC0002082.3	sesbanimide C/sesbanimide F/sesbanimide E
+30. BGC0000173.5	isobongkrekic acid/bongkrekic acid
+31. BGC0001835.2	gynuellalide
+32. BGC0002068.3	labrenzin
+33. BGC0001091.5	corallopyronin
+34. BGC0000205.3	bryostatin
+35. BGC0001761.3	ripostatin A/ripostatin B/ripostatin C
+36. BGC0002118.3	palmerolide A/palmerolide B/palmerolide C/palmerolide F/palmerolide G
+37. BGC0002119.3	palmerolide D/palmerolide H
+38. BGC0001772.3	scytophycin
+39. BGC0001186.4	misakinolide A
+40. BGC0000177.5	iso-migrastatin/migrastatin/dorrigocin A/dorrigocin B/13-epi-dorrigocin A
+41. BGC0000083.5	lactimidomycin/8,9-dihydrolactimidomycin/8-hydroxy-8,9-dihydrolactidomycin/17-hydroxy-8-desmethoxy-isomigrastatin
+42. BGC0001644.4	lacunalide A/lacunalide B
+43. BGC0001064.5	cylindrocyclophane D/cylindrocyclophane E/cylindrocyclophane F
+44. BGC0001566.3	Cylindrocyclophane D/Cylindrocyclophane E/Cylindrocyclophane F
+45. BGC0001357.3	carbamidocyclophane A/carbamidocyclophane B/carbamidocyclophane C/carbamidocyclophane D/carbamidocyclophane E/carbamidocyclophane F/carbamidocyclophane H/carbamidocyclophane M/carbamidocyclophane N/carbamidocyclophane O/carbamidocyclophane P/carbamidocyclophane Q/carbamidocyclophane R/carbamidocyclophane S/carbamidocyclophane T/carbamidocyclophane U
+46. BGC0002542.2	apratoxin A
+47. BGC0002296.2	vatiamide A/vatiamide B/vatiamide C/vatiamide D/vatiamide E/vatiamide F
+48. BGC0001001.5	jamaicamide A/jamaicamide B/jamaicamide C
+49. BGC0000976.5	curacin A
+50. BGC0001165.5	curacin A
+
+
+Details:
+
+>>
+1. BGC0001089.5
+Source: bacillaene
+Type: NRPS:Type I+PKS:Type I
+Number of proteins with BLAST hits to this cluster: 14
+Cumulative BLAST score: 46663.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08960	CAG23949.2	100	462	100.0	4.82e-168
+BMJ37_RS08965	CAG23950.2	99	574	100.0	4.02e-210
+BMJ37_RS08965	CAG23952.1	63	355	98.26989619377161	1.39e-117
+BMJ37_RS08970	CAG23951.1	99	636	100.0	8.2e-233
+BMJ37_RS08975	CAG23952.1	99	1453	100.0	0.0
+BMJ37_RS08980	CAG23953.1	98	150	100.0	2.15e-49
+BMJ37_RS08985	CAG23954.2	99	840	100.0	7.59e-311
+BMJ37_RS08990	CAG23955.1	98	506	100.0	2.2e-184
+BMJ37_RS08995	CAG23956.1	100	500	100.0	2.92e-182
+BMJ37_RS09000	CAG23957.2	98	9627	100.0	0.0
+BMJ37_RS09005	CAG23958.2	98	8642	100.08946544397226	0.0
+BMJ37_RS09010	CAG23959.2	98	6792	100.0	0.0
+BMJ37_RS09015	CAG23960.2	98	10546	100.0	0.0
+BMJ37_RS09020	CAG23961.2	97	4790	100.0	0.0
+BMJ37_RS09025	CAG23962.1	99	790	100.0	8.46e-292
+
+
+
+>>
+2. BGC0001520.3
+Source: aurantinin B/aurantinin C/aurantinin D
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 8
+Cumulative BLAST score: 5281.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08960	BG616_04340	50	228	97.77777777777777	1.29e-75
+BMJ37_RS08965	BG616_04330	59	337	99.30795847750865	2.47e-110
+BMJ37_RS08975	BG616_04330	59	875	101.7426273458445	8.14e-314
+BMJ37_RS08980	BG616_04335	56	83	97.5609756097561	1.46e-22
+BMJ37_RS08985	BG616_04395	75	650	99.76190476190476	5.41e-236
+BMJ37_RS08990	BG616_04400	56	293	98.44357976653697	1.88e-100
+BMJ37_RS08995	BG616_04405	66	346	99.59839357429718	2.54e-121
+BMJ37_RS08995	BG616_04410	55	268	93.57429718875501	4.57e-86
+BMJ37_RS09010	BG616_04365	46	2201	75.81885502705782	0.0
+
+
+
+>>
+3. BGC0001470.5
+Source: macrobrevin
+Type: PKS:Trans-AT type I
+Number of proteins with BLAST hits to this cluster: 7
+Cumulative BLAST score: 3968.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	ASG16_007485	58	308	97.92387543252595	4.49e-97
+BMJ37_RS08975	ASG16_007485	58	854	102.54691689008042	1.26e-300
+BMJ37_RS08980	ASG16_007450	48	71	89.02439024390245	1.02e-17
+BMJ37_RS08985	ASG16_007440	70	602	98.57142857142858	3.59e-217
+BMJ37_RS08990	ASG16_007435	53	284	98.44357976653697	8.55e-97
+BMJ37_RS08995	ASG16_007430	65	327	97.59036144578313	6.97e-114
+BMJ37_RS09010	ASG16_007420	48	1522	50.15665052691541	0.0
+
+
+
+>>
+4. BGC0002455.3
+Source: lagriene
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 6
+Cumulative BLAST score: 1984.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	SKB24619.1	51	283	99.65397923875432	4.02e-94
+BMJ37_RS08975	SKB24628.1	57	523	59.78552278820375	2.71e-180
+BMJ37_RS08980	SKB24627.1	50	80	97.5609756097561	2.41e-21
+BMJ37_RS08985	SKB24625.1	64	552	100.0	2.44e-197
+BMJ37_RS08990	SKB24624.1	51	246	99.61089494163424	1.67e-81
+BMJ37_RS08995	SKB24623.1	58	300	99.59839357429718	3.16e-103
+
+
+
+>>
+5. BGC0001025.5
+Source: myxovirescin A1
+Type: NRPS:Type I+PKS:Trans-AT type I
+Number of proteins with BLAST hits to this cluster: 6
+Cumulative BLAST score: 2407.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	MXAN_3942	56	302	97.23183391003461	4.14e-98
+BMJ37_RS08975	MXAN_3934	52	465	59.651474530831095	4.1e-157
+BMJ37_RS08980	MXAN_3949	46	70	96.34146341463415	2e-17
+BMJ37_RS08985	MXAN_3948	68	583	100.0	1.18e-209
+BMJ37_RS08985	MXAN_3945	48	387	99.04761904761905	1.78e-132
+BMJ37_RS08990	MXAN_3940	55	285	98.0544747081712	5.56e-97
+BMJ37_RS08995	MXAN_3939	63	315	97.18875502008032	4.95e-109
+
+
+
+>>
+6. BGC0001099.5
+Source: kalimantacin A
+Type: NRPS:Type I+PKS:Type I
+Number of proteins with BLAST hits to this cluster: 6
+Cumulative BLAST score: 2397.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	ADD82951.1	54	291	100.0	1.61e-98
+BMJ37_RS08975	ADD82952.1	57	517	60.05361930294906	5.49e-178
+BMJ37_RS08980	ADD82942.1	53	84	98.78048780487805	1.09e-22
+BMJ37_RS08985	ADD82944.1	74	639	100.0	2.07e-231
+BMJ37_RS08990	ADD82945.1	56	280	98.44357976653697	3.22e-95
+BMJ37_RS08995	ADD82946.1	65	332	97.59036144578313	7.88e-116
+BMJ37_RS08995	ADD82941.1	49	254	98.39357429718876	3.5e-77
+
+
+
+>>
+7. BGC0000178.5
+Source: elansolid A1
+Type: PKS:Trans-AT type I
+Number of proteins with BLAST hits to this cluster: 6
+Cumulative BLAST score: 2179.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	AEC04348.1	55	283	94.4636678200692	1.78e-89
+BMJ37_RS08975	AEC04348.1	47	673	104.02144772117963	4.64e-234
+BMJ37_RS08980	AEC04351.1	46	69	95.1219512195122	6.03e-17
+BMJ37_RS08985	AEC04358.1	72	614	99.04761904761905	7.16e-222
+BMJ37_RS08990	AEC04359.1	48	241	99.61089494163424	1.1e-79
+BMJ37_RS08995	AEC04360.1	58	299	99.59839357429718	6.37e-103
+
+
+
+>>
+8. BGC0002385.3
+Source: dumulmycin
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 6
+Cumulative BLAST score: 1952.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	QZA73311.1	56	306	97.57785467128028	1.62e-103
+BMJ37_RS08975	QZA73310.1	49	438	59.919571045576404	4.5e-147
+BMJ37_RS08980	QZA73315.1	49	74	95.1219512195122	6.37e-19
+BMJ37_RS08985	QZA73312.1	66	567	100.47619047619048	3.94e-203
+BMJ37_RS08990	QZA73313.1	51	263	98.44357976653697	1.68e-88
+BMJ37_RS08995	QZA73314.1	60	304	99.19678714859438	6.97e-105
+
+
+
+>>
+9. BGC0001031.5
+Source: oocydin A
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 2601.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	AFX60322.1	56	298	97.23183391003461	3.24e-100
+BMJ37_RS08965	AFX60321.1	50	258	95.50173010380622	1.92e-81
+BMJ37_RS08975	AFX60320.1	53	485	60.187667560321714	4.27e-165
+BMJ37_RS08975	AFX60321.1	47	251	40.21447721179624	1.42e-73
+BMJ37_RS08985	AFX60304.1	62	543	100.0	1.54e-193
+BMJ37_RS08990	AFX60303.1	52	250	99.22178988326849	3.5e-83
+BMJ37_RS08995	AFX60302.1	59	299	99.59839357429718	9.04e-103
+BMJ37_RS08995	AFX60309.1	46	217	97.99196787148594	2.63e-64
+
+
+
+>>
+10. BGC0000967.5
+Source: calyculin A/phosphocalyculin A/calyculinamide A/dephosphonocalyculin A
+Type: NRPS:Type I+PKS:Trans-AT type I
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 2364.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	BAP05573.1	51	276	100.34602076124568	3.78e-87
+BMJ37_RS08975	BAP05573.1	48	708	104.28954423592494	5.54e-248
+BMJ37_RS08985	BAP05578.1	66	573	100.0	2.47e-205
+BMJ37_RS08990	BAP05579.1	55	280	99.22178988326849	9.04e-95
+BMJ37_RS08995	BAP05580.1	59	296	97.59036144578313	6.44e-102
+BMJ37_RS08995	BAP05596.1	46	231	97.18875502008032	2.89e-69
+
+
+
+>>
+11. BGC0001032.3
+Source: oocydin A
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 2138.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	AFX60345.1	56	305	97.23183391003461	8.71e-103
+BMJ37_RS08965	AFX60344.1	51	262	95.50173010380622	3.8e-83
+BMJ37_RS08975	AFX60343.1	52	477	60.187667560321714	8.12e-162
+BMJ37_RS08985	AFX60327.1	64	551	100.0	9.9e-197
+BMJ37_RS08990	AFX60326.1	53	250	99.22178988326849	3.07e-83
+BMJ37_RS08995	AFX60325.1	58	293	99.59839357429718	1.72e-100
+
+
+
+>>
+12. BGC0000182.5
+Source: pseudomonic acid A
+Type: PKS:Iterative type I
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 2070.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	AAM12912.1	51	267	98.6159169550173	1.06e-81
+BMJ37_RS08975	AAM12912.1	51	738	101.47453083109919	4.24e-255
+BMJ37_RS08985	AAM12922.1	63	523	98.09523809523809	1.27e-185
+BMJ37_RS08990	AAM12923.1	49	254	98.44357976653697	6e-85
+BMJ37_RS08995	AAM12924.1	61	288	93.97590361445783	1.07e-98
+
+
+
+>>
+13. BGC0001115.5
+Source: thiomarinol
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 2032.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	CBK62732.1	51	267	98.26989619377161	8.13e-82
+BMJ37_RS08975	CBK62732.1	48	702	103.08310991957103	3.51e-241
+BMJ37_RS08985	CBK62727.1	63	541	98.57142857142858	4.56e-193
+BMJ37_RS08990	CBK62728.1	49	261	99.22178988326849	1.59e-87
+BMJ37_RS08995	CBK62729.1	52	261	98.79518072289156	1.52e-79
+
+
+
+>>
+14. BGC0001564.4
+Source: cusperin
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 6
+Cumulative BLAST score: 1702.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	AVR48542.1	53	286	97.92387543252595	7.21e-95
+BMJ37_RS08975	AVR48542.1	49	285	42.22520107238606	1.18e-88
+BMJ37_RS08980	AVR48538.1	48	79	98.78048780487805	1.09e-20
+BMJ37_RS08985	AVR48540.1	71	598	98.09523809523809	1.46e-215
+BMJ37_RS08990	AVR48541.1	48	243	101.16731517509727	1.86e-80
+BMJ37_RS08995	AVR48533.1	46	211	88.35341365461848	3.74e-62
+
+
+
+>>
+15. BGC0002055.3
+Source: mycalamide A
+Type: NRPS:Type I+PKS:Trans-AT type I
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 2014.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	mycD	55	301	98.96193771626297	2.2e-101
+BMJ37_RS08975	mycB	51	466	59.919571045576404	3.35e-158
+BMJ37_RS08975	mycD	51	297	40.08042895442359	1.11e-93
+BMJ37_RS08980	mycN	50	82	95.1219512195122	3.86e-22
+BMJ37_RS08985	mycP	72	631	99.04761904761905	1.67e-228
+BMJ37_RS08990	mycL	47	237	101.55642023346303	4.61e-78
+
+
+
+>>
+16. BGC0002810.2
+Source: hangtaimycin/deoxyhangtaimycin
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 1612.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	WJJ09228.1	50	263	96.88581314878893	3.19e-83
+BMJ37_RS08975	WJJ09227.1	51	456	60.723860589812325	9.2e-150
+BMJ37_RS08980	WJJ09224.1	46	68	93.90243902439023	2.4e-16
+BMJ37_RS08985	WJJ09226.1	66	578	102.14285714285714	1.61e-207
+BMJ37_RS08990	WJJ09227.1	52	247	98.83268482490273	1.95e-76
+
+
+
+>>
+17. BGC0002374.2
+Source: pulvomycin B/pulvomycin C/pulvomycin D
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 1539.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	QLG04870.1	58	326	97.57785467128028	2.62e-111
+BMJ37_RS08980	QLG04874.1	50	75	95.1219512195122	2.23e-19
+BMJ37_RS08985	QLG04871.1	65	558	100.23809523809524	1.82e-199
+BMJ37_RS08990	QLG04872.1	53	274	98.44357976653697	1.35e-92
+BMJ37_RS08995	QLG04873.1	64	306	93.57429718875501	1.21e-105
+
+
+
+>>
+18. BGC0001114.5
+Source: thailanstatin A
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 1418.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	AGN11889.1	52	291	100.34602076124568	3.17e-97
+BMJ37_RS08975	AGN11889.1	49	270	41.55495978552279	2.48e-83
+BMJ37_RS08980	AGN11887.1	47	63	87.8048780487805	1.09e-14
+BMJ37_RS08985	AGN11885.1	63	540	99.04761904761905	1.73e-192
+BMJ37_RS08990	AGN11886.1	50	254	99.22178988326849	1.03e-84
+
+
+
+>>
+19. BGC0000995.5
+Source: FR901464
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 1417.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	ADH01496.1	52	289	99.65397923875432	2.27e-96
+BMJ37_RS08975	ADH01496.1	49	275	41.55495978552279	2.78e-85
+BMJ37_RS08980	ADH01494.1	47	62	89.02439024390245	2.18e-14
+BMJ37_RS08985	ADH01492.1	61	528	99.04761904761905	1.79e-187
+BMJ37_RS08990	ADH01493.1	53	263	96.88715953307393	2.43e-88
+
+
+
+>>
+20. BGC0001113.5
+Source: spliceostatin/FR901464
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 1417.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	AIC32701.1	52	289	99.65397923875432	2.27e-96
+BMJ37_RS08975	AIC32701.1	49	275	41.55495978552279	2.78e-85
+BMJ37_RS08980	AIC32699.1	47	62	89.02439024390245	2.18e-14
+BMJ37_RS08985	AIC32697.1	61	528	99.04761904761905	1.79e-187
+BMJ37_RS08990	AIC32698.1	53	263	96.88715953307393	2.43e-88
+
+
+
+>>
+21. BGC0002153.2
+Source: lasonolide A
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 1598.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	bin5_1_edit_las_06	53	292	95.8477508650519	6.8e-99
+BMJ37_RS08975	bin5_1_edit_las_17	51	458	59.78552278820375	1.57e-154
+BMJ37_RS08985	bin5_1_edit_las_19	69	588	100.23809523809524	1.16e-211
+BMJ37_RS08990	bin5_1_edit_las_18	55	260	99.22178988326849	2.62e-87
+
+
+
+>>
+22. BGC0000186.5
+Source: thailandamide/thailandamide lactone
+Type: NRPS:Type I+PKS:Type I
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 1415.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	BTH_II1675	54	280	96.53979238754326	2.57e-86
+BMJ37_RS08985	BTH_II1670	70	603	98.57142857142858	2.72e-217
+BMJ37_RS08990	BTH_II1669	47	229	99.22178988326849	5.92e-75
+BMJ37_RS08995	BTH_II1668	59	303	98.79518072289156	1.86e-104
+
+
+
+>>
+23. BGC0002814.2
+Source: 21-methoxy-calyculinamide
+Type: NRPS:Type I+PKS:Trans-AT type I
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 1397.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	J3U88_12585	50	246	94.11764705882352	2.03e-75
+BMJ37_RS08985	J3U88_12575	68	590	100.71428571428571	3.42e-212
+BMJ37_RS08990	J3U88_12570	53	267	98.83268482490273	8.56e-90
+BMJ37_RS08995	J3U88_12565	58	294	98.39357429718876	5.62e-101
+
+
+
+>>
+24. BGC0001751.3
+Source: pyxipyrrolone A/pyxipyrrolone B
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 1910.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08960	ASA76634.1	46	202	92.0	2.27e-65
+BMJ37_RS08965	ASA76636.1	54	281	95.8477508650519	1.84e-86
+BMJ37_RS08975	ASA76636.1	49	760	114.87935656836461	1.44e-262
+BMJ37_RS08985	ASA76639.1	56	442	99.28571428571429	3.44e-154
+BMJ37_RS08995	ASA76641.1	46	225	93.57429718875501	7.69e-74
+
+
+
+>>
+25. BGC0001110.5
+Source: psymberin/irciniastatin B
+Type: NRPS:Type I+PKS:Trans-AT type I
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 1341.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	ADA82589.1	55	295	96.88581314878893	9.59e-99
+BMJ37_RS08985	ADA82596.1	65	557	99.04761904761905	3.66e-199
+BMJ37_RS08990	ADA82590.1	51	261	97.66536964980544	7.65e-88
+BMJ37_RS08995	ADA82581.1	49	228	88.35341365461848	3.37e-68
+
+
+
+>>
+26. BGC0001071.4
+Source: nosperin
+Type: PKS:Type I+NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 1233.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	ADA69247.1	54	304	99.30795847750865	2.15e-101
+BMJ37_RS08980	ADA71314.1	48	76	97.5609756097561	1.26e-19
+BMJ37_RS08985	ADA69245.1	71	607	100.0	6.21e-219
+BMJ37_RS08990	ADA69246.1	50	246	101.94552529182879	1.62e-81
+
+
+
+>>
+27. BGC0002059.3
+Source: spliceostatin L/spliceostatin M
+Type: NRPS:Type I+PKS:Trans-AT type I
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 1144.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	DAD54495.1	49	284	102.76816608996539	1.48e-94
+BMJ37_RS08980	DAD54493.1	46	65	87.8048780487805	1.89e-15
+BMJ37_RS08985	DAD54491.1	63	537	99.04761904761905	2.83e-191
+BMJ37_RS08990	DAD54492.1	53	258	98.44357976653697	1.57e-86
+
+
+
+>>
+28. BGC0000176.5
+Source: difficidin
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 2144.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	CAG23974.1	60	330	99.30795847750865	9.49e-108
+BMJ37_RS08975	CAG23974.1	61	899	100.53619302949062	0.0
+BMJ37_RS08985	CAG23985.1	74	635	99.04761904761905	5.72e-230
+BMJ37_RS08995	CAG23986.1	56	280	98.79518072289156	1.71e-95
+
+
+
+>>
+29. BGC0002082.3
+Source: sesbanimide C/sesbanimide F/sesbanimide E
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 1708.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	GH266_20530	47	247	100.69204152249137	4.46e-76
+BMJ37_RS08975	GH266_20530	49	731	105.09383378016086	6.67e-257
+BMJ37_RS08985	GH266_20490	60	511	99.28571428571429	5.85e-181
+BMJ37_RS08990	GH266_20505	46	219	100.38910505836576	5.38e-71
+
+
+
+>>
+30. BGC0000173.5
+Source: isobongkrekic acid/bongkrekic acid
+Type: PKS:Type I
+Number of proteins with BLAST hits to this cluster: 4
+Cumulative BLAST score: 1543.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	AFN27477.1	49	265	97.57785467128028	7.29e-87
+BMJ37_RS08975	AFN27484.1	50	417	55.36193029490617	5.05e-139
+BMJ37_RS08985	AFN27479.1	67	579	99.76190476190476	6.42e-208
+BMJ37_RS08995	AFN27485.1	52	282	99.59839357429718	3.08e-96
+
+
+
+>>
+31. BGC0001835.2
+Source: gynuellalide
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 1393.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08985	DAC80072.1	67	591	99.04761904761905	1.52e-212
+BMJ37_RS08990	DAC80071.1	55	290	97.66536964980544	8.1e-99
+BMJ37_RS08995	DAC80070.1	59	293	97.59036144578313	1.9e-100
+BMJ37_RS08995	DAC80073.1	49	219	92.7710843373494	4.22e-65
+
+
+
+>>
+32. BGC0002068.3
+Source: labrenzin
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 1522.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	FJ695_03610	51	270	99.30795847750865	7.53e-89
+BMJ37_RS08975	FJ695_03600	50	434	60.32171581769437	2.15e-145
+BMJ37_RS08975	FJ695_03610	47	268	42.493297587131366	8.01e-83
+BMJ37_RS08985	FJ695_03575	64	550	100.47619047619048	3.38e-196
+
+
+
+>>
+33. BGC0001091.5
+Source: corallopyronin
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 1422.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	ADI59523.1	52	269	94.11764705882352	1.47e-84
+BMJ37_RS08975	ADI59523.1	49	734	101.07238605898124	1.28e-258
+BMJ37_RS08985	ADI59527.1	51	419	98.80952380952381	8e-145
+
+
+
+>>
+34. BGC0000205.3
+Source: bryostatin
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 1145.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	ABM63531.1	54	286	96.19377162629758	2.08e-92
+BMJ37_RS08975	ABM63531.1	46	263	40.88471849865952	5.47e-78
+BMJ37_RS08985	ABM63533.1	70	596	99.04761904761905	1.6e-214
+
+
+
+>>
+35. BGC0001761.3
+Source: ripostatin A/ripostatin B/ripostatin C
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 1137.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	AQW44884.1	50	263	97.23183391003461	9.65e-88
+BMJ37_RS08975	AQW44878.1	49	434	57.37265415549599	1.24e-145
+BMJ37_RS08985	AQW44880.1	55	440	99.04761904761905	3.83e-153
+
+
+
+>>
+36. BGC0002118.3
+Source: palmerolide A/palmerolide B/palmerolide C/palmerolide F/palmerolide G
+Type: NRPS:Type I+PKS:Trans-AT type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 1086.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	J6386_25955	46	226	92.38754325259517	4.84e-73
+BMJ37_RS08975	J6386_25880	48	429	60.45576407506702	3.05e-143
+BMJ37_RS08985	J6386_25865	54	431	98.80952380952381	1.61e-149
+
+
+
+>>
+37. BGC0002119.3
+Source: palmerolide D/palmerolide H
+Type: NRPS:Type I+PKS:Trans-AT type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 1086.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	J6386_25730	46	226	92.38754325259517	4.84e-73
+BMJ37_RS08975	J6386_25655	48	429	60.45576407506702	3.05e-143
+BMJ37_RS08985	J6386_25640	54	431	98.80952380952381	1.61e-149
+
+
+
+>>
+38. BGC0001772.3
+Source: scytophycin
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 2568.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	ATX68119.1	57	308	97.57785467128028	4.28e-104
+BMJ37_RS09010	ATX68109.1	46	2260	77.01509541441185	0.0
+
+
+
+>>
+39. BGC0001186.4
+Source: misakinolide A
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 2533.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	AKQ22695.1	58	300	96.88581314878893	4.55e-101
+BMJ37_RS09010	AKQ22696.1	46	2233	77.24295072628881	0.0
+
+
+
+>>
+40. BGC0000177.5
+Source: iso-migrastatin/migrastatin/dorrigocin A/dorrigocin B/13-epi-dorrigocin A
+Type: PKS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1204.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	ACY01387.1	50	260	98.6159169550173	3.09e-83
+BMJ37_RS08965	ACY01393.1	46	238	96.88581314878893	5.42e-73
+BMJ37_RS08975	ACY01393.1	49	706	98.92761394101876	1.32e-247
+
+
+
+>>
+41. BGC0000083.5
+Source: lactimidomycin/8,9-dihydrolactimidomycin/8-hydroxy-8,9-dihydrolactidomycin/17-hydroxy-8-desmethoxy-isomigrastatin
+Type: PKS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1156.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	ACY01397.1	49	248	95.50173010380622	2.15e-78
+BMJ37_RS08965	ACY01403.1	46	234	97.92387543252595	3.84e-71
+BMJ37_RS08975	ACY01403.1	49	674	99.59785522788204	1.15e-234
+
+
+
+>>
+42. BGC0001644.4
+Source: lacunalide A/lacunalide B
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 1123.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08965	YC6258_03664	57	319	101.03806228373702	3.54e-108
+BMJ37_RS08975	YC6258_03667	54	493	58.98123324396782	2.68e-168
+BMJ37_RS08975	YC6258_03664	51	311	45.30831099195711	5.61e-99
+
+
+
+>>
+43. BGC0001064.5
+Source: cylindrocyclophane D/cylindrocyclophane E/cylindrocyclophane F
+Type: PKS:Type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 961.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08980	AFV96138.1	51	75	93.90243902439023	3.99e-17
+BMJ37_RS08985	AFV96140.1	69	595	98.80952380952381	2.19e-214
+BMJ37_RS08995	AFV96142.1	56	291	97.59036144578313	5.85e-90
+
+
+
+>>
+44. BGC0001566.3
+Source: Cylindrocyclophane D/Cylindrocyclophane E/Cylindrocyclophane F
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 961.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08980	ARU81118.1	51	75	93.90243902439023	3.99e-17
+BMJ37_RS08985	ARU81120.1	69	595	98.80952380952381	2.19e-214
+BMJ37_RS08995	ARU81122.1	56	291	97.59036144578313	5.85e-90
+
+
+
+>>
+45. BGC0001357.3
+Source: carbamidocyclophane A/carbamidocyclophane B/carbamidocyclophane C/carbamidocyclophane D/carbamidocyclophane E/carbamidocyclophane F/carbamidocyclophane H/carbamidocyclophane M/carbamidocyclophane N/carbamidocyclophane O/carbamidocyclophane P/carbamidocyclophane Q/carbamidocyclophane R/carbamidocyclophane S/carbamidocyclophane T/carbamidocyclophane U
+Type: PKS
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 961.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08980	AMB48442.1	49	74	93.90243902439023	7.46e-17
+BMJ37_RS08985	AMB48448.1	69	595	98.80952380952381	4.42e-214
+BMJ37_RS08995	AMB48441.1	56	292	97.59036144578313	1.69e-90
+
+
+
+>>
+46. BGC0002542.2
+Source: apratoxin A
+Type: PKS+NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 932.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08980	QBM78308.1	52	84	100.0	1.15e-22
+BMJ37_RS08985	QBM78310.1	68	584	98.80952380952381	5.65e-210
+BMJ37_RS08995	QBM78312.1	53	264	95.58232931726907	1.5e-80
+
+
+
+>>
+47. BGC0002296.2
+Source: vatiamide A/vatiamide B/vatiamide C/vatiamide D/vatiamide E/vatiamide F
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 922.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08980	QCP68993.1	56	77	87.8048780487805	3.67e-20
+BMJ37_RS08985	QCP68981.1	70	601	99.76190476190476	1.15e-216
+BMJ37_RS08995	QCP68965.1	50	244	94.37751004016064	1.44e-73
+
+
+
+>>
+48. BGC0001001.5
+Source: jamaicamide A/jamaicamide B/jamaicamide C
+Type: NRPS:Type I+PKS
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 918.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08980	AAS98799.1	56	74	87.8048780487805	4.26e-19
+BMJ37_RS08985	AAS98779.1	70	606	99.76190476190476	1.71e-218
+BMJ37_RS08995	AAS98781.1	49	238	94.37751004016064	1.09e-71
+
+
+
+>>
+49. BGC0000976.5
+Source: curacin A
+Type: NRPS:Type I+PKS:Type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 916.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08980	AEE88288.1	53	75	87.8048780487805	2.12e-19
+BMJ37_RS08985	AEE88286.1	70	601	98.80952380952381	1.63e-216
+BMJ37_RS08995	AEE88284.1	46	240	97.59036144578313	3.17e-72
+
+
+
+>>
+50. BGC0001165.5
+Source: curacin A
+Type: NRPS:Type I+PKS:Type I
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 916.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS08980	AAT70097.1	53	75	87.8048780487805	2.12e-19
+BMJ37_RS08985	AAT70099.1	70	601	98.80952380952381	3.75e-216
+BMJ37_RS08995	AAT70101.1	46	240	97.59036144578313	3.17e-72
+

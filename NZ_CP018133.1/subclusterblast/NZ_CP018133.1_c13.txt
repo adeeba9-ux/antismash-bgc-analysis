@@ -1,0 +1,72 @@
+ClusterBlast scores for NZ_CP018133.1
+
+Table of genes, locations, strands and annotations of query cluster:
+BMJ37_RS15220	3079292	3079511	-	hypothetical protein	
+BMJ37_RS15225	3079753	3082156	+	Na+/H+ antiporter subunit A	
+BMJ37_RS15230	3082152	3082584	+	Na(+)/H(+) antiporter subunit B	
+BMJ37_RS15235	3082583	3082925	+	Na(+)/H(+) antiporter subunit C	
+BMJ37_RS15240	3082917	3084399	+	Na+/H+ antiporter subunit D	
+BMJ37_RS15245	3084404	3084881	+	Na+/H+ antiporter subunit E	
+BMJ37_RS15250	3084880	3085165	+	Na(+)/H(+) antiporter subunit F1	
+BMJ37_RS15255	3085148	3085523	+	monovalent cation/H(+) antiporter subunit G	
+BMJ37_RS15260	3085562	3085946	-	hotdog fold thioesterase	
+BMJ37_RS15265	3085967	3086612	-	two-component system response regulator ComA	
+BMJ37_RS15270	3086692	3088984	-	sensor histidine kinase	
+BMJ37_RS15275	3088995	3089160	-	competence pheromone ComX	
+BMJ37_RS15280	3089159	3090071	-	polyprenyl synthetase family protein	
+BMJ37_RS15285	3090222	3090363	-	degradation enzyme regulation protein DegQ	
+BMJ37_RS15295	3090828	3091170	+	YuzC family spore coat inner layer protein	
+BMJ37_RS15300	3091176	3092400	-	EAL and HDOD domain-containing protein	
+BMJ37_RS15305	3092529	3093996	-	nicotinate phosphoribosyltransferase	
+BMJ37_RS15310	3094013	3094565	-	cysteine hydrolase family protein	
+BMJ37_RS15315	3094661	3095060	-	YueI family protein	
+BMJ37_RS15320	3095125	3095374	-	YueH family protein	
+BMJ37_RS15325	3095445	3095667	-	spore germination protein	
+BMJ37_RS15330	3095728	3096835	-	AI-2E family transporter	
+BMJ37_RS15335	3096970	3097207	-	DUF2642 domain-containing protein	
+BMJ37_RS15340	3097344	3097875	-	HD domain-containing protein	
+BMJ37_RS15345	3098039	3098771	-	(S)-benzoin forming benzil reductase	
+BMJ37_RS15350	3098831	3099305	-	type VII secretion protein EssA	
+BMJ37_RS15355	3099312	3102438	-	type VII secretion protein EsaA	
+BMJ37_RS15360	3102434	3106910	-	type VII secretion protein EssC	
+BMJ37_RS15365	3106964	3108251	-	type VII secretion protein EssB	
+BMJ37_RS15370	3108265	3108505	-	ESX secretion system protein YukD	
+BMJ37_RS15375	3108580	3108874	-	WXG100 family type VII secretion target	
+BMJ37_RS15380	3109188	3110418	+	PucR family transcriptional regulator	
+BMJ37_RS15385	3110521	3111652	+	alanine dehydrogenase	
+BMJ37_RS15390	3111770	3112448	+	YukJ family protein	
+BMJ37_RS15395	3112492	3112708	-	MbtH family protein	
+BMJ37_RS15400	3112726	3119854	-	amino acid adenylation domain-containing protein	
+BMJ37_RS15405	3119868	3120795	-	isochorismatase	
+BMJ37_RS15410	3120813	3122439	-	(2,3-dihydroxybenzoyl)adenylate synthase	
+BMJ37_RS15415	3122457	3123654	-	isochorismate synthase DhbC	
+BMJ37_RS15420	3123677	3124463	-	2,3-dihydro-2,3-dihydroxybenzoate dehydrogenase	
+BMJ37_RS15425	3124598	3125468	-	alpha/beta hydrolase	
+BMJ37_RS15430	3125644	3126241	-	sulfite oxidase-like oxidoreductase	
+BMJ37_RS15435	3126340	3126934	+	biotin transporter BioY	
+BMJ37_RS15440	3126980	3128309	-	Na+/H+ antiporter NhaC family protein	
+BMJ37_RS15445	3128441	3129932	-	leucyl aminopeptidase	
+BMJ37_RS15450	3130079	3130556	+	divergent PAP2 family protein	
+BMJ37_RS15455	3130585	3131227	-	3D domain-containing protein	
+BMJ37_RS15460	3131327	3131648	-	YuiB family protein	
+BMJ37_RS19930	3131716	3131842	-	YuiA family protein	
+BMJ37_RS15465	3132016	3133237	-	NAD(P)/FAD-dependent oxidoreductase	
+BMJ37_RS15475	3133548	3134544	+	ferredoxin--NADP reductase 2	
+BMJ37_RS20060	3134584	3134728	-	hypothetical protein	
+BMJ37_RS15480	3134945	3135926	+	GMP reductase	
+BMJ37_RS15485	3135987	3136209	-	DUF5970 family protein	
+BMJ37_RS15490	3136225	3136753	-	stage II sporulation protein M	
+BMJ37_RS15495	3136749	3137454	-	ABC transporter ATP-binding protein	
+BMJ37_RS15500	3137446	3139102	-	hypothetical protein	
+BMJ37_RS15505	3139184	3139520	-	uberolysin/carnocyclin family circular bacteriocin	
+BMJ37_RS15510	3139587	3140160	-	hypothetical protein	
+BMJ37_RS15515	3140418	3140958	-	GNAT family N-acetyltransferase	
+BMJ37_RS15520	3141332	3142094	+	SDR family oxidoreductase	
+BMJ37_RS15525	3142236	3142599	-	HesB/IscA family protein	
+BMJ37_RS15530	3142675	3143530	-	diaminopimelate epimerase	
+
+
+Significant hits: 
+
+
+Details:

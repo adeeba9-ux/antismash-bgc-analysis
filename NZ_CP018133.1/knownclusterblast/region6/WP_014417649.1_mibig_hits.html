@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" type="text/css" href="../../css/style.css">
+
+<script type="text/javascript" src="../../js/jquery.js"></script>
+<script type="text/javascript" src="../../js/jquery.tablesorter.min.js"></script>
+
+<script type="text/javascript" >
+var counter = 1;
+function addInput(divName){
+     var newdiv = document.createElement('div');
+     newdiv.innerHTML = "<b>Locus " + (counter + 1) + "</b><br> GenBank accession: <input type='text' required name='myInputs[]'> Start nt: <input type='number' name='myStartCoords[]' placeholder='N/A'> End nt: <input type='number' name='myEndCoords[]' placeholder='N/A'> <br><br>";
+     document.getElementById(divName).appendChild(newdiv);
+     counter++;
+}
+</script>
+
+<script>
+$(document).ready(function()
+    {
+        $("#myTable").tablesorter();
+    }
+);
+
+</script>
+<style>
+table {
+    border-width: thin;
+    border-spacing: 2px;
+    border-style: none;
+    border-color: black;
+}
+</style>
+</head>
+<body>
+    <table id="myTable" class="tablesorter" border=1>
+    <thead>
+    <tr>
+        <th>MIBiG Protein</th>
+        <th>Description</th>
+        <th>MIBiG Cluster</th>
+        <th>MiBiG Product</th>
+        <th>% ID</th>
+        <th>% Coverage</th>
+        <th>BLAST Score</th>
+        <th>E-value</th>
+    </tr>
+    </thead>
+    <tbody>
+    
+          <tr>
+              <td>AVE17172.1</td>
+              <td>BkdC1</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001535.3">BGC0001535.3</a></td>
+              <td>other:other</td>
+              <td>37.0</td>
+              <td>106.3</td>
+              <td>241.0</td>
+              <td>2.54e-74</td>
+          </tr>
+    
+          <tr>
+              <td>BAD38881.1</td>
+              <td>putative_acyl_transferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000111.5">BGC0000111.5</a></td>
+              <td>PKS</td>
+              <td>34.0</td>
+              <td>101.8</td>
+              <td>219.0</td>
+              <td>3.34e-66</td>
+          </tr>
+    
+          <tr>
+              <td>AVE17169.1</td>
+              <td>BkdC2</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001534.3">BGC0001534.3</a></td>
+              <td>other:other</td>
+              <td>31.0</td>
+              <td>109.3</td>
+              <td>193.0</td>
+              <td>3.98e-56</td>
+          </tr>
+    
+          <tr>
+              <td>AGN74889.1</td>
+              <td>branched-chain_alpha-keto_acid_dehydrogenase_E2</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000459.5">BGC0000459.5</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>32.0</td>
+              <td>106.1</td>
+              <td>167.0</td>
+              <td>1.22e-46</td>
+          </tr>
+    
+          <tr>
+              <td>AQW44895.1</td>
+              <td>phenylpyruvate_dehydrogenase_complex,_E2_component_and_acyl_carrier_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001737.3">BGC0001737.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>28.0</td>
+              <td>98.4</td>
+              <td>162.0</td>
+              <td>4.08e-44</td>
+          </tr>
+    
+          <tr>
+              <td>AGC45625.1</td>
+              <td>alpha_keto_acid_dehydrogenase_complex,_E2_component,_dihydrolipoamide_acetyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001394.5">BGC0001394.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>29.0</td>
+              <td>99.1</td>
+              <td>162.0</td>
+              <td>7.12e-44</td>
+          </tr>
+    
+          <tr>
+              <td>OKJ62002.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002147.2">BGC0002147.2</a></td>
+              <td>NRPS:Type I</td>
+              <td>27.0</td>
+              <td>113.1</td>
+              <td>132.0</td>
+              <td>1.46e-33</td>
+          </tr>
+    
+          <tr>
+              <td>ANS62971.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001567.4">BGC0001567.4</a></td>
+              <td>NRPS:Type I</td>
+              <td>36.0</td>
+              <td>46.6</td>
+              <td>131.0</td>
+              <td>1.36e-32</td>
+          </tr>
+    
+          <tr>
+              <td>BAX89995.1</td>
+              <td>pyruvate_dehydrogenase_complex,_E1_beta_and_E2_units</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001628.4">BGC0001628.4</a></td>
+              <td>NRPS:Type I</td>
+              <td>32.0</td>
+              <td>43.7</td>
+              <td>108.0</td>
+              <td>7.87e-25</td>
+          </tr>
+    
+          <tr>
+              <td>ARE67855.1</td>
+              <td>AbsA4</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001492.5">BGC0001492.5</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>50.9</td>
+              <td>81.0</td>
+              <td>6.27e-17</td>
+          </tr>
+    
+          <tr>
+              <td>WP_030624999.1</td>
+              <td>2-oxo_acid_dehydrogenase_subunit_E2</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001771.4">BGC0001771.4</a></td>
+              <td>NRPS:Type I</td>
+              <td>26.0</td>
+              <td>51.6</td>
+              <td>79.0</td>
+              <td>1.25e-15</td>
+          </tr>
+    
+          <tr>
+              <td>BAE93721.1</td>
+              <td>putative_2-oxoacid_dehydrogenases_acyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000164.5">BGC0000164.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>53.2</td>
+              <td>73.0</td>
+              <td>4.65e-14</td>
+          </tr>
+    
+          <tr>
+              <td>AGI99489.1</td>
+              <td>hydrolase_superfamily_dihydrolipo-_amide_acyltransferase-like_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001004.5">BGC0001004.5</a></td>
+              <td>PKS:Type I</td>
+              <td>28.0</td>
+              <td>51.8</td>
+              <td>74.0</td>
+              <td>7.64e-14</td>
+          </tr>
+    
+          <tr>
+              <td>QFU80893.1</td>
+              <td>hydrolase_superfamily_dihydrolipo-amide_acyltransferase-like_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002550.2">BGC0002550.2</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>51.8</td>
+              <td>74.0</td>
+              <td>8.19e-14</td>
+          </tr>
+    
+          <tr>
+              <td>AEK75500.1</td>
+              <td>pyruvate/2-oxoglutarate_dehydrogenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000001.5">BGC0000001.5</a></td>
+              <td>PKS:Type I</td>
+              <td>27.0</td>
+              <td>52.0</td>
+              <td>71.0</td>
+              <td>1.24e-13</td>
+          </tr>
+    
+          <tr>
+              <td>ACB46480.1</td>
+              <td>hydrolase_superfamily_dihydrolipoamide_acyltransferase-like_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000082.5">BGC0000082.5</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>51.4</td>
+              <td>69.0</td>
+              <td>4.02e-12</td>
+          </tr>
+    
+          <tr>
+              <td>BAQ21953.1</td>
+              <td>putative_acyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001204.5">BGC0001204.5</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>51.4</td>
+              <td>66.0</td>
+              <td>1.11e-11</td>
+          </tr>
+    
+          <tr>
+              <td>AFI57026.1</td>
+              <td>2-oxoacid_dehydrogenase,_acyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000133.5">BGC0000133.5</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>51.4</td>
+              <td>63.0</td>
+              <td>9.22e-11</td>
+          </tr>
+    
+          <tr>
+              <td>ACB37748.1</td>
+              <td>2-oxoacid_dehydrogenase/acyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000162.5">BGC0000162.5</a></td>
+              <td>PKS</td>
+              <td>24.0</td>
+              <td>47.3</td>
+              <td>64.0</td>
+              <td>2e-10</td>
+          </tr>
+    
+          <tr>
+              <td>BAQ25504.1</td>
+              <td>acyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001288.5">BGC0001288.5</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>50.5</td>
+              <td>61.0</td>
+              <td>5.06e-10</td>
+          </tr>
+    
+          <tr>
+              <td>AAZ77705.1</td>
+              <td>ChlD3</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000036.5">BGC0000036.5</a></td>
+              <td>PKS:Type I+saccharide:oligosaccharide</td>
+              <td>24.0</td>
+              <td>57.5</td>
+              <td>61.0</td>
+              <td>6.61e-10</td>
+          </tr>
+    
+          <tr>
+              <td>ACC80704.1</td>
+              <td>catalytic_domain_of_components_of_various_dehydrogenase_complexes</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002677.2">BGC0002677.2</a></td>
+              <td>other:other</td>
+              <td>24.0</td>
+              <td>53.4</td>
+              <td>54.0</td>
+              <td>1.12e-07</td>
+          </tr>
+    
+    </tbody>
+  </table>
+</body>

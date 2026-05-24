@@ -1,0 +1,30 @@
+ClusterBlast scores for NZ_CP018133.1
+
+Table of genes, locations, strands and annotations of query cluster:
+BMJ37_RS10010	2087104	2087497	-	hypothetical protein	
+BMJ37_RS10015	2087663	2088533	-	3D domain-containing protein	
+BMJ37_RS10020	2088769	2090548	-	DNA helicase RecQ	
+BMJ37_RS10030	2091056	2091683	-	FMN-dependent NADH-azoreductase	
+BMJ37_RS10035	2091827	2092319	-	TraR/DksA family transcriptional regulator	
+BMJ37_RS10040	2092401	2092782	-	spore germination protein GerPC	
+BMJ37_RS10045	2092874	2093108	+	hypothetical protein	
+BMJ37_RS10050	2093094	2093577	-	Hsp20/alpha crystallin family protein	
+BMJ37_RS10055	2093647	2093920	+	hypothetical protein	
+BMJ37_RS10060	2093916	2094150	+	hypothetical protein	
+BMJ37_RS10065	2094194	2094539	-	PH domain-containing protein	
+BMJ37_RS10070	2094832	2094973	-	DUF4025 domain-containing protein	
+BMJ37_RS10075	2095038	2095242	-	DUF6501 family protein	
+BMJ37_RS10080	2095425	2096913	+	aldehyde dehydrogenase family protein	
+BMJ37_RS10085	2097008	2098892	+	terpene cyclase/mutase family protein	
+BMJ37_RS10090	2098888	2099734	+	superoxide dismutase	
+BMJ37_RS10095	2099772	2101110	-	sodium-dependent transporter	
+BMJ37_RS10100	2101313	2102285	+	bile acid:sodium symporter family transporter	
+BMJ37_RS10105	2102315	2103062	-	MBL fold metallo-hydrolase	
+BMJ37_RS10110	2103135	2104383	-	2-oxoglutarate dehydrogenase complex dihydrolipoyllysine-residue succinyltransferase	
+BMJ37_RS10115	2104398	2107233	-	2-oxoglutarate dehydrogenase E1 component	
+
+
+Significant hits: 
+
+
+Details:

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" type="text/css" href="../../css/style.css">
+
+<script type="text/javascript" src="../../js/jquery.js"></script>
+<script type="text/javascript" src="../../js/jquery.tablesorter.min.js"></script>
+
+<script type="text/javascript" >
+var counter = 1;
+function addInput(divName){
+     var newdiv = document.createElement('div');
+     newdiv.innerHTML = "<b>Locus " + (counter + 1) + "</b><br> GenBank accession: <input type='text' required name='myInputs[]'> Start nt: <input type='number' name='myStartCoords[]' placeholder='N/A'> End nt: <input type='number' name='myEndCoords[]' placeholder='N/A'> <br><br>";
+     document.getElementById(divName).appendChild(newdiv);
+     counter++;
+}
+</script>
+
+<script>
+$(document).ready(function()
+    {
+        $("#myTable").tablesorter();
+    }
+);
+
+</script>
+<style>
+table {
+    border-width: thin;
+    border-spacing: 2px;
+    border-style: none;
+    border-color: black;
+}
+</style>
+</head>
+<body>
+    <table id="myTable" class="tablesorter" border=1>
+    <thead>
+    <tr>
+        <th>MIBiG Protein</th>
+        <th>Description</th>
+        <th>MIBiG Cluster</th>
+        <th>MiBiG Product</th>
+        <th>% ID</th>
+        <th>% Coverage</th>
+        <th>BLAST Score</th>
+        <th>E-value</th>
+    </tr>
+    </thead>
+    <tbody>
+    
+          <tr>
+              <td>CAE02620.1</td>
+              <td>Yx01_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000433.5">BGC0000433.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>99.0</td>
+              <td>100.0</td>
+              <td>767.0</td>
+              <td>1.06e-283</td>
+          </tr>
+    
+          <tr>
+              <td>QWT72263.1</td>
+              <td>Zn-dependent_alcohol_dehydrogenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002430.3">BGC0002430.3</a></td>
+              <td>NRPS:Type I+saccharide</td>
+              <td>40.0</td>
+              <td>105.8</td>
+              <td>274.0</td>
+              <td>6.34e-89</td>
+          </tr>
+    
+          <tr>
+              <td>WP_036055804.1</td>
+              <td>glutathione-independent_formaldehyde_dehydrogenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002336.2">BGC0002336.2</a></td>
+              <td>NRPS:Type I</td>
+              <td>37.0</td>
+              <td>103.2</td>
+              <td>252.0</td>
+              <td>1.4e-80</td>
+          </tr>
+    
+          <tr>
+              <td>QMS79063.1</td>
+              <td>zinc-type_alcohol_dehydrogenase-like_protein_C1198.01</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002198.3">BGC0002198.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>37.0</td>
+              <td>109.0</td>
+              <td>250.0</td>
+              <td>6.87e-79</td>
+          </tr>
+    
+          <tr>
+              <td>QCF28943.1</td>
+              <td>aldehyde_dehydrogenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002308.2">BGC0002308.2</a></td>
+              <td>other:other+PKS</td>
+              <td>36.0</td>
+              <td>103.2</td>
+              <td>234.0</td>
+              <td>1.78e-73</td>
+          </tr>
+    
+          <tr>
+              <td>QEG98952.1</td>
+              <td>Ant17</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002042.3">BGC0002042.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>36.0</td>
+              <td>101.3</td>
+              <td>219.0</td>
+              <td>4.25e-68</td>
+          </tr>
+    
+          <tr>
+              <td>CAJ88611.1</td>
+              <td>putative_dehydrogenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000327.5">BGC0000327.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>36.0</td>
+              <td>101.1</td>
+              <td>211.0</td>
+              <td>5.73e-65</td>
+          </tr>
+    
+          <tr>
+              <td>AIS24861.1</td>
+              <td>Dst17</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001147.4">BGC0001147.4</a></td>
+              <td>NRPS:Type I</td>
+              <td>34.0</td>
+              <td>101.3</td>
+              <td>194.0</td>
+              <td>1.97e-58</td>
+          </tr>
+    
+          <tr>
+              <td>AEO57486.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001449.5">BGC0001449.5</a></td>
+              <td>NRPS:Type I+PKS:Iterative type I+other:other</td>
+              <td>33.0</td>
+              <td>103.2</td>
+              <td>178.0</td>
+              <td>3.91e-52</td>
+          </tr>
+    
+          <tr>
+              <td>WP_013310333.1</td>
+              <td>2-amino-2-deoxy-D-mannitol_dehydrogenase_GutB1</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001728.4">BGC0001728.4</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>29.0</td>
+              <td>70.1</td>
+              <td>100.0</td>
+              <td>3.77e-23</td>
+          </tr>
+    
+          <tr>
+              <td>AGZ20490.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001776.3">BGC0001776.3</a></td>
+              <td>terpene</td>
+              <td>27.0</td>
+              <td>68.8</td>
+              <td>97.0</td>
+              <td>4.56e-22</td>
+          </tr>
+    
+          <tr>
+              <td>AKC91860.1</td>
+              <td>alcohol_dehydrogenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001414.5">BGC0001414.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>30.0</td>
+              <td>70.1</td>
+              <td>93.0</td>
+              <td>1.17e-20</td>
+          </tr>
+    
+          <tr>
+              <td>ARU08086.1</td>
+              <td>MlcQ</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001448.5">BGC0001448.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>24.0</td>
+              <td>86.8</td>
+              <td>86.0</td>
+              <td>3.96e-18</td>
+          </tr>
+    
+          <tr>
+              <td>ADI58669.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000187.5">BGC0000187.5</a></td>
+              <td>PKS:Type II</td>
+              <td>29.0</td>
+              <td>70.4</td>
+              <td>85.0</td>
+              <td>8.48e-18</td>
+          </tr>
+    
+          <tr>
+              <td>QED88049.1</td>
+              <td>alcohol_dehydrogenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001967.4">BGC0001967.4</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>27.0</td>
+              <td>68.0</td>
+              <td>84.0</td>
+              <td>1.45e-17</td>
+          </tr>
+    
+          <tr>
+              <td>CAF60509.1</td>
+              <td>putative_dehydrogenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000704.3">BGC0000704.3</a></td>
+              <td>saccharide</td>
+              <td>25.0</td>
+              <td>101.9</td>
+              <td>77.0</td>
+              <td>1.82e-15</td>
+          </tr>
+    
+    </tbody>
+  </table>
+</body>

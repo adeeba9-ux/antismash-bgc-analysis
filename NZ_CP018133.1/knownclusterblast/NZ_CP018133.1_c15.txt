@@ -1,0 +1,140 @@
+ClusterBlast scores for NZ_CP018133.1
+
+Table of genes, locations, strands and annotations of query cluster:
+BMJ37_RS18280	3690888	3691077	+	2-hydroxymuconate tautomerase	
+BMJ37_RS18285	3691114	3691534	-	MarR family transcriptional regulator	
+BMJ37_RS18295	3691902	3693297	+	amino acid permease	
+BMJ37_RS18300	3693361	3693862	-	YwgA family protein	
+BMJ37_RS18305	3693901	3695203	-	HD domain-containing protein	
+BMJ37_RS18310	3695362	3695587	-	YuzB family protein	
+BMJ37_RS18315	3695789	3696563	+	RsfA family transcriptional regulator	
+BMJ37_RS18320	3696823	3697138	+	PadR family transcriptional regulator	
+BMJ37_RS18325	3697138	3697693	+	HAAS signaling domain-containing protein	
+BMJ37_RS18330	3697790	3698711	+	ATP-binding cassette domain-containing protein	
+BMJ37_RS18335	3698707	3699661	+	ABC transporter permease	
+BMJ37_RS18340	3699650	3700487	-	hypothetical protein	
+BMJ37_RS18345	3700477	3701275	-	hypothetical protein	
+BMJ37_RS18350	3701243	3702167	-	DUF6895 family protein	
+BMJ37_RS18355	3702215	3702395	-	hypothetical protein	
+BMJ37_RS18360	3702547	3703411	-	octanoyl-[GcvH]:protein N-octanoyltransferase	
+BMJ37_RS18365	3703457	3704357	-	cysJI operon transcriptional regulator CysL	
+BMJ37_RS18370	3704472	3705450	+	YeiH family protein	
+BMJ37_RS18375	3705486	3706458	-	phosphate acetyltransferase	
+BMJ37_RS18380	3706714	3707479	+	hydrogen peroxide-dependent heme synthase	
+BMJ37_RS18385	3707598	3708378	+	NADPH-dependent reductase BacG	
+BMJ37_RS18390	3708394	3709594	-	transaminase BacF	
+BMJ37_RS18395	3709606	3710788	-	bacilysin exporter BacE	
+BMJ37_RS18400	3710784	3712203	-	alanine--anticapsin ligase	
+BMJ37_RS18405	3712220	3712982	-	dihydroanticapsin 7-dehydrogenase	
+BMJ37_RS18410	3712978	3713689	-	3-((4R)-4-hydroxycyclohexa-1, 5-dien-1-yl)-2-oxopropanoate isomerase	
+BMJ37_RS18415	3713678	3714293	-	bacilysin biosynthesis protein BacA	
+BMJ37_RS18420	3714454	3715693	-	MFS transporter	
+BMJ37_RS18425	3715915	3717118	+	multidrug effflux MFS transporter	
+BMJ37_RS18430	3717150	3718569	-	amino acid permease	
+BMJ37_RS18435	3718593	3720276	-	M20 family metallopeptidase	
+BMJ37_RS18440	3720347	3721895	-	L-glutamate gamma-semialdehyde dehydrogenase	
+BMJ37_RS18445	3722102	3723389	-	Glu/Leu/Phe/Val family dehydrogenase	
+BMJ37_RS18450	3723620	3724556	-	sensor histidine kinase	
+BMJ37_RS18455	3724557	3725256	-	response regulator transcription factor	
+BMJ37_RS18460	3725447	3726314	-	DUF4097 family beta strand repeat-containing protein	
+BMJ37_RS18465	3726334	3727039	-	ABC transporter permease	
+BMJ37_RS18470	3727104	3728031	-	ABC transporter ATP-binding protein	
+BMJ37_RS18475	3728352	3728808	-	dTDP-4-dehydrorhamnose 3,5-epimerase family protein	
+BMJ37_RS18480	3728804	3729653	-	dTDP-4-dehydrorhamnose reductase	
+BMJ37_RS18485	3729673	3730621	-	dTDP-glucose 4,6-dehydratase	
+BMJ37_RS18490	3730623	3731361	-	sugar phosphate nucleotidyltransferase	
+
+
+Significant hits: 
+1. BGC0001184.4	bacilysin
+2. BGC0000888.5	bacilysin
+3. BGC0000796.3	S-layer glycan
+4. BGC0000794.5	S-layer glycan
+5. BGC0000310.5	bacitracin
+
+
+Details:
+
+>>
+1. BGC0001184.4
+Source: bacilysin
+Type: other:other
+Number of proteins with BLAST hits to this cluster: 7
+Cumulative BLAST score: 4632.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS18390	RBAM_034880	100	812	100.0	8.03e-301
+BMJ37_RS18395	RBAM_034890	99	729	100.0	2.96e-268
+BMJ37_RS18400	RBAM_034900	100	923	100.0	0.0
+BMJ37_RS18405	RBAM_034910	99	495	100.0	2.69e-180
+BMJ37_RS18410	RBAM_034920	100	490	100.0	1.02e-178
+BMJ37_RS18415	RBAM_034930	100	408	100.0	1.98e-147
+BMJ37_RS18420	RBAM_034940	98	775	100.0	1.35e-285
+
+
+
+>>
+2. BGC0000888.5
+Source: bacilysin
+Type: other:other
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 2832.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS18395	ACX35430.1	99	598	80.6615776081425	1.09e-217
+BMJ37_RS18400	ACX35429.1	99	912	100.0	0.0
+BMJ37_RS18405	ACX35428.1	99	494	100.0	1.1e-179
+BMJ37_RS18410	ACX35427.1	100	490	100.0	9.85e-179
+BMJ37_RS18415	ACX35426.1	99	338	80.88235294117648	2.6e-120
+
+
+
+>>
+3. BGC0000796.3
+Source: S-layer glycan
+Type: saccharide
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 839.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS18480	ADG29297.1	46	254	98.58156028368793	2.84e-84
+BMJ37_RS18485	ADG29296.1	51	305	98.4126984126984	5.88e-103
+BMJ37_RS18490	ADG29294.1	57	280	99.59183673469387	2.86e-95
+
+
+
+>>
+4. BGC0000794.5
+Source: S-layer glycan
+Type: saccharide
+Number of proteins with BLAST hits to this cluster: 3
+Cumulative BLAST score: 801.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS18480	AAR99613.1	50	266	97.51773049645391	5.09e-89
+BMJ37_RS18485	AAR99612.1	53	324	100.0	3.29e-110
+BMJ37_RS18490	AAR99610.1	47	211	100.40816326530613	1.32e-67
+
+
+
+>>
+5. BGC0000310.5
+Source: bacitracin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 2
+Cumulative BLAST score: 494.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS18455	AAD21216.2	48	225	97.41379310344827	3.22e-74
+BMJ37_RS18470	AAD21213.1	46	269	98.05194805194806	2.44e-89
+

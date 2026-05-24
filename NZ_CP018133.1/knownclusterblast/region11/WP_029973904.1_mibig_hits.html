@@ -1,0 +1,5358 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" type="text/css" href="../../css/style.css">
+
+<script type="text/javascript" src="../../js/jquery.js"></script>
+<script type="text/javascript" src="../../js/jquery.tablesorter.min.js"></script>
+
+<script type="text/javascript" >
+var counter = 1;
+function addInput(divName){
+     var newdiv = document.createElement('div');
+     newdiv.innerHTML = "<b>Locus " + (counter + 1) + "</b><br> GenBank accession: <input type='text' required name='myInputs[]'> Start nt: <input type='number' name='myStartCoords[]' placeholder='N/A'> End nt: <input type='number' name='myEndCoords[]' placeholder='N/A'> <br><br>";
+     document.getElementById(divName).appendChild(newdiv);
+     counter++;
+}
+</script>
+
+<script>
+$(document).ready(function()
+    {
+        $("#myTable").tablesorter();
+    }
+);
+
+</script>
+<style>
+table {
+    border-width: thin;
+    border-spacing: 2px;
+    border-style: none;
+    border-color: black;
+}
+</style>
+</head>
+<body>
+    <table id="myTable" class="tablesorter" border=1>
+    <thead>
+    <tr>
+        <th>MIBiG Protein</th>
+        <th>Description</th>
+        <th>MIBiG Cluster</th>
+        <th>MiBiG Product</th>
+        <th>% ID</th>
+        <th>% Coverage</th>
+        <th>BLAST Score</th>
+        <th>E-value</th>
+    </tr>
+    </thead>
+    <tbody>
+    
+          <tr>
+              <td>CAG23974.1</td>
+              <td>malonyl_CoA_[acyl-carrier-protein]_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000176.5">BGC0000176.5</a></td>
+              <td>PKS</td>
+              <td>100.0</td>
+              <td>100.0</td>
+              <td>1469.0</td>
+              <td>0.0</td>
+          </tr>
+    
+          <tr>
+              <td>RAT98531.1</td>
+              <td>acyltransferase_acyltransferase_2-Nitropropane_dioxygenase_(NPD)-like_domain</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001470.5">BGC0001470.5</a></td>
+              <td>PKS:Trans-AT type I</td>
+              <td>60.0</td>
+              <td>102.3</td>
+              <td>907.0</td>
+              <td>0.0</td>
+          </tr>
+    
+          <tr>
+              <td>CAG23952.1</td>
+              <td>malonyl-CoA-[acyl-carrier_protein]_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001089.5">BGC0001089.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>62.0</td>
+              <td>99.7</td>
+              <td>899.0</td>
+              <td>0.0</td>
+          </tr>
+    
+          <tr>
+              <td>OEI73455.1</td>
+              <td>[acyl-carrier-protein]_S-malonyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001520.3">BGC0001520.3</a></td>
+              <td>PKS</td>
+              <td>59.0</td>
+              <td>100.8</td>
+              <td>895.0</td>
+              <td>0.0</td>
+          </tr>
+    
+          <tr>
+              <td>ERM18800.1</td>
+              <td>malonyl_CoA-acyl_carrier_protein_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000172.5">BGC0000172.5</a></td>
+              <td>PKS</td>
+              <td>55.0</td>
+              <td>101.6</td>
+              <td>837.0</td>
+              <td>6.51e-294</td>
+          </tr>
+    
+          <tr>
+              <td>CAG23963.1</td>
+              <td>malonyl_CoA_[acyl-carrier-protein]_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000181.5">BGC0000181.5</a></td>
+              <td>PKS</td>
+              <td>53.0</td>
+              <td>101.9</td>
+              <td>796.0</td>
+              <td>1.61e-282</td>
+          </tr>
+    
+          <tr>
+              <td>AIJ04682.1</td>
+              <td>malonyl_CoA-ACP_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001383.3">BGC0001383.3</a></td>
+              <td>PKS</td>
+              <td>53.0</td>
+              <td>101.9</td>
+              <td>796.0</td>
+              <td>1.61e-282</td>
+          </tr>
+    
+          <tr>
+              <td>AAY89048.1</td>
+              <td>acyltransferase/oxidoreductase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001069.5">BGC0001069.5</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>52.0</td>
+              <td>104.8</td>
+              <td>791.0</td>
+              <td>2.78e-280</td>
+          </tr>
+    
+          <tr>
+              <td>ADI59523.1</td>
+              <td>CorA</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001091.5">BGC0001091.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>54.0</td>
+              <td>100.1</td>
+              <td>788.0</td>
+              <td>1.02e-279</td>
+          </tr>
+    
+          <tr>
+              <td>ALD83685.1</td>
+              <td>tandem_AT-AT-ER_domain_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001300.5">BGC0001300.5</a></td>
+              <td>PKS</td>
+              <td>53.0</td>
+              <td>100.4</td>
+              <td>775.0</td>
+              <td>4.15e-270</td>
+          </tr>
+    
+          <tr>
+              <td>AAM12912.1</td>
+              <td>MmpC</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000182.5">BGC0000182.5</a></td>
+              <td>PKS:Iterative type I</td>
+              <td>52.0</td>
+              <td>100.5</td>
+              <td>773.0</td>
+              <td>1.49e-268</td>
+          </tr>
+    
+          <tr>
+              <td>CTQ34880.1</td>
+              <td>AtcC;_trans-AT;_acylhydrolase,_acyltransferase_(malonyl-CoA),_FMN-dependent_enoylreductase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001301.5">BGC0001301.5</a></td>
+              <td>PKS</td>
+              <td>53.0</td>
+              <td>100.0</td>
+              <td>771.0</td>
+              <td>7.96e-268</td>
+          </tr>
+    
+          <tr>
+              <td>ASA76636.1</td>
+              <td>malonyl-CoA_acyl_carrier_protein_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001751.3">BGC0001751.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>49.0</td>
+              <td>113.3</td>
+              <td>765.0</td>
+              <td>1.4e-264</td>
+          </tr>
+    
+          <tr>
+              <td>WP_126241645.1</td>
+              <td>ACP_S-malonyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002087.3">BGC0002087.3</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>54.0</td>
+              <td>102.9</td>
+              <td>761.0</td>
+              <td>7.63e-264</td>
+          </tr>
+    
+          <tr>
+              <td>KAF1058478.1</td>
+              <td>Polyketide_biosynthesis_protein_BaeE</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002083.3">BGC0002083.3</a></td>
+              <td>PKS:Trans-AT type I</td>
+              <td>53.0</td>
+              <td>103.7</td>
+              <td>760.0</td>
+              <td>1.84e-263</td>
+          </tr>
+    
+          <tr>
+              <td>CBK62732.1</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001115.5">BGC0001115.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>51.0</td>
+              <td>101.5</td>
+              <td>759.0</td>
+              <td>4.88e-263</td>
+          </tr>
+    
+          <tr>
+              <td>BAP05573.1</td>
+              <td>CalY</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000967.5">BGC0000967.5</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>49.0</td>
+              <td>103.9</td>
+              <td>729.0</td>
+              <td>4.71e-256</td>
+          </tr>
+    
+          <tr>
+              <td>AAY32968.1</td>
+              <td>DszD</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001093.3">BGC0001093.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>47.0</td>
+              <td>111.8</td>
+              <td>730.0</td>
+              <td>1.02e-255</td>
+          </tr>
+    
+          <tr>
+              <td>QGZ36669.1</td>
+              <td>ACP_S-malonyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002082.3">BGC0002082.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>47.0</td>
+              <td>103.9</td>
+              <td>711.0</td>
+              <td>4.23e-249</td>
+          </tr>
+    
+          <tr>
+              <td>ABC34740.1</td>
+              <td>MmpIII</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000186.5">BGC0000186.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>47.0</td>
+              <td>110.1</td>
+              <td>714.0</td>
+              <td>2.88e-245</td>
+          </tr>
+    
+          <tr>
+              <td>MBO1319301.1</td>
+              <td>ACP_S-malonyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002814.2">BGC0002814.2</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>45.0</td>
+              <td>112.1</td>
+              <td>701.0</td>
+              <td>3.49e-244</td>
+          </tr>
+    
+          <tr>
+              <td>AAN85520.1</td>
+              <td>acyltransferase/oxidoreductase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001101.5">BGC0001101.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>47.0</td>
+              <td>106.2</td>
+              <td>689.0</td>
+              <td>2.26e-240</td>
+          </tr>
+    
+          <tr>
+              <td>ctg3_13</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001853.3">BGC0001853.3</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>46.0</td>
+              <td>105.6</td>
+              <td>686.0</td>
+              <td>4.02e-239</td>
+          </tr>
+    
+          <tr>
+              <td>ACY01393.1</td>
+              <td>trans-acting_acyl_transferase/oxidoreductase_fusion_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000177.5">BGC0000177.5</a></td>
+              <td>PKS:Type I</td>
+              <td>47.0</td>
+              <td>99.5</td>
+              <td>678.0</td>
+              <td>1.24e-236</td>
+          </tr>
+    
+          <tr>
+              <td>ARR97034.1</td>
+              <td>SphA</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001780.4">BGC0001780.4</a></td>
+              <td>NRPS:Type I</td>
+              <td>47.0</td>
+              <td>101.3</td>
+              <td>677.0</td>
+              <td>7.2e-236</td>
+          </tr>
+    
+          <tr>
+              <td>ACY01403.1</td>
+              <td>trans-acting_acyl_transferase/oxidoreductase_fusion_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000083.5">BGC0000083.5</a></td>
+              <td>PKS:Type I</td>
+              <td>47.0</td>
+              <td>101.1</td>
+              <td>673.0</td>
+              <td>2.01e-234</td>
+          </tr>
+    
+          <tr>
+              <td>AEC04348.1</td>
+              <td>PfaD_family_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000178.5">BGC0000178.5</a></td>
+              <td>PKS:Trans-AT type I</td>
+              <td>45.0</td>
+              <td>103.1</td>
+              <td>658.0</td>
+              <td>3.1e-228</td>
+          </tr>
+    
+          <tr>
+              <td>ABS90474.1</td>
+              <td>malonyl_CoA-ACP_transferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001106.6">BGC0001106.6</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>48.0</td>
+              <td>99.2</td>
+              <td>652.0</td>
+              <td>2.77e-222</td>
+          </tr>
+    
+          <tr>
+              <td>ALD83701.1</td>
+              <td>tandem_AT-AT-ER_domain_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001299.5">BGC0001299.5</a></td>
+              <td>PKS</td>
+              <td>44.0</td>
+              <td>105.5</td>
+              <td>645.0</td>
+              <td>2.59e-218</td>
+          </tr>
+    
+          <tr>
+              <td>DAC76737.1</td>
+              <td>malonyl_CoA-acyl_carrier_protein_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001885.3">BGC0001885.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>44.0</td>
+              <td>105.1</td>
+              <td>637.0</td>
+              <td>2.48e-215</td>
+          </tr>
+    
+          <tr>
+              <td>CAN89639.1</td>
+              <td>putative_acyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001070.5">BGC0001070.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>45.0</td>
+              <td>98.5</td>
+              <td>633.0</td>
+              <td>1.9e-214</td>
+          </tr>
+    
+          <tr>
+              <td>ATY69597.1</td>
+              <td>acyltransferase/oxidoreductase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001823.4">BGC0001823.4</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>46.0</td>
+              <td>102.8</td>
+              <td>615.0</td>
+              <td>9.88e-212</td>
+          </tr>
+    
+          <tr>
+              <td>ATY69560.1</td>
+              <td>acyltransferase/oxidoreductase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001611.4">BGC0001611.4</a></td>
+              <td>PKS:Type I</td>
+              <td>42.0</td>
+              <td>106.5</td>
+              <td>611.0</td>
+              <td>1.17e-209</td>
+          </tr>
+    
+          <tr>
+              <td>QGY73444.1</td>
+              <td>Itm12</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002451.2">BGC0002451.2</a></td>
+              <td>PKS</td>
+              <td>44.0</td>
+              <td>102.1</td>
+              <td>601.0</td>
+              <td>7.51e-202</td>
+          </tr>
+    
+          <tr>
+              <td>BBA21067.1</td>
+              <td>putative_di-domain_acyl_transferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001740.5">BGC0001740.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>45.0</td>
+              <td>99.7</td>
+              <td>597.0</td>
+              <td>7.5e-201</td>
+          </tr>
+    
+          <tr>
+              <td>ADD82952.1</td>
+              <td>BatK</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001099.5">BGC0001099.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>57.0</td>
+              <td>59.0</td>
+              <td>515.0</td>
+              <td>5.34e-177</td>
+          </tr>
+    
+          <tr>
+              <td>SKB24628.1</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002455.3">BGC0002455.3</a></td>
+              <td>PKS</td>
+              <td>56.0</td>
+              <td>58.8</td>
+              <td>504.0</td>
+              <td>1.13e-172</td>
+          </tr>
+    
+          <tr>
+              <td>AJQ95703.1</td>
+              <td>dioxygenases-like_2-nitropropane_dioxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001644.4">BGC0001644.4</a></td>
+              <td>PKS</td>
+              <td>56.0</td>
+              <td>58.8</td>
+              <td>503.0</td>
+              <td>3.93e-172</td>
+          </tr>
+    
+          <tr>
+              <td>UWK15757.1</td>
+              <td>LasQ</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002153.2">BGC0002153.2</a></td>
+              <td>PKS</td>
+              <td>55.0</td>
+              <td>59.2</td>
+              <td>495.0</td>
+              <td>9.88e-169</td>
+          </tr>
+    
+          <tr>
+              <td>AFX60320.1</td>
+              <td>flavin-dependent_nitroreductase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001031.5">BGC0001031.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>55.0</td>
+              <td>59.2</td>
+              <td>493.0</td>
+              <td>3.57e-168</td>
+          </tr>
+    
+          <tr>
+              <td>AFX60343.1</td>
+              <td>flavin-dependent_nitroreductase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001032.3">BGC0001032.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>56.0</td>
+              <td>58.5</td>
+              <td>488.0</td>
+              <td>6.02e-166</td>
+          </tr>
+    
+          <tr>
+              <td>ABF87992.1</td>
+              <td>PfaD_family_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001025.5">BGC0001025.5</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>54.0</td>
+              <td>59.2</td>
+              <td>479.0</td>
+              <td>9.6e-163</td>
+          </tr>
+    
+          <tr>
+              <td>mycB</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002055.3">BGC0002055.3</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>53.0</td>
+              <td>59.7</td>
+              <td>474.0</td>
+              <td>5.6e-161</td>
+          </tr>
+    
+          <tr>
+              <td>AAS47558.1</td>
+              <td>putative_FMN-dependent_oxidoreductase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001108.5">BGC0001108.5</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>52.0</td>
+              <td>59.0</td>
+              <td>472.0</td>
+              <td>3.37e-160</td>
+          </tr>
+    
+          <tr>
+              <td>WJJ09227.1</td>
+              <td>enoyl-CoA_hydratase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002810.2">BGC0002810.2</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>55.0</td>
+              <td>59.0</td>
+              <td>480.0</td>
+              <td>6.42e-159</td>
+          </tr>
+    
+          <tr>
+              <td>QDG75028.1</td>
+              <td>FMN-dependent_oxidoreductase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002068.3">BGC0002068.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>54.0</td>
+              <td>59.3</td>
+              <td>464.0</td>
+              <td>2.52e-157</td>
+          </tr>
+    
+          <tr>
+              <td>ADN68488.1</td>
+              <td>SorN</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000184.5">BGC0000184.5</a></td>
+              <td>PKS:Trans-AT type I</td>
+              <td>53.0</td>
+              <td>59.3</td>
+              <td>462.0</td>
+              <td>4.56e-156</td>
+          </tr>
+    
+          <tr>
+              <td>MCC5026008.1</td>
+              <td>PfaD_family_polyunsaturated_fatty_acid/polyketide_biosynthesis_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002118.3">BGC0002118.3</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>51.0</td>
+              <td>58.9</td>
+              <td>457.0</td>
+              <td>4.09e-154</td>
+          </tr>
+    
+          <tr>
+              <td>MCC5025964.1</td>
+              <td>PfaD_family_polyunsaturated_fatty_acid/polyketide_biosynthesis_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002119.3">BGC0002119.3</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>51.0</td>
+              <td>58.9</td>
+              <td>457.0</td>
+              <td>4.09e-154</td>
+          </tr>
+    
+          <tr>
+              <td>AQW44878.1</td>
+              <td>hypothetic_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001761.3">BGC0001761.3</a></td>
+              <td>PKS</td>
+              <td>54.0</td>
+              <td>56.9</td>
+              <td>456.0</td>
+              <td>4.14e-154</td>
+          </tr>
+    
+          <tr>
+              <td>ACR12981.1</td>
+              <td>PfaD_family_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000185.5">BGC0000185.5</a></td>
+              <td>PKS:Type I</td>
+              <td>52.0</td>
+              <td>57.3</td>
+              <td>453.0</td>
+              <td>5.72e-153</td>
+          </tr>
+    
+          <tr>
+              <td>QZA73310.1</td>
+              <td>2-nitropropane_dioxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002385.3">BGC0002385.3</a></td>
+              <td>PKS</td>
+              <td>51.0</td>
+              <td>58.4</td>
+              <td>452.0</td>
+              <td>1.07e-152</td>
+          </tr>
+    
+          <tr>
+              <td>DAC80069.1</td>
+              <td>dioxygenase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001836.3">BGC0001836.3</a></td>
+              <td>PKS:Trans-AT type I</td>
+              <td>51.0</td>
+              <td>57.3</td>
+              <td>444.0</td>
+              <td>2.92e-149</td>
+          </tr>
+    
+          <tr>
+              <td>AFN27484.1</td>
+              <td>enoyl-CoA_hydratase_BonH</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000173.5">BGC0000173.5</a></td>
+              <td>PKS:Type I</td>
+              <td>54.0</td>
+              <td>54.9</td>
+              <td>436.0</td>
+              <td>2.73e-146</td>
+          </tr>
+    
+          <tr>
+              <td>PHM26608.1</td>
+              <td>glutamate-1-semialdehyde-2,1-aminomutase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001130.5">BGC0001130.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>48.0</td>
+              <td>59.0</td>
+              <td>399.0</td>
+              <td>3.85e-125</td>
+          </tr>
+    
+          <tr>
+              <td>CCM44332.1</td>
+              <td>putative_pfaD_family_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001056.5">BGC0001056.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>48.0</td>
+              <td>57.8</td>
+              <td>391.0</td>
+              <td>3.07e-122</td>
+          </tr>
+    
+          <tr>
+              <td>AAB81126.1</td>
+              <td>unknown</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000862.3">BGC0000862.3</a></td>
+              <td>other:other</td>
+              <td>45.0</td>
+              <td>59.0</td>
+              <td>376.0</td>
+              <td>1.06e-121</td>
+          </tr>
+    
+          <tr>
+              <td>AGJ76604.1</td>
+              <td>PfaD</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000869.5">BGC0000869.5</a></td>
+              <td>other:other</td>
+              <td>46.0</td>
+              <td>58.0</td>
+              <td>377.0</td>
+              <td>1.42e-121</td>
+          </tr>
+    
+          <tr>
+              <td>CBJ82075.1</td>
+              <td>putative_Glutamate-1-semialdehyde_2,1-aminomutase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001872.3">BGC0001872.3</a></td>
+              <td>PKS</td>
+              <td>48.0</td>
+              <td>58.5</td>
+              <td>389.0</td>
+              <td>3.18e-121</td>
+          </tr>
+    
+          <tr>
+              <td>MCI2961727.1</td>
+              <td>eicosapentaenoate_synthase_subunit_PfaD</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002648.2">BGC0002648.2</a></td>
+              <td>PKS</td>
+              <td>45.0</td>
+              <td>56.9</td>
+              <td>374.0</td>
+              <td>9.6e-121</td>
+          </tr>
+    
+          <tr>
+              <td>ACI12951.1</td>
+              <td>PfaD</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000861.5">BGC0000861.5</a></td>
+              <td>other:other</td>
+              <td>44.0</td>
+              <td>56.9</td>
+              <td>371.0</td>
+              <td>7.46e-120</td>
+          </tr>
+    
+          <tr>
+              <td>AAL01063.1</td>
+              <td>omega-3_polyunsaturated_fatty_acid_synthase_PfaD</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000865.3">BGC0000865.3</a></td>
+              <td>other:other</td>
+              <td>44.0</td>
+              <td>59.0</td>
+              <td>371.0</td>
+              <td>9.3e-120</td>
+          </tr>
+    
+          <tr>
+              <td>OEI73460.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001520.3">BGC0001520.3</a></td>
+              <td>PKS</td>
+              <td>44.0</td>
+              <td>58.2</td>
+              <td>386.0</td>
+              <td>7.71e-116</td>
+          </tr>
+    
+          <tr>
+              <td>BAA89385.1</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000864.3">BGC0000864.3</a></td>
+              <td>other:other</td>
+              <td>44.0</td>
+              <td>56.6</td>
+              <td>355.0</td>
+              <td>1.31e-113</td>
+          </tr>
+    
+          <tr>
+              <td>CAG23950.2</td>
+              <td>malonyl-CoA-[acyl-carrier-protein]_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001089.5">BGC0001089.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>59.0</td>
+              <td>38.2</td>
+              <td>329.0</td>
+              <td>4.55e-107</td>
+          </tr>
+    
+          <tr>
+              <td>QLG04870.1</td>
+              <td>PulI</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002374.2">BGC0002374.2</a></td>
+              <td>PKS</td>
+              <td>53.0</td>
+              <td>40.3</td>
+              <td>325.0</td>
+              <td>1.21e-104</td>
+          </tr>
+    
+          <tr>
+              <td>AJQ95700.1</td>
+              <td>(acyl-carrier-protein)_S-malonyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001644.4">BGC0001644.4</a></td>
+              <td>PKS</td>
+              <td>57.0</td>
+              <td>38.4</td>
+              <td>323.0</td>
+              <td>8.51e-104</td>
+          </tr>
+    
+          <tr>
+              <td>ATX68128.1</td>
+              <td>malonyl_CoA-acyl_carrier_protein_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001795.3">BGC0001795.3</a></td>
+              <td>PKS</td>
+              <td>51.0</td>
+              <td>42.4</td>
+              <td>315.0</td>
+              <td>8.16e-101</td>
+          </tr>
+    
+          <tr>
+              <td>QZA73311.1</td>
+              <td>malonyl_CoA-acyl_carrier_protein_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002385.3">BGC0002385.3</a></td>
+              <td>PKS</td>
+              <td>55.0</td>
+              <td>37.4</td>
+              <td>311.0</td>
+              <td>2.16e-99</td>
+          </tr>
+    
+          <tr>
+              <td>CAL69887.1</td>
+              <td>RhiG_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001112.5">BGC0001112.5</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>53.0</td>
+              <td>37.6</td>
+              <td>314.0</td>
+              <td>1.12e-96</td>
+          </tr>
+    
+          <tr>
+              <td>ATX68119.1</td>
+              <td>malonyl_CoA-acyl_carrier_protein_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001772.3">BGC0001772.3</a></td>
+              <td>PKS</td>
+              <td>53.0</td>
+              <td>38.4</td>
+              <td>303.0</td>
+              <td>4.03e-96</td>
+          </tr>
+    
+          <tr>
+              <td>ADD82951.1</td>
+              <td>BatJ</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001099.5">BGC0001099.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>54.0</td>
+              <td>38.0</td>
+              <td>300.0</td>
+              <td>5.01e-96</td>
+          </tr>
+    
+          <tr>
+              <td>UWK15746.1</td>
+              <td>LasF</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002153.2">BGC0002153.2</a></td>
+              <td>PKS</td>
+              <td>54.0</td>
+              <td>37.1</td>
+              <td>299.0</td>
+              <td>8.38e-96</td>
+          </tr>
+    
+          <tr>
+              <td>AKQ22662.1</td>
+              <td>malonyl_CoA-acyl_carrier_protein_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001656.3">BGC0001656.3</a></td>
+              <td>PKS</td>
+              <td>49.0</td>
+              <td>44.1</td>
+              <td>300.0</td>
+              <td>2.99e-95</td>
+          </tr>
+    
+          <tr>
+              <td>AFX60345.1</td>
+              <td>acyl_transferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001032.3">BGC0001032.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>55.0</td>
+              <td>36.6</td>
+              <td>300.0</td>
+              <td>5.48e-95</td>
+          </tr>
+    
+          <tr>
+              <td>AFX60322.1</td>
+              <td>acyl_transferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001031.5">BGC0001031.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>51.0</td>
+              <td>40.6</td>
+              <td>298.0</td>
+              <td>2.99e-94</td>
+          </tr>
+    
+          <tr>
+              <td>mycD</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002055.3">BGC0002055.3</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>50.0</td>
+              <td>40.8</td>
+              <td>298.0</td>
+              <td>6.47e-94</td>
+          </tr>
+    
+          <tr>
+              <td>ABF91606.1</td>
+              <td>acyltranferase/malonyl_CoA-acyl_carrier_protein_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001025.5">BGC0001025.5</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>57.0</td>
+              <td>37.0</td>
+              <td>306.0</td>
+              <td>1.46e-93</td>
+          </tr>
+    
+          <tr>
+              <td>AKQ22695.1</td>
+              <td>malonyl_CoA-acyl_carrier_protein_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001186.4">BGC0001186.4</a></td>
+              <td>PKS</td>
+              <td>53.0</td>
+              <td>37.8</td>
+              <td>295.0</td>
+              <td>3.57e-93</td>
+          </tr>
+    
+          <tr>
+              <td>ADA82589.1</td>
+              <td>acyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001110.5">BGC0001110.5</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>53.0</td>
+              <td>37.1</td>
+              <td>295.0</td>
+              <td>8.06e-93</td>
+          </tr>
+    
+          <tr>
+              <td>AFN27477.1</td>
+              <td>acyl_transferase_II_BonK</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000173.5">BGC0000173.5</a></td>
+              <td>PKS:Type I</td>
+              <td>50.0</td>
+              <td>39.1</td>
+              <td>291.0</td>
+              <td>1.56e-91</td>
+          </tr>
+    
+          <tr>
+              <td>ctg1_orf4</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001109.4">BGC0001109.4</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>51.0</td>
+              <td>38.2</td>
+              <td>290.0</td>
+              <td>4.01e-91</td>
+          </tr>
+    
+          <tr>
+              <td>MBO1317790.1</td>
+              <td>ACP_S-malonyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002813.2">BGC0002813.2</a></td>
+              <td>PKS:Trans-AT type I+NRPS:Type I</td>
+              <td>52.0</td>
+              <td>37.1</td>
+              <td>290.0</td>
+              <td>9.27e-91</td>
+          </tr>
+    
+          <tr>
+              <td>CCA89325.1</td>
+              <td>acyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001111.5">BGC0001111.5</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>51.0</td>
+              <td>36.7</td>
+              <td>281.0</td>
+              <td>1.04e-88</td>
+          </tr>
+    
+          <tr>
+              <td>AGN11889.1</td>
+              <td>TstO</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001114.5">BGC0001114.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>50.0</td>
+              <td>37.8</td>
+              <td>285.0</td>
+              <td>1.08e-88</td>
+          </tr>
+    
+          <tr>
+              <td>ADA69247.1</td>
+              <td>acyl_transferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001071.4">BGC0001071.4</a></td>
+              <td>PKS:Type I+NRPS:Type I</td>
+              <td>50.0</td>
+              <td>37.4</td>
+              <td>283.0</td>
+              <td>1.32e-87</td>
+          </tr>
+    
+          <tr>
+              <td>AQW44884.1</td>
+              <td>Trans-acting_acyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001761.3">BGC0001761.3</a></td>
+              <td>PKS</td>
+              <td>51.0</td>
+              <td>37.2</td>
+              <td>276.0</td>
+              <td>5.11e-87</td>
+          </tr>
+    
+          <tr>
+              <td>AAY39341.1</td>
+              <td>Malonyl_CoA-acyl_carrier_protein_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002060.3">BGC0002060.3</a></td>
+              <td>PKS:Trans-AT type I</td>
+              <td>37.0</td>
+              <td>68.4</td>
+              <td>296.0</td>
+              <td>8.78e-87</td>
+          </tr>
+    
+          <tr>
+              <td>SKB24619.1</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002455.3">BGC0002455.3</a></td>
+              <td>PKS</td>
+              <td>50.0</td>
+              <td>37.2</td>
+              <td>276.0</td>
+              <td>1.55e-85</td>
+          </tr>
+    
+          <tr>
+              <td>ABM63531.1</td>
+              <td>BryP</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000205.3">BGC0000205.3</a></td>
+              <td>PKS</td>
+              <td>54.0</td>
+              <td>36.8</td>
+              <td>283.0</td>
+              <td>2.88e-85</td>
+          </tr>
+    
+          <tr>
+              <td>ADN68489.1</td>
+              <td>SorO</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000184.5">BGC0000184.5</a></td>
+              <td>PKS:Trans-AT type I</td>
+              <td>52.0</td>
+              <td>38.0</td>
+              <td>283.0</td>
+              <td>3.17e-85</td>
+          </tr>
+    
+          <tr>
+              <td>AFX60344.1</td>
+              <td>acyl_transferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001032.3">BGC0001032.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>50.0</td>
+              <td>38.3</td>
+              <td>282.0</td>
+              <td>6.31e-85</td>
+          </tr>
+    
+          <tr>
+              <td>AVR48542.1</td>
+              <td>CusK</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001564.4">BGC0001564.4</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>49.0</td>
+              <td>37.5</td>
+              <td>275.0</td>
+              <td>8.57e-85</td>
+          </tr>
+    
+          <tr>
+              <td>AFR69341.1</td>
+              <td>malonyl_CoA_acyl_transferase_(MCAT)_SpiP</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001045.5">BGC0001045.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>49.0</td>
+              <td>37.6</td>
+              <td>273.0</td>
+              <td>1.86e-84</td>
+          </tr>
+    
+          <tr>
+              <td>QRN75751.1</td>
+              <td>Acyltransferase/malonyl_CoA-acyl_carrier_protein_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002114.3">BGC0002114.3</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>50.0</td>
+              <td>37.2</td>
+              <td>269.0</td>
+              <td>3.46e-84</td>
+          </tr>
+    
+          <tr>
+              <td>CAN93354.1</td>
+              <td>malonyl_CoA-acyl_carrier_protein_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000179.5">BGC0000179.5</a></td>
+              <td>PKS:Trans-AT type I</td>
+              <td>52.0</td>
+              <td>38.0</td>
+              <td>281.0</td>
+              <td>4.94e-84</td>
+          </tr>
+    
+          <tr>
+              <td>CCA89330.1</td>
+              <td>acyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001111.5">BGC0001111.5</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>52.0</td>
+              <td>36.3</td>
+              <td>268.0</td>
+              <td>5.53e-84</td>
+          </tr>
+    
+          <tr>
+              <td>QIE07361.1</td>
+              <td>polyketide_synthase_NecB</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002050.3">BGC0002050.3</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>51.0</td>
+              <td>37.4</td>
+              <td>279.0</td>
+              <td>7.61e-84</td>
+          </tr>
+    
+          <tr>
+              <td>AAS47563.1</td>
+              <td>putative_acyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001108.5">BGC0001108.5</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>51.0</td>
+              <td>36.2</td>
+              <td>270.0</td>
+              <td>1.06e-83</td>
+          </tr>
+    
+          <tr>
+              <td>ADH01496.1</td>
+              <td>malonyl_CoA-acyl_carrier_protein_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000995.5">BGC0000995.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>48.0</td>
+              <td>38.4</td>
+              <td>269.0</td>
+              <td>6.87e-83</td>
+          </tr>
+    
+          <tr>
+              <td>AIC32701.1</td>
+              <td>FR9O</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001113.5">BGC0001113.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>48.0</td>
+              <td>38.4</td>
+              <td>269.0</td>
+              <td>6.87e-83</td>
+          </tr>
+    
+          <tr>
+              <td>QDG75030.1</td>
+              <td>ACP_S-malonyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002068.3">BGC0002068.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>49.0</td>
+              <td>38.6</td>
+              <td>268.0</td>
+              <td>1.27e-82</td>
+          </tr>
+    
+          <tr>
+              <td>BAE93740.1</td>
+              <td>type_I_polyketide_synthase-related_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000164.5">BGC0000164.5</a></td>
+              <td>PKS</td>
+              <td>52.0</td>
+              <td>37.4</td>
+              <td>286.0</td>
+              <td>7.02e-82</td>
+          </tr>
+    
+          <tr>
+              <td>WJJ09228.1</td>
+              <td>acyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002810.2">BGC0002810.2</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>49.0</td>
+              <td>37.4</td>
+              <td>273.0</td>
+              <td>3.06e-81</td>
+          </tr>
+    
+          <tr>
+              <td>AFX60321.1</td>
+              <td>acyl_transferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001031.5">BGC0001031.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>48.0</td>
+              <td>37.6</td>
+              <td>267.0</td>
+              <td>2.23e-79</td>
+          </tr>
+    
+          <tr>
+              <td>DAD54495.1</td>
+              <td>[acyl-carrier-protein]_S-malonyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002059.3">BGC0002059.3</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>46.0</td>
+              <td>37.8</td>
+              <td>259.0</td>
+              <td>4.23e-79</td>
+          </tr>
+    
+          <tr>
+              <td>ACY01387.1</td>
+              <td>trans-acting_acyl_transferase/thioesterase_fusion_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000177.5">BGC0000177.5</a></td>
+              <td>PKS:Type I</td>
+              <td>50.0</td>
+              <td>38.3</td>
+              <td>260.0</td>
+              <td>1.02e-77</td>
+          </tr>
+    
+          <tr>
+              <td>CCC21120.1</td>
+              <td>malonyl_coa-ACP_transferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000171.5">BGC0000171.5</a></td>
+              <td>PKS:Type I</td>
+              <td>44.0</td>
+              <td>38.3</td>
+              <td>248.0</td>
+              <td>3.93e-76</td>
+          </tr>
+    
+          <tr>
+              <td>BAF50719.1</td>
+              <td>acyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001116.5">BGC0001116.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>46.0</td>
+              <td>37.4</td>
+              <td>244.0</td>
+              <td>8.25e-75</td>
+          </tr>
+    
+          <tr>
+              <td>ADH01491.1</td>
+              <td>malonyl_CoA-acyl_carrier_protein_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000995.5">BGC0000995.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>47.0</td>
+              <td>38.6</td>
+              <td>243.0</td>
+              <td>4.53e-74</td>
+          </tr>
+    
+          <tr>
+              <td>AIC32696.1</td>
+              <td>FR9J</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001113.5">BGC0001113.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>47.0</td>
+              <td>38.6</td>
+              <td>243.0</td>
+              <td>4.53e-74</td>
+          </tr>
+    
+          <tr>
+              <td>WP_003598540.1</td>
+              <td>acyltransferase_domain-containing_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001991.2">BGC0001991.2</a></td>
+              <td>PKS</td>
+              <td>33.0</td>
+              <td>77.3</td>
+              <td>252.0</td>
+              <td>1.85e-73</td>
+          </tr>
+    
+          <tr>
+              <td>ACR50796.1</td>
+              <td>putative_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000163.5">BGC0000163.5</a></td>
+              <td>PKS</td>
+              <td>50.0</td>
+              <td>35.5</td>
+              <td>258.0</td>
+              <td>2.13e-72</td>
+          </tr>
+    
+          <tr>
+              <td>DAD54489.1</td>
+              <td>acyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002059.3">BGC0002059.3</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>45.0</td>
+              <td>39.8</td>
+              <td>238.0</td>
+              <td>2.36e-72</td>
+          </tr>
+    
+          <tr>
+              <td>MCC5026023.1</td>
+              <td>ACP_S-malonyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002118.3">BGC0002118.3</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>47.0</td>
+              <td>35.5</td>
+              <td>236.0</td>
+              <td>6.03e-72</td>
+          </tr>
+    
+          <tr>
+              <td>MCC5025979.1</td>
+              <td>ACP_S-malonyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002119.3">BGC0002119.3</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>47.0</td>
+              <td>35.5</td>
+              <td>236.0</td>
+              <td>6.03e-72</td>
+          </tr>
+    
+          <tr>
+              <td>ACY01397.1</td>
+              <td>trans-acting_acyl_transferase/thioesterase_fusion_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000083.5">BGC0000083.5</a></td>
+              <td>PKS:Type I</td>
+              <td>48.0</td>
+              <td>36.6</td>
+              <td>245.0</td>
+              <td>9.5e-72</td>
+          </tr>
+    
+          <tr>
+              <td>AGN11884.1</td>
+              <td>TstJ</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001114.5">BGC0001114.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>45.0</td>
+              <td>38.8</td>
+              <td>234.0</td>
+              <td>6.56e-71</td>
+          </tr>
+    
+          <tr>
+              <td>AFO59863.1</td>
+              <td>ChxB</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000175.5">BGC0000175.5</a></td>
+              <td>PKS:Trans-AT type I</td>
+              <td>43.0</td>
+              <td>37.6</td>
+              <td>226.0</td>
+              <td>6.43e-68</td>
+          </tr>
+    
+          <tr>
+              <td>RLV64597.1</td>
+              <td>Malonyl_CoA-acyl_carrier_protein_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001845.2">BGC0001845.2</a></td>
+              <td>other:aminocoumarin+PKS+NRPS:Type I</td>
+              <td>46.0</td>
+              <td>37.1</td>
+              <td>229.0</td>
+              <td>1.14e-67</td>
+          </tr>
+    
+          <tr>
+              <td>DAC80059.1</td>
+              <td>acyl_transferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001836.3">BGC0001836.3</a></td>
+              <td>PKS:Trans-AT type I</td>
+              <td>42.0</td>
+              <td>37.8</td>
+              <td>220.0</td>
+              <td>8.72e-66</td>
+          </tr>
+    
+          <tr>
+              <td>AGN74897.1</td>
+              <td>acyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000459.5">BGC0000459.5</a></td>
+              <td>NRPS:Type I+PKS:Trans-AT type I</td>
+              <td>42.0</td>
+              <td>37.4</td>
+              <td>215.0</td>
+              <td>1.43e-63</td>
+          </tr>
+    
+          <tr>
+              <td>BAC76473.1</td>
+              <td>acyltransferase_LkcD</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001100.5">BGC0001100.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>43.0</td>
+              <td>36.7</td>
+              <td>213.0</td>
+              <td>7.24e-63</td>
+          </tr>
+    
+          <tr>
+              <td>ABC35574.1</td>
+              <td>malonyl_CoA-acyl_carrier_protein_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001102.5">BGC0001102.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>41.0</td>
+              <td>38.2</td>
+              <td>212.0</td>
+              <td>1.67e-62</td>
+          </tr>
+    
+          <tr>
+              <td>CCG06112.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001543.3">BGC0001543.3</a></td>
+              <td>PKS</td>
+              <td>41.0</td>
+              <td>37.8</td>
+              <td>205.0</td>
+              <td>5.17e-60</td>
+          </tr>
+    
+          <tr>
+              <td>ACR11036.1</td>
+              <td>malonyl_CoA-acyl_carrier_protein_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000185.5">BGC0000185.5</a></td>
+              <td>PKS:Type I</td>
+              <td>41.0</td>
+              <td>36.6</td>
+              <td>201.0</td>
+              <td>1.59e-58</td>
+          </tr>
+    
+          <tr>
+              <td>ABS74182.1</td>
+              <td>BmyD</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001090.5">BGC0001090.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>37.0</td>
+              <td>39.2</td>
+              <td>182.0</td>
+              <td>1.29e-50</td>
+          </tr>
+    
+          <tr>
+              <td>BAB69697.1</td>
+              <td>putative_malonyl-CoA_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001098.5">BGC0001098.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>37.0</td>
+              <td>39.2</td>
+              <td>182.0</td>
+              <td>2.45e-50</td>
+          </tr>
+    
+          <tr>
+              <td>QHB92601.1</td>
+              <td>YsfN</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002547.2">BGC0002547.2</a></td>
+              <td>PKS</td>
+              <td>39.0</td>
+              <td>38.3</td>
+              <td>177.0</td>
+              <td>2.72e-49</td>
+          </tr>
+    
+          <tr>
+              <td>AAF08794.1</td>
+              <td>FenF</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001103.5">BGC0001103.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>35.0</td>
+              <td>39.2</td>
+              <td>174.0</td>
+              <td>1.92e-47</td>
+          </tr>
+    
+          <tr>
+              <td>AAP69579.1</td>
+              <td>putative_malonyl-CoA_acyl_carrier_protein_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000226.5">BGC0000226.5</a></td>
+              <td>PKS</td>
+              <td>38.0</td>
+              <td>37.8</td>
+              <td>163.0</td>
+              <td>1.1e-44</td>
+          </tr>
+    
+          <tr>
+              <td>ADO69377.1</td>
+              <td>Malonyl_CoA-acyl_carrier_protein_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000044.3">BGC0000044.3</a></td>
+              <td>PKS</td>
+              <td>36.0</td>
+              <td>37.4</td>
+              <td>155.0</td>
+              <td>9.3e-42</td>
+          </tr>
+    
+          <tr>
+              <td>BCN28618.1</td>
+              <td>ACP_S-malonyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002441.2">BGC0002441.2</a></td>
+              <td>PKS+NRPS:Type I</td>
+              <td>35.0</td>
+              <td>38.2</td>
+              <td>149.0</td>
+              <td>1.63e-39</td>
+          </tr>
+    
+          <tr>
+              <td>ANY57963.1</td>
+              <td>MtcD_ACP_S-malonyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001369.3">BGC0001369.3</a></td>
+              <td>PKS</td>
+              <td>36.0</td>
+              <td>39.1</td>
+              <td>144.0</td>
+              <td>9.29e-38</td>
+          </tr>
+    
+          <tr>
+              <td>AAX57200.2</td>
+              <td>malonyl_CoA-acyl_carrier_protein_transacylase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000201.5">BGC0000201.5</a></td>
+              <td>PKS+saccharide:hybrid/tailoring</td>
+              <td>34.0</td>
+              <td>38.2</td>
+              <td>140.0</td>
+              <td>1.3e-36</td>
+          </tr>
+    
+          <tr>
+              <td>AEA30256.1</td>
+              <td>putative_ACP-acyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000429.4">BGC0000429.4</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>35.0</td>
+              <td>38.6</td>
+              <td>134.0</td>
+              <td>1.4e-34</td>
+          </tr>
+    
+          <tr>
+              <td>QBG38764.1</td>
+              <td>Atr3</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001975.4">BGC0001975.4</a></td>
+              <td>NRPS:Type I</td>
+              <td>34.0</td>
+              <td>33.8</td>
+              <td>134.0</td>
+              <td>1.55e-34</td>
+          </tr>
+    
+          <tr>
+              <td>QYA95697.1</td>
+              <td>ACP_S-malonyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002676.2">BGC0002676.2</a></td>
+              <td>NRPS:Type I</td>
+              <td>35.0</td>
+              <td>38.6</td>
+              <td>134.0</td>
+              <td>2.6e-34</td>
+          </tr>
+    
+          <tr>
+              <td>QNH67532.1</td>
+              <td>Cip4</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002108.3">BGC0002108.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>34.0</td>
+              <td>33.4</td>
+              <td>132.0</td>
+              <td>4.83e-34</td>
+          </tr>
+    
+          <tr>
+              <td>CAE46850.1</td>
+              <td>Type_I_modular_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000103.5">BGC0000103.5</a></td>
+              <td>PKS</td>
+              <td>31.0</td>
+              <td>37.8</td>
+              <td>129.0</td>
+              <td>3.64e-30</td>
+          </tr>
+    
+          <tr>
+              <td>CAE46843.1</td>
+              <td>Type_I_modular_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000103.5">BGC0000103.5</a></td>
+              <td>PKS</td>
+              <td>31.0</td>
+              <td>37.8</td>
+              <td>129.0</td>
+              <td>4.46e-30</td>
+          </tr>
+    
+          <tr>
+              <td>CAE46851.1</td>
+              <td>Type_I_modular_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000103.5">BGC0000103.5</a></td>
+              <td>PKS</td>
+              <td>31.0</td>
+              <td>37.8</td>
+              <td>129.0</td>
+              <td>4.49e-30</td>
+          </tr>
+    
+          <tr>
+              <td>AKD43761.1</td>
+              <td>HerD</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001349.5">BGC0001349.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>32.0</td>
+              <td>37.4</td>
+              <td>125.0</td>
+              <td>4.76e-29</td>
+          </tr>
+    
+          <tr>
+              <td>QGA70099.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002517.3">BGC0002517.3</a></td>
+              <td>PKS</td>
+              <td>31.0</td>
+              <td>37.2</td>
+              <td>124.0</td>
+              <td>1.53e-28</td>
+          </tr>
+    
+          <tr>
+              <td>BAQ25483.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001288.5">BGC0001288.5</a></td>
+              <td>PKS</td>
+              <td>31.0</td>
+              <td>37.9</td>
+              <td>123.0</td>
+              <td>2.14e-28</td>
+          </tr>
+    
+          <tr>
+              <td>ARO38317.1</td>
+              <td>nonribosomal_peptide_synthetase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001560.4">BGC0001560.4</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>34.0</td>
+              <td>39.1</td>
+              <td>121.0</td>
+              <td>1.08e-27</td>
+          </tr>
+    
+          <tr>
+              <td>AZF85946.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001963.2">BGC0001963.2</a></td>
+              <td>PKS:Type I</td>
+              <td>30.0</td>
+              <td>37.2</td>
+              <td>119.0</td>
+              <td>7.47e-27</td>
+          </tr>
+    
+          <tr>
+              <td>AAK89721.2</td>
+              <td>polyketide_synthetase,_siderophore_biosynthesis_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002107.3">BGC0002107.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>30.0</td>
+              <td>42.7</td>
+              <td>115.0</td>
+              <td>4.96e-26</td>
+          </tr>
+    
+          <tr>
+              <td>AAX98188.1</td>
+              <td>polyketide_synthase_type_I</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000052.5">BGC0000052.5</a></td>
+              <td>PKS</td>
+              <td>30.0</td>
+              <td>37.8</td>
+              <td>116.0</td>
+              <td>5.04e-26</td>
+          </tr>
+    
+          <tr>
+              <td>ACR50774.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000163.5">BGC0000163.5</a></td>
+              <td>PKS</td>
+              <td>32.0</td>
+              <td>39.6</td>
+              <td>115.0</td>
+              <td>8.81e-26</td>
+          </tr>
+    
+          <tr>
+              <td>ACR50785.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000163.5">BGC0000163.5</a></td>
+              <td>PKS</td>
+              <td>33.0</td>
+              <td>37.9</td>
+              <td>114.0</td>
+              <td>1.51e-25</td>
+          </tr>
+    
+          <tr>
+              <td>ACR50773.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000163.5">BGC0000163.5</a></td>
+              <td>PKS</td>
+              <td>33.0</td>
+              <td>37.9</td>
+              <td>114.0</td>
+              <td>1.99e-25</td>
+          </tr>
+    
+          <tr>
+              <td>ADC79617.1</td>
+              <td>BafAII</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000028.5">BGC0000028.5</a></td>
+              <td>PKS:Type I</td>
+              <td>30.0</td>
+              <td>37.9</td>
+              <td>112.0</td>
+              <td>5.99e-25</td>
+          </tr>
+    
+          <tr>
+              <td>BAP34734.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000078.5">BGC0000078.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>39.8</td>
+              <td>110.0</td>
+              <td>2.38e-24</td>
+          </tr>
+    
+          <tr>
+              <td>MBA0053739.1</td>
+              <td>acyltransferase_domain-containing_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002096.3">BGC0002096.3</a></td>
+              <td>PKS</td>
+              <td>34.0</td>
+              <td>37.8</td>
+              <td>108.0</td>
+              <td>7.21e-24</td>
+          </tr>
+    
+          <tr>
+              <td>BAW35641.1</td>
+              <td>modular_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002356.3">BGC0002356.3</a></td>
+              <td>PKS+other:other</td>
+              <td>30.0</td>
+              <td>37.6</td>
+              <td>108.0</td>
+              <td>1.27e-23</td>
+          </tr>
+    
+          <tr>
+              <td>AID65222.1</td>
+              <td>putative_aspartate_racemase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000335.4">BGC0000335.4</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>27.0</td>
+              <td>38.4</td>
+              <td>108.0</td>
+              <td>1.58e-23</td>
+          </tr>
+    
+          <tr>
+              <td>BAO66541.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000042.5">BGC0000042.5</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>37.5</td>
+              <td>107.0</td>
+              <td>2.39e-23</td>
+          </tr>
+    
+          <tr>
+              <td>ATY12793.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001504.4">BGC0001504.4</a></td>
+              <td>PKS</td>
+              <td>34.0</td>
+              <td>31.2</td>
+              <td>107.0</td>
+              <td>2.42e-23</td>
+          </tr>
+    
+          <tr>
+              <td>ARD70904.1</td>
+              <td>acyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001693.3">BGC0001693.3</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>37.6</td>
+              <td>102.0</td>
+              <td>4.69e-23</td>
+          </tr>
+    
+          <tr>
+              <td>BAP34733.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000078.5">BGC0000078.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>40.8</td>
+              <td>105.0</td>
+              <td>1.06e-22</td>
+          </tr>
+    
+          <tr>
+              <td>CAQ18829.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000954.5">BGC0000954.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>33.0</td>
+              <td>38.8</td>
+              <td>103.0</td>
+              <td>5.44e-22</td>
+          </tr>
+    
+          <tr>
+              <td>AHB82059.1</td>
+              <td>non_ribosomal_peptide_synthetase/polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001019.5">BGC0001019.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>31.0</td>
+              <td>39.5</td>
+              <td>102.0</td>
+              <td>9.18e-22</td>
+          </tr>
+    
+          <tr>
+              <td>AKA54627.1</td>
+              <td>PKS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001216.5">BGC0001216.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>29.0</td>
+              <td>38.0</td>
+              <td>100.0</td>
+              <td>4.93e-21</td>
+          </tr>
+    
+          <tr>
+              <td>WP_053138519.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002033.4">BGC0002033.4</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>37.1</td>
+              <td>99.0</td>
+              <td>1.23e-20</td>
+          </tr>
+    
+          <tr>
+              <td>WP_048832936.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001348.5">BGC0001348.5</a></td>
+              <td>PKS:Type I</td>
+              <td>29.0</td>
+              <td>40.0</td>
+              <td>99.0</td>
+              <td>1.52e-20</td>
+          </tr>
+    
+          <tr>
+              <td>BAC76492.1</td>
+              <td>lankamycin_synthase_LkmAII</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000085.5">BGC0000085.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>37.0</td>
+              <td>97.0</td>
+              <td>3.33e-20</td>
+          </tr>
+    
+          <tr>
+              <td>sipP2</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001452.5">BGC0001452.5</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>37.4</td>
+              <td>97.0</td>
+              <td>3.47e-20</td>
+          </tr>
+    
+          <tr>
+              <td>CCE88377.1</td>
+              <td>non-ribosomal_peptide_synthetase/polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001034.5">BGC0001034.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>28.0</td>
+              <td>43.5</td>
+              <td>97.0</td>
+              <td>5.82e-20</td>
+          </tr>
+    
+          <tr>
+              <td>CAL80821.1</td>
+              <td>sylD-like_NRPS/PKS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000997.4">BGC0000997.4</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>30.0</td>
+              <td>38.4</td>
+              <td>96.0</td>
+              <td>7.68e-20</td>
+          </tr>
+    
+          <tr>
+              <td>AAF26921.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000988.5">BGC0000988.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>28.0</td>
+              <td>38.8</td>
+              <td>96.0</td>
+              <td>8.03e-20</td>
+          </tr>
+    
+          <tr>
+              <td>ctg1_12</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001931.2">BGC0001931.2</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>37.1</td>
+              <td>96.0</td>
+              <td>8.37e-20</td>
+          </tr>
+    
+          <tr>
+              <td>ACB46195.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000989.3">BGC0000989.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>28.0</td>
+              <td>38.8</td>
+              <td>96.0</td>
+              <td>1.05e-19</td>
+          </tr>
+    
+          <tr>
+              <td>ADB12491.1</td>
+              <td>EpoD</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000990.3">BGC0000990.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>28.0</td>
+              <td>38.8</td>
+              <td>96.0</td>
+              <td>1.05e-19</td>
+          </tr>
+    
+          <tr>
+              <td>AAF62883.1</td>
+              <td>epoD</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000991.4">BGC0000991.4</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>28.0</td>
+              <td>38.8</td>
+              <td>96.0</td>
+              <td>1.05e-19</td>
+          </tr>
+    
+          <tr>
+              <td>AQW44889.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001737.3">BGC0001737.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>29.0</td>
+              <td>37.2</td>
+              <td>95.0</td>
+              <td>1.58e-19</td>
+          </tr>
+    
+          <tr>
+              <td>sipP1</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001452.5">BGC0001452.5</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>38.4</td>
+              <td>94.0</td>
+              <td>2.98e-19</td>
+          </tr>
+    
+          <tr>
+              <td>AXG22407.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002024.3">BGC0002024.3</a></td>
+              <td>PKS:Type I</td>
+              <td>34.0</td>
+              <td>25.1</td>
+              <td>94.0</td>
+              <td>3.1e-19</td>
+          </tr>
+    
+          <tr>
+              <td>ABC34108.1</td>
+              <td>JamP</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000961.5">BGC0000961.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>32.0</td>
+              <td>34.3</td>
+              <td>94.0</td>
+              <td>3.25e-19</td>
+          </tr>
+    
+          <tr>
+              <td>MBA5221219.1</td>
+              <td>aminotransferase_class_I/II-fold_pyridoxal_phosphate-dependent_enzyme</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002090.3">BGC0002090.3</a></td>
+              <td>PKS:Type I+NRPS:Type I</td>
+              <td>28.0</td>
+              <td>37.8</td>
+              <td>94.0</td>
+              <td>4.91e-19</td>
+          </tr>
+    
+          <tr>
+              <td>AWR88405.1</td>
+              <td>putative_phosphopantetheine-binding_domain-_containing_prot_ein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001522.5">BGC0001522.5</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>37.9</td>
+              <td>94.0</td>
+              <td>5.15e-19</td>
+          </tr>
+    
+          <tr>
+              <td>AWR88404.1</td>
+              <td>putative_beta-ketoacyl_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001522.5">BGC0001522.5</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>37.9</td>
+              <td>94.0</td>
+              <td>5.32e-19</td>
+          </tr>
+    
+          <tr>
+              <td>AIT55264.1</td>
+              <td>GulA</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000072.5">BGC0000072.5</a></td>
+              <td>PKS:Type I</td>
+              <td>27.0</td>
+              <td>37.4</td>
+              <td>92.0</td>
+              <td>1.43e-18</td>
+          </tr>
+    
+          <tr>
+              <td>CAQ18832.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000954.5">BGC0000954.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>29.0</td>
+              <td>37.4</td>
+              <td>92.0</td>
+              <td>1.85e-18</td>
+          </tr>
+    
+          <tr>
+              <td>QFU19843.1</td>
+              <td>PKS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002431.3">BGC0002431.3</a></td>
+              <td>PKS+saccharide</td>
+              <td>28.0</td>
+              <td>38.2</td>
+              <td>91.0</td>
+              <td>2.48e-18</td>
+          </tr>
+    
+          <tr>
+              <td>QNN81297.1</td>
+              <td>IonAI</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002446.3">BGC0002446.3</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>39.8</td>
+              <td>91.0</td>
+              <td>2.85e-18</td>
+          </tr>
+    
+          <tr>
+              <td>QFU19839.1</td>
+              <td>PKS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002431.3">BGC0002431.3</a></td>
+              <td>PKS+saccharide</td>
+              <td>28.0</td>
+              <td>37.1</td>
+              <td>90.0</td>
+              <td>7.93e-18</td>
+          </tr>
+    
+          <tr>
+              <td>CCE88381.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001034.5">BGC0001034.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>28.0</td>
+              <td>34.7</td>
+              <td>89.0</td>
+              <td>9.2e-18</td>
+          </tr>
+    
+          <tr>
+              <td>BBM96639.1</td>
+              <td>modular_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002452.2">BGC0002452.2</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>38.4</td>
+              <td>89.0</td>
+              <td>1.04e-17</td>
+          </tr>
+    
+          <tr>
+              <td>QKV49770.1</td>
+              <td>PKS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002526.3">BGC0002526.3</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>36.8</td>
+              <td>89.0</td>
+              <td>1.04e-17</td>
+          </tr>
+    
+          <tr>
+              <td>BBM96638.1</td>
+              <td>modular_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002452.2">BGC0002452.2</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>38.4</td>
+              <td>89.0</td>
+              <td>1.15e-17</td>
+          </tr>
+    
+          <tr>
+              <td>AAC69331.1</td>
+              <td>type_I_polyketide_synthase_PikAIII</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000094.5">BGC0000094.5</a></td>
+              <td>PKS:Type I+saccharide:hybrid/tailoring</td>
+              <td>32.0</td>
+              <td>30.9</td>
+              <td>89.0</td>
+              <td>1.15e-17</td>
+          </tr>
+    
+          <tr>
+              <td>ANI24099.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001235.4">BGC0001235.4</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>28.0</td>
+              <td>37.5</td>
+              <td>89.0</td>
+              <td>1.87e-17</td>
+          </tr>
+    
+          <tr>
+              <td>QKV49790.1</td>
+              <td>PKS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002526.3">BGC0002526.3</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>37.0</td>
+              <td>88.0</td>
+              <td>2.14e-17</td>
+          </tr>
+    
+          <tr>
+              <td>AAQ82568.1</td>
+              <td>FscD</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000034.5">BGC0000034.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>27.0</td>
+              <td>38.7</td>
+              <td>88.0</td>
+              <td>2.5e-17</td>
+          </tr>
+    
+          <tr>
+              <td>CAD19085.1</td>
+              <td>StiA_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000153.5">BGC0000153.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>27.0</td>
+              <td>37.2</td>
+              <td>88.0</td>
+              <td>2.89e-17</td>
+          </tr>
+    
+          <tr>
+              <td>CAJ46689.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000969.5">BGC0000969.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>25.0</td>
+              <td>38.2</td>
+              <td>88.0</td>
+              <td>3.11e-17</td>
+          </tr>
+    
+          <tr>
+              <td>AAC69332.1</td>
+              <td>type_I_polyketide_synthase_PikAIV</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000094.5">BGC0000094.5</a></td>
+              <td>PKS:Type I+saccharide:hybrid/tailoring</td>
+              <td>29.0</td>
+              <td>30.9</td>
+              <td>87.0</td>
+              <td>3.28e-17</td>
+          </tr>
+    
+          <tr>
+              <td>ABV83221.1</td>
+              <td>CppI</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000116.5">BGC0000116.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>39.2</td>
+              <td>87.0</td>
+              <td>4.3e-17</td>
+          </tr>
+    
+          <tr>
+              <td>QNN81303.1</td>
+              <td>IonAVII</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002446.3">BGC0002446.3</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>39.8</td>
+              <td>87.0</td>
+              <td>5.01e-17</td>
+          </tr>
+    
+          <tr>
+              <td>QFU19840.1</td>
+              <td>PKS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002431.3">BGC0002431.3</a></td>
+              <td>PKS+saccharide</td>
+              <td>27.0</td>
+              <td>36.8</td>
+              <td>87.0</td>
+              <td>5.35e-17</td>
+          </tr>
+    
+          <tr>
+              <td>CRI73799.1</td>
+              <td>CongC_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001215.5">BGC0001215.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>27.0</td>
+              <td>38.2</td>
+              <td>87.0</td>
+              <td>5.4e-17</td>
+          </tr>
+    
+          <tr>
+              <td>AAC69330.1</td>
+              <td>type_I_polyketide_synthase_PikAII</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000094.5">BGC0000094.5</a></td>
+              <td>PKS:Type I+saccharide:hybrid/tailoring</td>
+              <td>29.0</td>
+              <td>31.2</td>
+              <td>87.0</td>
+              <td>6.97e-17</td>
+          </tr>
+    
+          <tr>
+              <td>ANR02555.1</td>
+              <td>LodN</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001648.5">BGC0001648.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>37.2</td>
+              <td>87.0</td>
+              <td>7.2e-17</td>
+          </tr>
+    
+          <tr>
+              <td>CAQ43076.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000970.5">BGC0000970.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>27.0</td>
+              <td>38.0</td>
+              <td>86.0</td>
+              <td>8.25e-17</td>
+          </tr>
+    
+          <tr>
+              <td>ABC84469.1</td>
+              <td>NigAIX</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000114.5">BGC0000114.5</a></td>
+              <td>PKS:Type I</td>
+              <td>26.0</td>
+              <td>43.0</td>
+              <td>86.0</td>
+              <td>8.27e-17</td>
+          </tr>
+    
+          <tr>
+              <td>AAF62884.1</td>
+              <td>EpoE</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000991.4">BGC0000991.4</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>29.0</td>
+              <td>31.8</td>
+              <td>86.0</td>
+              <td>9.17e-17</td>
+          </tr>
+    
+          <tr>
+              <td>QNN81300.1</td>
+              <td>IonAIV</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002446.3">BGC0002446.3</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>39.8</td>
+              <td>86.0</td>
+              <td>9.28e-17</td>
+          </tr>
+    
+          <tr>
+              <td>AKD43522.1</td>
+              <td>Type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001409.5">BGC0001409.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>37.4</td>
+              <td>86.0</td>
+              <td>1.11e-16</td>
+          </tr>
+    
+          <tr>
+              <td>QNN81302.1</td>
+              <td>IonAVI</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002446.3">BGC0002446.3</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>39.8</td>
+              <td>86.0</td>
+              <td>1.22e-16</td>
+          </tr>
+    
+          <tr>
+              <td>AVX51107.1</td>
+              <td>nysB</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001709.5">BGC0001709.5</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>38.7</td>
+              <td>86.0</td>
+              <td>1.55e-16</td>
+          </tr>
+    
+          <tr>
+              <td>CAJ46690.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000969.5">BGC0000969.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>26.0</td>
+              <td>38.3</td>
+              <td>85.0</td>
+              <td>1.92e-16</td>
+          </tr>
+    
+          <tr>
+              <td>APZ78858.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001432.4">BGC0001432.4</a></td>
+              <td>NRPS:Type I+PKS:Iterative type I</td>
+              <td>27.0</td>
+              <td>37.2</td>
+              <td>85.0</td>
+              <td>1.95e-16</td>
+          </tr>
+    
+          <tr>
+              <td>AAK57190.1</td>
+              <td>MxaF</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001022.5">BGC0001022.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>27.0</td>
+              <td>39.9</td>
+              <td>85.0</td>
+              <td>1.95e-16</td>
+          </tr>
+    
+          <tr>
+              <td>QKV49765.1</td>
+              <td>PKS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002526.3">BGC0002526.3</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>36.4</td>
+              <td>85.0</td>
+              <td>2.01e-16</td>
+          </tr>
+    
+          <tr>
+              <td>ACB46196.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000989.3">BGC0000989.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>29.0</td>
+              <td>31.8</td>
+              <td>85.0</td>
+              <td>2.08e-16</td>
+          </tr>
+    
+          <tr>
+              <td>ADB12492.1</td>
+              <td>EpoE</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000990.3">BGC0000990.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>29.0</td>
+              <td>31.8</td>
+              <td>85.0</td>
+              <td>2.08e-16</td>
+          </tr>
+    
+          <tr>
+              <td>AFL48528.1</td>
+              <td>laidlomycin_polyketide_synthase_(module_7_and_module_8)</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000084.5">BGC0000084.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>36.6</td>
+              <td>85.0</td>
+              <td>2.08e-16</td>
+          </tr>
+    
+          <tr>
+              <td>CCE88376.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001034.5">BGC0001034.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>28.0</td>
+              <td>34.7</td>
+              <td>85.0</td>
+              <td>2.09e-16</td>
+          </tr>
+    
+          <tr>
+              <td>QKG20147.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002124.3">BGC0002124.3</a></td>
+              <td>PKS:Type I</td>
+              <td>27.0</td>
+              <td>36.8</td>
+              <td>85.0</td>
+              <td>2.15e-16</td>
+          </tr>
+    
+          <tr>
+              <td>CBA11584.1</td>
+              <td>polyketide_synthase_type_I</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001046.5">BGC0001046.5</a></td>
+              <td>NRPS:Type I+PKS:Type I+saccharide:hybrid/tailoring</td>
+              <td>27.0</td>
+              <td>43.8</td>
+              <td>85.0</td>
+              <td>2.16e-16</td>
+          </tr>
+    
+          <tr>
+              <td>ctg1_orf30</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000096.5">BGC0000096.5</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>38.4</td>
+              <td>85.0</td>
+              <td>2.34e-16</td>
+          </tr>
+    
+          <tr>
+              <td>CCE88380.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001034.5">BGC0001034.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>25.0</td>
+              <td>37.1</td>
+              <td>85.0</td>
+              <td>2.44e-16</td>
+          </tr>
+    
+          <tr>
+              <td>AAF26922.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000988.5">BGC0000988.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>29.0</td>
+              <td>31.8</td>
+              <td>85.0</td>
+              <td>2.73e-16</td>
+          </tr>
+    
+          <tr>
+              <td>AAG13918.1</td>
+              <td>megalomicin_6-deoxyerythronolide_B_synthase_2</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000092.5">BGC0000092.5</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>38.6</td>
+              <td>84.0</td>
+              <td>3.56e-16</td>
+          </tr>
+    
+          <tr>
+              <td>AVX51098.1</td>
+              <td>nysI</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001709.5">BGC0001709.5</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>38.0</td>
+              <td>84.0</td>
+              <td>3.8e-16</td>
+          </tr>
+    
+          <tr>
+              <td>ANR02552.1</td>
+              <td>LodK</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001648.5">BGC0001648.5</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>38.6</td>
+              <td>84.0</td>
+              <td>4.09e-16</td>
+          </tr>
+    
+          <tr>
+              <td>QKV49771.1</td>
+              <td>PKS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002526.3">BGC0002526.3</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>36.6</td>
+              <td>84.0</td>
+              <td>4.11e-16</td>
+          </tr>
+    
+          <tr>
+              <td>ANR02556.1</td>
+              <td>LodO</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001648.5">BGC0001648.5</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>38.6</td>
+              <td>84.0</td>
+              <td>4.24e-16</td>
+          </tr>
+    
+          <tr>
+              <td>TMU97090.1</td>
+              <td>SDR_family_NAD(P)-dependent_oxidoreductase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002038.2">BGC0002038.2</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>37.6</td>
+              <td>84.0</td>
+              <td>4.26e-16</td>
+          </tr>
+    
+          <tr>
+              <td>AGC45624.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001394.5">BGC0001394.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>27.0</td>
+              <td>37.2</td>
+              <td>84.0</td>
+              <td>4.35e-16</td>
+          </tr>
+    
+          <tr>
+              <td>ALJ49910.1</td>
+              <td>TlmH</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001237.5">BGC0001237.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>39.0</td>
+              <td>84.0</td>
+              <td>4.41e-16</td>
+          </tr>
+    
+          <tr>
+              <td>WP_042799407.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001283.3">BGC0001283.3</a></td>
+              <td>PKS:Type I</td>
+              <td>25.0</td>
+              <td>44.5</td>
+              <td>84.0</td>
+              <td>4.42e-16</td>
+          </tr>
+    
+          <tr>
+              <td>QVV57684.1</td>
+              <td>beta-ketoacyl_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002338.3">BGC0002338.3</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>39.8</td>
+              <td>84.0</td>
+              <td>4.52e-16</td>
+          </tr>
+    
+          <tr>
+              <td>CAM00064.1</td>
+              <td>EryAII_Erythromycin_polyketide_synthase_modules_3_and_4</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000055.5">BGC0000055.5</a></td>
+              <td>PKS:Type I+saccharide:hybrid/tailoring</td>
+              <td>27.0</td>
+              <td>38.8</td>
+              <td>84.0</td>
+              <td>4.67e-16</td>
+          </tr>
+    
+          <tr>
+              <td>TMU97099.1</td>
+              <td>SDR_family_NAD(P)-dependent_oxidoreductase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002038.2">BGC0002038.2</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>37.8</td>
+              <td>84.0</td>
+              <td>4.73e-16</td>
+          </tr>
+    
+          <tr>
+              <td>ADB12490.1</td>
+              <td>EpoC</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000990.3">BGC0000990.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>25.0</td>
+              <td>39.4</td>
+              <td>84.0</td>
+              <td>5.52e-16</td>
+          </tr>
+    
+          <tr>
+              <td>CCE88379.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001034.5">BGC0001034.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>28.0</td>
+              <td>34.7</td>
+              <td>84.0</td>
+              <td>5.55e-16</td>
+          </tr>
+    
+          <tr>
+              <td>QKV49766.1</td>
+              <td>PKS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002526.3">BGC0002526.3</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>36.7</td>
+              <td>84.0</td>
+              <td>5.75e-16</td>
+          </tr>
+    
+          <tr>
+              <td>ABC84460.1</td>
+              <td>NigAV</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000114.5">BGC0000114.5</a></td>
+              <td>PKS:Type I</td>
+              <td>29.0</td>
+              <td>28.5</td>
+              <td>84.0</td>
+              <td>6.21e-16</td>
+          </tr>
+    
+          <tr>
+              <td>AAC69329.1</td>
+              <td>type_I_polyketide_synthase_PikAI</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000094.5">BGC0000094.5</a></td>
+              <td>PKS:Type I+saccharide:hybrid/tailoring</td>
+              <td>30.0</td>
+              <td>31.2</td>
+              <td>84.0</td>
+              <td>6.29e-16</td>
+          </tr>
+    
+          <tr>
+              <td>AGY30676.1</td>
+              <td>Ann4</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001298.4">BGC0001298.4</a></td>
+              <td>PKS:Type I</td>
+              <td>27.0</td>
+              <td>42.0</td>
+              <td>84.0</td>
+              <td>6.41e-16</td>
+          </tr>
+    
+          <tr>
+              <td>ABC84461.1</td>
+              <td>NigAVI</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000114.5">BGC0000114.5</a></td>
+              <td>PKS:Type I</td>
+              <td>26.0</td>
+              <td>37.1</td>
+              <td>83.0</td>
+              <td>7.13e-16</td>
+          </tr>
+    
+          <tr>
+              <td>AFL48527.1</td>
+              <td>laidlomycin_polyketide_synthase_(module_3_and_module_4)</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000084.5">BGC0000084.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>36.6</td>
+              <td>83.0</td>
+              <td>8.14e-16</td>
+          </tr>
+    
+          <tr>
+              <td>QQZ01627.1</td>
+              <td>PKS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002497.3">BGC0002497.3</a></td>
+              <td>other:other</td>
+              <td>28.0</td>
+              <td>37.5</td>
+              <td>83.0</td>
+              <td>8.45e-16</td>
+          </tr>
+    
+          <tr>
+              <td>QNN81298.1</td>
+              <td>IonAII</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002446.3">BGC0002446.3</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>39.8</td>
+              <td>83.0</td>
+              <td>9.32e-16</td>
+          </tr>
+    
+          <tr>
+              <td>TMU97089.1</td>
+              <td>SDR_family_NAD(P)-dependent_oxidoreductase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002038.2">BGC0002038.2</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>37.1</td>
+              <td>83.0</td>
+              <td>9.9e-16</td>
+          </tr>
+    
+          <tr>
+              <td>CBG74925.1</td>
+              <td>putative_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002808.2">BGC0002808.2</a></td>
+              <td>PKS:Type I</td>
+              <td>28.0</td>
+              <td>37.6</td>
+              <td>83.0</td>
+              <td>1.02e-15</td>
+          </tr>
+    
+          <tr>
+              <td>QQZ01626.1</td>
+              <td>PKS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002497.3">BGC0002497.3</a></td>
+              <td>other:other</td>
+              <td>27.0</td>
+              <td>38.8</td>
+              <td>82.0</td>
+              <td>1.45e-15</td>
+          </tr>
+    
+          <tr>
+              <td>QFU19826.1</td>
+              <td>PKS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002431.3">BGC0002431.3</a></td>
+              <td>PKS+saccharide</td>
+              <td>26.0</td>
+              <td>38.2</td>
+              <td>82.0</td>
+              <td>1.69e-15</td>
+          </tr>
+    
+          <tr>
+              <td>ANR02553.1</td>
+              <td>LodL</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001648.5">BGC0001648.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>37.2</td>
+              <td>82.0</td>
+              <td>1.79e-15</td>
+          </tr>
+    
+          <tr>
+              <td>ADC79637.1</td>
+              <td>TamAI</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001052.5">BGC0001052.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>30.0</td>
+              <td>30.2</td>
+              <td>82.0</td>
+              <td>1.9e-15</td>
+          </tr>
+    
+          <tr>
+              <td>AFL48526.1</td>
+              <td>laidlomycin_polyketide_synthase_(module_2)</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000084.5">BGC0000084.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>37.1</td>
+              <td>82.0</td>
+              <td>2.24e-15</td>
+          </tr>
+    
+          <tr>
+              <td>ABC84470.1</td>
+              <td>NIGAVIII</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000114.5">BGC0000114.5</a></td>
+              <td>PKS:Type I</td>
+              <td>27.0</td>
+              <td>37.1</td>
+              <td>82.0</td>
+              <td>2.24e-15</td>
+          </tr>
+    
+          <tr>
+              <td>AAF26920.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000988.5">BGC0000988.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>25.0</td>
+              <td>39.1</td>
+              <td>81.0</td>
+              <td>2.84e-15</td>
+          </tr>
+    
+          <tr>
+              <td>AGC45621.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001394.5">BGC0001394.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>25.0</td>
+              <td>37.9</td>
+              <td>81.0</td>
+              <td>2.85e-15</td>
+          </tr>
+    
+          <tr>
+              <td>CAA73127.1</td>
+              <td>HMWP1_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000467.5">BGC0000467.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>25.0</td>
+              <td>42.8</td>
+              <td>81.0</td>
+              <td>3.1e-15</td>
+          </tr>
+    
+          <tr>
+              <td>ADC79638.1</td>
+              <td>TamAII</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001052.5">BGC0001052.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>30.0</td>
+              <td>30.2</td>
+              <td>81.0</td>
+              <td>3.13e-15</td>
+          </tr>
+    
+          <tr>
+              <td>BAC76493.1</td>
+              <td>lankamycin_synthase_LkmAI</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000085.5">BGC0000085.5</a></td>
+              <td>PKS</td>
+              <td>34.0</td>
+              <td>27.1</td>
+              <td>81.0</td>
+              <td>3.15e-15</td>
+          </tr>
+    
+          <tr>
+              <td>BAG85027.1</td>
+              <td>putative_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000086.5">BGC0000086.5</a></td>
+              <td>PKS</td>
+              <td>24.0</td>
+              <td>41.2</td>
+              <td>81.0</td>
+              <td>3.26e-15</td>
+          </tr>
+    
+          <tr>
+              <td>CAQ64687.1</td>
+              <td>lasalocid_modular_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000087.5">BGC0000087.5</a></td>
+              <td>PKS</td>
+              <td>24.0</td>
+              <td>41.2</td>
+              <td>81.0</td>
+              <td>3.26e-15</td>
+          </tr>
+    
+          <tr>
+              <td>AWH12936.1</td>
+              <td>StmA</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001784.5">BGC0001784.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>37.5</td>
+              <td>81.0</td>
+              <td>3.27e-15</td>
+          </tr>
+    
+          <tr>
+              <td>AAF62882.1</td>
+              <td>EpoC</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000991.4">BGC0000991.4</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>25.0</td>
+              <td>39.1</td>
+              <td>81.0</td>
+              <td>3.73e-15</td>
+          </tr>
+    
+          <tr>
+              <td>TMU97102.1</td>
+              <td>SDR_family_NAD(P)-dependent_oxidoreductase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002038.2">BGC0002038.2</a></td>
+              <td>PKS</td>
+              <td>30.0</td>
+              <td>28.3</td>
+              <td>81.0</td>
+              <td>3.88e-15</td>
+          </tr>
+    
+          <tr>
+              <td>TMV00153.1</td>
+              <td>acyltransferase_domain-containing_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002038.2">BGC0002038.2</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>38.3</td>
+              <td>81.0</td>
+              <td>3.93e-15</td>
+          </tr>
+    
+          <tr>
+              <td>QFU19825.1</td>
+              <td>PKS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002431.3">BGC0002431.3</a></td>
+              <td>PKS+saccharide</td>
+              <td>25.0</td>
+              <td>38.2</td>
+              <td>81.0</td>
+              <td>4.24e-15</td>
+          </tr>
+    
+          <tr>
+              <td>CAJ87591.1</td>
+              <td>putative_peptide/polyketide_synthetase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001055.5">BGC0001055.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>25.0</td>
+              <td>42.8</td>
+              <td>81.0</td>
+              <td>5.35e-15</td>
+          </tr>
+    
+          <tr>
+              <td>CAO98879.1</td>
+              <td>polyketide_synthase_AufD</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000023.5">BGC0000023.5</a></td>
+              <td>PKS:Type I</td>
+              <td>28.0</td>
+              <td>30.9</td>
+              <td>81.0</td>
+              <td>5.39e-15</td>
+          </tr>
+    
+          <tr>
+              <td>AAC01714.1</td>
+              <td>RifE</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000136.5">BGC0000136.5</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>30.3</td>
+              <td>81.0</td>
+              <td>5.4e-15</td>
+          </tr>
+    
+          <tr>
+              <td>AFL48532.1</td>
+              <td>laidlomycin_polyketide_synthase_(module_11_and_module_12)</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000084.5">BGC0000084.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>36.6</td>
+              <td>81.0</td>
+              <td>5.43e-15</td>
+          </tr>
+    
+          <tr>
+              <td>AEZ54377.1</td>
+              <td>PieA4</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000124.5">BGC0000124.5</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>38.3</td>
+              <td>80.0</td>
+              <td>6.64e-15</td>
+          </tr>
+    
+          <tr>
+              <td>ABC84457.1</td>
+              <td>NigAII</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000114.5">BGC0000114.5</a></td>
+              <td>PKS:Type I</td>
+              <td>29.0</td>
+              <td>28.3</td>
+              <td>80.0</td>
+              <td>6.69e-15</td>
+          </tr>
+    
+          <tr>
+              <td>AGZ15472.1</td>
+              <td>putative_modular_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001036.5">BGC0001036.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>28.0</td>
+              <td>37.6</td>
+              <td>80.0</td>
+              <td>7.04e-15</td>
+          </tr>
+    
+          <tr>
+              <td>WP_159041997.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002033.4">BGC0002033.4</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>38.2</td>
+              <td>80.0</td>
+              <td>7.15e-15</td>
+          </tr>
+    
+          <tr>
+              <td>ABC84459.1</td>
+              <td>NigAIV</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000114.5">BGC0000114.5</a></td>
+              <td>PKS:Type I</td>
+              <td>29.0</td>
+              <td>28.2</td>
+              <td>80.0</td>
+              <td>7.2e-15</td>
+          </tr>
+    
+          <tr>
+              <td>TMU97100.1</td>
+              <td>SDR_family_NAD(P)-dependent_oxidoreductase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002038.2">BGC0002038.2</a></td>
+              <td>PKS</td>
+              <td>30.0</td>
+              <td>28.3</td>
+              <td>80.0</td>
+              <td>7.21e-15</td>
+          </tr>
+    
+          <tr>
+              <td>ACB46194.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000989.3">BGC0000989.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>25.0</td>
+              <td>38.8</td>
+              <td>80.0</td>
+              <td>8.46e-15</td>
+          </tr>
+    
+          <tr>
+              <td>AAK57188.1</td>
+              <td>MxaD</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001022.5">BGC0001022.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>25.0</td>
+              <td>37.9</td>
+              <td>80.0</td>
+              <td>8.46e-15</td>
+          </tr>
+    
+          <tr>
+              <td>AGZ15473.1</td>
+              <td>putative_type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001036.5">BGC0001036.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>27.0</td>
+              <td>37.6</td>
+              <td>80.0</td>
+              <td>8.49e-15</td>
+          </tr>
+    
+          <tr>
+              <td>AFL48525.1</td>
+              <td>laidlomycin_polyketide_synthase_(loading_module_and_module_1)</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000084.5">BGC0000084.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>36.6</td>
+              <td>80.0</td>
+              <td>8.91e-15</td>
+          </tr>
+    
+          <tr>
+              <td>AEZ54374.1</td>
+              <td>PieA1</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000124.5">BGC0000124.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>38.3</td>
+              <td>80.0</td>
+              <td>8.98e-15</td>
+          </tr>
+    
+          <tr>
+              <td>AAO65796.1</td>
+              <td>monensin_polyketide_synthase_loading_module_and_module_1</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000100.5">BGC0000100.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>37.0</td>
+              <td>80.0</td>
+              <td>9.18e-15</td>
+          </tr>
+    
+          <tr>
+              <td>ANZ52459.1</td>
+              <td>MonAI</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001670.5">BGC0001670.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>37.0</td>
+              <td>80.0</td>
+              <td>9.18e-15</td>
+          </tr>
+    
+          <tr>
+              <td>BAC76491.1</td>
+              <td>lankamycin_synthase_LkmAIII</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000085.5">BGC0000085.5</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>38.3</td>
+              <td>80.0</td>
+              <td>9.27e-15</td>
+          </tr>
+    
+          <tr>
+              <td>ANR02551.1</td>
+              <td>LodJ</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001648.5">BGC0001648.5</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>38.0</td>
+              <td>79.0</td>
+              <td>9.58e-15</td>
+          </tr>
+    
+          <tr>
+              <td>AAZ94387.1</td>
+              <td>modular_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000040.5">BGC0000040.5</a></td>
+              <td>PKS</td>
+              <td>31.0</td>
+              <td>30.1</td>
+              <td>80.0</td>
+              <td>9.59e-15</td>
+          </tr>
+    
+          <tr>
+              <td>CAQ64686.1</td>
+              <td>lasalocid_modular_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000087.5">BGC0000087.5</a></td>
+              <td>PKS</td>
+              <td>24.0</td>
+              <td>41.4</td>
+              <td>80.0</td>
+              <td>9.61e-15</td>
+          </tr>
+    
+          <tr>
+              <td>ASZ00147.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001785.5">BGC0001785.5</a></td>
+              <td>PKS</td>
+              <td>32.0</td>
+              <td>28.7</td>
+              <td>80.0</td>
+              <td>9.68e-15</td>
+          </tr>
+    
+          <tr>
+              <td>QKG20146.1</td>
+              <td>Type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002124.3">BGC0002124.3</a></td>
+              <td>PKS:Type I</td>
+              <td>33.0</td>
+              <td>22.9</td>
+              <td>80.0</td>
+              <td>9.69e-15</td>
+          </tr>
+    
+          <tr>
+              <td>QQZ01629.1</td>
+              <td>PKS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002497.3">BGC0002497.3</a></td>
+              <td>other:other</td>
+              <td>27.0</td>
+              <td>38.6</td>
+              <td>80.0</td>
+              <td>9.7e-15</td>
+          </tr>
+    
+          <tr>
+              <td>CCE88378.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001034.5">BGC0001034.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>28.0</td>
+              <td>34.7</td>
+              <td>79.0</td>
+              <td>1.17e-14</td>
+          </tr>
+    
+          <tr>
+              <td>WP_003060229.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002009.4">BGC0002009.4</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>39.4</td>
+              <td>79.0</td>
+              <td>1.26e-14</td>
+          </tr>
+    
+          <tr>
+              <td>AEZ54375.1</td>
+              <td>PieA2</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000124.5">BGC0000124.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>37.0</td>
+              <td>79.0</td>
+              <td>1.6e-14</td>
+          </tr>
+    
+          <tr>
+              <td>BAF02925.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000073.5">BGC0000073.5</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>37.1</td>
+              <td>79.0</td>
+              <td>1.62e-14</td>
+          </tr>
+    
+          <tr>
+              <td>BAF02921.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000073.5">BGC0000073.5</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>37.1</td>
+              <td>79.0</td>
+              <td>1.63e-14</td>
+          </tr>
+    
+          <tr>
+              <td>QHZ99322.1</td>
+              <td>nargenicin_biosynthesis_PKS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001875.4">BGC0001875.4</a></td>
+              <td>PKS:Type I</td>
+              <td>26.0</td>
+              <td>37.4</td>
+              <td>79.0</td>
+              <td>1.65e-14</td>
+          </tr>
+    
+          <tr>
+              <td>QWF78551.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002142.2">BGC0002142.2</a></td>
+              <td>PKS</td>
+              <td>30.0</td>
+              <td>25.0</td>
+              <td>79.0</td>
+              <td>1.66e-14</td>
+          </tr>
+    
+          <tr>
+              <td>AFL48533.1</td>
+              <td>laidlomycin_polyketide_synthase_(module_10)</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000084.5">BGC0000084.5</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>36.6</td>
+              <td>79.0</td>
+              <td>1.87e-14</td>
+          </tr>
+    
+          <tr>
+              <td>BAF02927.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000073.5">BGC0000073.5</a></td>
+              <td>PKS</td>
+              <td>24.0</td>
+              <td>37.2</td>
+              <td>79.0</td>
+              <td>1.97e-14</td>
+          </tr>
+    
+          <tr>
+              <td>ABB88520.1</td>
+              <td>polyketide_synthase_type_I</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000050.5">BGC0000050.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>36.7</td>
+              <td>79.0</td>
+              <td>2.11e-14</td>
+          </tr>
+    
+          <tr>
+              <td>QVV57687.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002338.3">BGC0002338.3</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>30.6</td>
+              <td>79.0</td>
+              <td>2.12e-14</td>
+          </tr>
+    
+          <tr>
+              <td>AAY28227.1</td>
+              <td>HbmAIII</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000074.5">BGC0000074.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>37.4</td>
+              <td>79.0</td>
+              <td>2.13e-14</td>
+          </tr>
+    
+          <tr>
+              <td>TMU97101.1</td>
+              <td>SDR_family_NAD(P)-dependent_oxidoreductase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002038.2">BGC0002038.2</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>28.6</td>
+              <td>79.0</td>
+              <td>2.14e-14</td>
+          </tr>
+    
+          <tr>
+              <td>CQR60495.1</td>
+              <td>Polyketide_synthase,_type_I,_module_7</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001287.5">BGC0001287.5</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>29.8</td>
+              <td>78.0</td>
+              <td>2.51e-14</td>
+          </tr>
+    
+          <tr>
+              <td>CAQ18830.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000954.5">BGC0000954.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>25.0</td>
+              <td>37.8</td>
+              <td>78.0</td>
+              <td>2.61e-14</td>
+          </tr>
+    
+          <tr>
+              <td>QVV57686.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002338.3">BGC0002338.3</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>27.8</td>
+              <td>78.0</td>
+              <td>2.76e-14</td>
+          </tr>
+    
+          <tr>
+              <td>AAO65806.1</td>
+              <td>monensin_polyketide_synthase_modules_11_and_12</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000100.5">BGC0000100.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>36.7</td>
+              <td>78.0</td>
+              <td>2.79e-14</td>
+          </tr>
+    
+          <tr>
+              <td>ANZ52469.1</td>
+              <td>MonAVIII</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001670.5">BGC0001670.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>36.7</td>
+              <td>78.0</td>
+              <td>2.79e-14</td>
+          </tr>
+    
+          <tr>
+              <td>ctg1_13</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001931.2">BGC0001931.2</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>38.2</td>
+              <td>78.0</td>
+              <td>2.79e-14</td>
+          </tr>
+    
+          <tr>
+              <td>QKG20136.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002124.3">BGC0002124.3</a></td>
+              <td>PKS:Type I</td>
+              <td>32.0</td>
+              <td>23.1</td>
+              <td>78.0</td>
+              <td>2.8e-14</td>
+          </tr>
+    
+          <tr>
+              <td>AAO65800.1</td>
+              <td>monensin_polyketide_synthase_modules_7_and_8</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000100.5">BGC0000100.5</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>28.1</td>
+              <td>78.0</td>
+              <td>2.81e-14</td>
+          </tr>
+    
+          <tr>
+              <td>ANZ52463.1</td>
+              <td>MonAV</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001670.5">BGC0001670.5</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>28.1</td>
+              <td>78.0</td>
+              <td>2.81e-14</td>
+          </tr>
+    
+          <tr>
+              <td>CQR60496.1</td>
+              <td>Polyketide_synthase,_type_I,_modules:_4,_5_and_6</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001287.5">BGC0001287.5</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>29.8</td>
+              <td>78.0</td>
+              <td>2.87e-14</td>
+          </tr>
+    
+          <tr>
+              <td>AFL48529.1</td>
+              <td>laidlomycin_polyketide_synthase_(module_5_and_module_6)</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000084.5">BGC0000084.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>36.7</td>
+              <td>78.0</td>
+              <td>3.67e-14</td>
+          </tr>
+    
+          <tr>
+              <td>WP_010639241.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000958.5">BGC0000958.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>27.0</td>
+              <td>38.0</td>
+              <td>77.0</td>
+              <td>3.95e-14</td>
+          </tr>
+    
+          <tr>
+              <td>CAD19089.1</td>
+              <td>StiE_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000153.5">BGC0000153.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>25.0</td>
+              <td>34.6</td>
+              <td>77.0</td>
+              <td>4.39e-14</td>
+          </tr>
+    
+          <tr>
+              <td>BAG85026.1</td>
+              <td>putative_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000086.5">BGC0000086.5</a></td>
+              <td>PKS</td>
+              <td>23.0</td>
+              <td>41.4</td>
+              <td>77.0</td>
+              <td>4.91e-14</td>
+          </tr>
+    
+          <tr>
+              <td>BAF02926.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000073.5">BGC0000073.5</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>37.1</td>
+              <td>77.0</td>
+              <td>4.93e-14</td>
+          </tr>
+    
+          <tr>
+              <td>WP_055480219.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001653.3">BGC0001653.3</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>38.6</td>
+              <td>77.0</td>
+              <td>4.94e-14</td>
+          </tr>
+    
+          <tr>
+              <td>WP_240490790.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002009.4">BGC0002009.4</a></td>
+              <td>PKS</td>
+              <td>24.0</td>
+              <td>38.6</td>
+              <td>77.0</td>
+              <td>5.67e-14</td>
+          </tr>
+    
+          <tr>
+              <td>ESK96613.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002212.3">BGC0002212.3</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>38.0</td>
+              <td>77.0</td>
+              <td>5.9e-14</td>
+          </tr>
+    
+          <tr>
+              <td>ASZ00149.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001785.5">BGC0001785.5</a></td>
+              <td>PKS</td>
+              <td>30.0</td>
+              <td>28.7</td>
+              <td>77.0</td>
+              <td>6.28e-14</td>
+          </tr>
+    
+          <tr>
+              <td>AAO65798.1</td>
+              <td>monensin_polyketide_synthase_modules_3_and_4</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000100.5">BGC0000100.5</a></td>
+              <td>PKS</td>
+              <td>31.0</td>
+              <td>25.9</td>
+              <td>77.0</td>
+              <td>6.36e-14</td>
+          </tr>
+    
+          <tr>
+              <td>ANZ52461.1</td>
+              <td>MonAIII</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001670.5">BGC0001670.5</a></td>
+              <td>PKS</td>
+              <td>31.0</td>
+              <td>25.9</td>
+              <td>77.0</td>
+              <td>6.36e-14</td>
+          </tr>
+    
+          <tr>
+              <td>QIZ24098.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002540.3">BGC0002540.3</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>37.8</td>
+              <td>77.0</td>
+              <td>6.65e-14</td>
+          </tr>
+    
+          <tr>
+              <td>AAK57189.1</td>
+              <td>MxaE</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001022.5">BGC0001022.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>27.0</td>
+              <td>31.1</td>
+              <td>77.0</td>
+              <td>7.52e-14</td>
+          </tr>
+    
+          <tr>
+              <td>ATG32077.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001750.4">BGC0001750.4</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>27.0</td>
+              <td>37.0</td>
+              <td>77.0</td>
+              <td>7.58e-14</td>
+          </tr>
+    
+          <tr>
+              <td>AQW44890.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001737.3">BGC0001737.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>24.0</td>
+              <td>38.6</td>
+              <td>77.0</td>
+              <td>7.72e-14</td>
+          </tr>
+    
+          <tr>
+              <td>CBD77732.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000974.5">BGC0000974.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>28.0</td>
+              <td>28.9</td>
+              <td>77.0</td>
+              <td>7.94e-14</td>
+          </tr>
+    
+          <tr>
+              <td>ASZ00148.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001785.5">BGC0001785.5</a></td>
+              <td>PKS</td>
+              <td>31.0</td>
+              <td>29.7</td>
+              <td>77.0</td>
+              <td>8.24e-14</td>
+          </tr>
+    
+          <tr>
+              <td>AWH12666.1</td>
+              <td>RmpD2</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001759.3">BGC0001759.3</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>39.5</td>
+              <td>76.0</td>
+              <td>8.72e-14</td>
+          </tr>
+    
+          <tr>
+              <td>ABB88522.1</td>
+              <td>polyketide_synthase_type_I</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000050.5">BGC0000050.5</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>36.7</td>
+              <td>76.0</td>
+              <td>1.07e-13</td>
+          </tr>
+    
+          <tr>
+              <td>ctg1_orf29</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000096.5">BGC0000096.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>38.3</td>
+              <td>76.0</td>
+              <td>1.08e-13</td>
+          </tr>
+    
+          <tr>
+              <td>AXG22406.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002024.3">BGC0002024.3</a></td>
+              <td>PKS:Type I</td>
+              <td>27.0</td>
+              <td>37.2</td>
+              <td>76.0</td>
+              <td>1.11e-13</td>
+          </tr>
+    
+          <tr>
+              <td>AEZ54379.1</td>
+              <td>PieA6</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000124.5">BGC0000124.5</a></td>
+              <td>PKS</td>
+              <td>31.0</td>
+              <td>28.3</td>
+              <td>76.0</td>
+              <td>1.36e-13</td>
+          </tr>
+    
+          <tr>
+              <td>ABC84456.1</td>
+              <td>NigAI</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000114.5">BGC0000114.5</a></td>
+              <td>PKS:Type I</td>
+              <td>28.0</td>
+              <td>28.3</td>
+              <td>76.0</td>
+              <td>1.36e-13</td>
+          </tr>
+    
+          <tr>
+              <td>AAK57186.1</td>
+              <td>MxaB2</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001022.5">BGC0001022.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>25.0</td>
+              <td>37.2</td>
+              <td>76.0</td>
+              <td>1.37e-13</td>
+          </tr>
+    
+          <tr>
+              <td>ABB88519.1</td>
+              <td>polyketide_synthase_type_I</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000050.5">BGC0000050.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>36.7</td>
+              <td>76.0</td>
+              <td>1.44e-13</td>
+          </tr>
+    
+          <tr>
+              <td>CQR60497.1</td>
+              <td>Polyketide_synthase,_type_I,_modules:_loading,_1,_2_and_3</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001287.5">BGC0001287.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>30.5</td>
+              <td>76.0</td>
+              <td>1.47e-13</td>
+          </tr>
+    
+          <tr>
+              <td>ACB46487.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000082.5">BGC0000082.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>37.2</td>
+              <td>76.0</td>
+              <td>1.48e-13</td>
+          </tr>
+    
+          <tr>
+              <td>QFU19842.1</td>
+              <td>PKS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002431.3">BGC0002431.3</a></td>
+              <td>PKS+saccharide</td>
+              <td>26.0</td>
+              <td>42.8</td>
+              <td>76.0</td>
+              <td>1.76e-13</td>
+          </tr>
+    
+          <tr>
+              <td>AUO16398.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001700.5">BGC0001700.5</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>38.7</td>
+              <td>76.0</td>
+              <td>1.86e-13</td>
+          </tr>
+    
+          <tr>
+              <td>CBA11583.1</td>
+              <td>polyketide_synthase_type_I</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001046.5">BGC0001046.5</a></td>
+              <td>NRPS:Type I+PKS:Type I+saccharide:hybrid/tailoring</td>
+              <td>31.0</td>
+              <td>28.2</td>
+              <td>76.0</td>
+              <td>1.86e-13</td>
+          </tr>
+    
+          <tr>
+              <td>ASZ00151.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001785.5">BGC0001785.5</a></td>
+              <td>PKS</td>
+              <td>30.0</td>
+              <td>28.7</td>
+              <td>76.0</td>
+              <td>1.86e-13</td>
+          </tr>
+    
+          <tr>
+              <td>ABY21538.1</td>
+              <td>AngAI</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000018.5">BGC0000018.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>37.0</td>
+              <td>76.0</td>
+              <td>1.9e-13</td>
+          </tr>
+    
+          <tr>
+              <td>BAF02923.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000073.5">BGC0000073.5</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>37.2</td>
+              <td>76.0</td>
+              <td>1.92e-13</td>
+          </tr>
+    
+          <tr>
+              <td>ABV97152.1</td>
+              <td>Beta-ketoacyl_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000137.3">BGC0000137.3</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>28.7</td>
+              <td>76.0</td>
+              <td>1.92e-13</td>
+          </tr>
+    
+          <tr>
+              <td>CAD19091.1</td>
+              <td>StiG_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000153.5">BGC0000153.5</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>26.0</td>
+              <td>34.6</td>
+              <td>75.0</td>
+              <td>2.09e-13</td>
+          </tr>
+    
+          <tr>
+              <td>ARS01476.1</td>
+              <td>NcmAIV</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001702.3">BGC0001702.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>26.0</td>
+              <td>38.8</td>
+              <td>75.0</td>
+              <td>2.22e-13</td>
+          </tr>
+    
+          <tr>
+              <td>CAO98850.1</td>
+              <td>polyketide_synthase_AufG</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000023.5">BGC0000023.5</a></td>
+              <td>PKS:Type I</td>
+              <td>26.0</td>
+              <td>37.9</td>
+              <td>75.0</td>
+              <td>2.29e-13</td>
+          </tr>
+    
+          <tr>
+              <td>AAO65807.1</td>
+              <td>monensin_polyketide_synthase_module_10</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000100.5">BGC0000100.5</a></td>
+              <td>PKS</td>
+              <td>30.0</td>
+              <td>25.9</td>
+              <td>75.0</td>
+              <td>2.86e-13</td>
+          </tr>
+    
+          <tr>
+              <td>ANZ52470.1</td>
+              <td>MonAVII</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001670.5">BGC0001670.5</a></td>
+              <td>PKS</td>
+              <td>30.0</td>
+              <td>25.9</td>
+              <td>75.0</td>
+              <td>2.86e-13</td>
+          </tr>
+    
+          <tr>
+              <td>AQW44893.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001737.3">BGC0001737.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>24.0</td>
+              <td>37.1</td>
+              <td>75.0</td>
+              <td>2.93e-13</td>
+          </tr>
+    
+          <tr>
+              <td>WP_051137606.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002011.3">BGC0002011.3</a></td>
+              <td>PKS</td>
+              <td>30.0</td>
+              <td>27.9</td>
+              <td>75.0</td>
+              <td>3.12e-13</td>
+          </tr>
+    
+          <tr>
+              <td>QGJ79676.1</td>
+              <td>Polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002552.2">BGC0002552.2</a></td>
+              <td>PKS</td>
+              <td>30.0</td>
+              <td>27.9</td>
+              <td>75.0</td>
+              <td>3.12e-13</td>
+          </tr>
+    
+          <tr>
+              <td>ABC84458.1</td>
+              <td>NigAIII</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000114.5">BGC0000114.5</a></td>
+              <td>PKS:Type I</td>
+              <td>29.0</td>
+              <td>28.5</td>
+              <td>75.0</td>
+              <td>3.25e-13</td>
+          </tr>
+    
+          <tr>
+              <td>AGZ15475.1</td>
+              <td>putative_type_1_modular_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001036.5">BGC0001036.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>27.0</td>
+              <td>37.6</td>
+              <td>74.0</td>
+              <td>3.27e-13</td>
+          </tr>
+    
+          <tr>
+              <td>AWH12669.1</td>
+              <td>RmpB</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001759.3">BGC0001759.3</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>28.6</td>
+              <td>75.0</td>
+              <td>3.3e-13</td>
+          </tr>
+    
+          <tr>
+              <td>AAC68815.1</td>
+              <td>FK506_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000353.5">BGC0000353.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>30.0</td>
+              <td>28.5</td>
+              <td>75.0</td>
+              <td>3.37e-13</td>
+          </tr>
+    
+          <tr>
+              <td>AGY62759.1</td>
+              <td>EbeG</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000051.5">BGC0000051.5</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>37.0</td>
+              <td>74.0</td>
+              <td>3.96e-13</td>
+          </tr>
+    
+          <tr>
+              <td>SCN11953.1</td>
+              <td>ebeE-type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001580.3">BGC0001580.3</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>37.0</td>
+              <td>74.0</td>
+              <td>3.96e-13</td>
+          </tr>
+    
+          <tr>
+              <td>CAJ88176.1</td>
+              <td>putative_polyketide_synthase_B</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000151.5">BGC0000151.5</a></td>
+              <td>PKS:Type I+saccharide:hybrid/tailoring</td>
+              <td>27.0</td>
+              <td>37.1</td>
+              <td>74.0</td>
+              <td>4.22e-13</td>
+          </tr>
+    
+          <tr>
+              <td>ABY21540.1</td>
+              <td>AngAIII</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000018.5">BGC0000018.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>37.2</td>
+              <td>74.0</td>
+              <td>4.24e-13</td>
+          </tr>
+    
+          <tr>
+              <td>QHZ99323.1</td>
+              <td>nargenicin_PKS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001875.4">BGC0001875.4</a></td>
+              <td>PKS:Type I</td>
+              <td>26.0</td>
+              <td>37.4</td>
+              <td>74.0</td>
+              <td>4.37e-13</td>
+          </tr>
+    
+          <tr>
+              <td>ACB46488.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000082.5">BGC0000082.5</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>37.4</td>
+              <td>74.0</td>
+              <td>4.38e-13</td>
+          </tr>
+    
+          <tr>
+              <td>CAQ64688.1</td>
+              <td>lasalocid_modular_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000087.5">BGC0000087.5</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>37.4</td>
+              <td>74.0</td>
+              <td>4.4e-13</td>
+          </tr>
+    
+          <tr>
+              <td>BAG85028.1</td>
+              <td>putative_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000086.5">BGC0000086.5</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>37.4</td>
+              <td>74.0</td>
+              <td>4.41e-13</td>
+          </tr>
+    
+          <tr>
+              <td>UMP03509.1</td>
+              <td>NmvAII</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002649.2">BGC0002649.2</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>26.0</td>
+              <td>38.7</td>
+              <td>74.0</td>
+              <td>4.98e-13</td>
+          </tr>
+    
+          <tr>
+              <td>ACB46486.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000082.5">BGC0000082.5</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>37.4</td>
+              <td>74.0</td>
+              <td>5.03e-13</td>
+          </tr>
+    
+          <tr>
+              <td>AAB66504.1</td>
+              <td>tylactone_synthase_starter_module_and_modules_1_&amp;_2</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000166.5">BGC0000166.5</a></td>
+              <td>PKS</td>
+              <td>30.0</td>
+              <td>30.5</td>
+              <td>74.0</td>
+              <td>5.63e-13</td>
+          </tr>
+    
+          <tr>
+              <td>AKJ15837.1</td>
+              <td>acyl_transferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002735.2">BGC0002735.2</a></td>
+              <td>PKS+NRPS:Type I</td>
+              <td>26.0</td>
+              <td>38.6</td>
+              <td>74.0</td>
+              <td>5.64e-13</td>
+          </tr>
+    
+          <tr>
+              <td>BAB69195.1</td>
+              <td>modular_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000117.5">BGC0000117.5</a></td>
+              <td>PKS</td>
+              <td>30.0</td>
+              <td>25.1</td>
+              <td>74.0</td>
+              <td>5.65e-13</td>
+          </tr>
+    
+          <tr>
+              <td>AAC01710.1</td>
+              <td>RifA</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000136.5">BGC0000136.5</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>40.0</td>
+              <td>74.0</td>
+              <td>5.65e-13</td>
+          </tr>
+    
+          <tr>
+              <td>UMP03508.1</td>
+              <td>NmvAIII</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002649.2">BGC0002649.2</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>25.0</td>
+              <td>38.6</td>
+              <td>74.0</td>
+              <td>6.39e-13</td>
+          </tr>
+    
+          <tr>
+              <td>CAQ64691.1</td>
+              <td>lasalocid_modular_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000087.5">BGC0000087.5</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>37.6</td>
+              <td>74.0</td>
+              <td>6.66e-13</td>
+          </tr>
+    
+          <tr>
+              <td>BAG85031.1</td>
+              <td>putative_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000086.5">BGC0000086.5</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>37.6</td>
+              <td>74.0</td>
+              <td>6.68e-13</td>
+          </tr>
+    
+          <tr>
+              <td>EPH46608.1</td>
+              <td>putative_Erythronolide_synthase,_modules_3_and_4</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001519.5">BGC0001519.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>26.0</td>
+              <td>38.7</td>
+              <td>73.0</td>
+              <td>7.43e-13</td>
+          </tr>
+    
+          <tr>
+              <td>AAP42856.1</td>
+              <td>NanA2</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000105.5">BGC0000105.5</a></td>
+              <td>PKS</td>
+              <td>30.0</td>
+              <td>28.2</td>
+              <td>73.0</td>
+              <td>9e-13</td>
+          </tr>
+    
+          <tr>
+              <td>BAF85837.1</td>
+              <td>modular_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000109.5">BGC0000109.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>39.9</td>
+              <td>73.0</td>
+              <td>9.07e-13</td>
+          </tr>
+    
+          <tr>
+              <td>ANY10590.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001773.4">BGC0001773.4</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>31.1</td>
+              <td>73.0</td>
+              <td>9.42e-13</td>
+          </tr>
+    
+          <tr>
+              <td>AZF85917.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001963.2">BGC0001963.2</a></td>
+              <td>PKS:Type I</td>
+              <td>26.0</td>
+              <td>37.9</td>
+              <td>73.0</td>
+              <td>9.45e-13</td>
+          </tr>
+    
+          <tr>
+              <td>WP_245661582.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001348.5">BGC0001348.5</a></td>
+              <td>PKS:Type I</td>
+              <td>29.0</td>
+              <td>28.2</td>
+              <td>73.0</td>
+              <td>9.5e-13</td>
+          </tr>
+    
+          <tr>
+              <td>ARS01475.1</td>
+              <td>NcmAIII</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001702.3">BGC0001702.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>29.0</td>
+              <td>30.5</td>
+              <td>73.0</td>
+              <td>1.1e-12</td>
+          </tr>
+    
+          <tr>
+              <td>BAG85029.1</td>
+              <td>putative_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000086.5">BGC0000086.5</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>37.4</td>
+              <td>73.0</td>
+              <td>1.12e-12</td>
+          </tr>
+    
+          <tr>
+              <td>BAB69198.1</td>
+              <td>modular_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000117.5">BGC0000117.5</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>38.8</td>
+              <td>73.0</td>
+              <td>1.15e-12</td>
+          </tr>
+    
+          <tr>
+              <td>ACC40921.1</td>
+              <td>polyketide_synthase_Pks7</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001665.3">BGC0001665.3</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>28.9</td>
+              <td>73.0</td>
+              <td>1.17e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AAD03047.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000041.3">BGC0000041.3</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>38.4</td>
+              <td>73.0</td>
+              <td>1.22e-12</td>
+          </tr>
+    
+          <tr>
+              <td>QKG20145.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002124.3">BGC0002124.3</a></td>
+              <td>PKS:Type I</td>
+              <td>26.0</td>
+              <td>36.8</td>
+              <td>73.0</td>
+              <td>1.24e-12</td>
+          </tr>
+    
+          <tr>
+              <td>BAQ21939.1</td>
+              <td>putative_type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001204.5">BGC0001204.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>27.4</td>
+              <td>73.0</td>
+              <td>1.32e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AAC01713.1</td>
+              <td>RifD</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000136.5">BGC0000136.5</a></td>
+              <td>PKS</td>
+              <td>24.0</td>
+              <td>38.7</td>
+              <td>72.0</td>
+              <td>1.48e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AGC45619.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001394.5">BGC0001394.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>24.0</td>
+              <td>38.6</td>
+              <td>72.0</td>
+              <td>1.54e-12</td>
+          </tr>
+    
+          <tr>
+              <td>BAB69196.1</td>
+              <td>modular_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000117.5">BGC0000117.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>37.9</td>
+              <td>72.0</td>
+              <td>1.64e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AAC01711.1</td>
+              <td>RifB</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000136.5">BGC0000136.5</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>28.6</td>
+              <td>72.0</td>
+              <td>1.68e-12</td>
+          </tr>
+    
+          <tr>
+              <td>BAF02922.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000073.5">BGC0000073.5</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>37.1</td>
+              <td>72.0</td>
+              <td>1.71e-12</td>
+          </tr>
+    
+          <tr>
+              <td>CAQ64689.1</td>
+              <td>lasalocid_modular_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000087.5">BGC0000087.5</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>37.4</td>
+              <td>72.0</td>
+              <td>1.93e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AAC01712.2</td>
+              <td>RifC</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000136.5">BGC0000136.5</a></td>
+              <td>PKS</td>
+              <td>24.0</td>
+              <td>37.6</td>
+              <td>72.0</td>
+              <td>1.96e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AAF71775.1</td>
+              <td>NysB</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000115.5">BGC0000115.5</a></td>
+              <td>PKS:Type I+saccharide:hybrid/tailoring</td>
+              <td>25.0</td>
+              <td>37.4</td>
+              <td>72.0</td>
+              <td>2.13e-12</td>
+          </tr>
+    
+          <tr>
+              <td>WP_033261454.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002009.4">BGC0002009.4</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>28.6</td>
+              <td>72.0</td>
+              <td>2.21e-12</td>
+          </tr>
+    
+          <tr>
+              <td>QSE03591.1</td>
+              <td>LcmC</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002333.3">BGC0002333.3</a></td>
+              <td>PKS</td>
+              <td>30.0</td>
+              <td>28.7</td>
+              <td>72.0</td>
+              <td>2.27e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AGC45622.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001394.5">BGC0001394.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>28.0</td>
+              <td>23.4</td>
+              <td>72.0</td>
+              <td>2.6e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AQW44891.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001737.3">BGC0001737.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>23.0</td>
+              <td>43.9</td>
+              <td>72.0</td>
+              <td>2.6e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AAB66507.1</td>
+              <td>tylactone_synthase_module_6</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000166.5">BGC0000166.5</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>30.5</td>
+              <td>71.0</td>
+              <td>3.31e-12</td>
+          </tr>
+    
+          <tr>
+              <td>ATG32075.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001750.4">BGC0001750.4</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>28.0</td>
+              <td>37.8</td>
+              <td>71.0</td>
+              <td>3.4e-12</td>
+          </tr>
+    
+          <tr>
+              <td>ASZ00150.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001785.5">BGC0001785.5</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>29.7</td>
+              <td>71.0</td>
+              <td>3.41e-12</td>
+          </tr>
+    
+          <tr>
+              <td>CCP20050.1</td>
+              <td>divL3_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001119.5">BGC0001119.5</a></td>
+              <td>PKS:Type I</td>
+              <td>26.0</td>
+              <td>30.7</td>
+              <td>71.0</td>
+              <td>3.5e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AAB66506.1</td>
+              <td>tylactone_synthase_modules_4_&amp;_5</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000166.5">BGC0000166.5</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>30.5</td>
+              <td>71.0</td>
+              <td>3.72e-12</td>
+          </tr>
+    
+          <tr>
+              <td>CAJ88175.1</td>
+              <td>putative_polyketide_synthase_B</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000151.5">BGC0000151.5</a></td>
+              <td>PKS:Type I+saccharide:hybrid/tailoring</td>
+              <td>26.0</td>
+              <td>37.1</td>
+              <td>71.0</td>
+              <td>3.89e-12</td>
+          </tr>
+    
+          <tr>
+              <td>OJF16266.1</td>
+              <td>AceP4</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001491.3">BGC0001491.3</a></td>
+              <td>PKS</td>
+              <td>30.0</td>
+              <td>23.5</td>
+              <td>71.0</td>
+              <td>3.9e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AAF71766.1</td>
+              <td>NysI</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000115.5">BGC0000115.5</a></td>
+              <td>PKS:Type I+saccharide:hybrid/tailoring</td>
+              <td>24.0</td>
+              <td>38.0</td>
+              <td>71.0</td>
+              <td>3.91e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AAP42867.1</td>
+              <td>NanA7</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000105.5">BGC0000105.5</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>25.1</td>
+              <td>71.0</td>
+              <td>4.37e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AWH12668.1</td>
+              <td>RmpC</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001759.3">BGC0001759.3</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>28.7</td>
+              <td>71.0</td>
+              <td>4.42e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AWH12664.1</td>
+              <td>RmpE2</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001759.3">BGC0001759.3</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>30.3</td>
+              <td>71.0</td>
+              <td>4.65e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AWH12671.1</td>
+              <td>RmpA1</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001759.3">BGC0001759.3</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>28.7</td>
+              <td>71.0</td>
+              <td>4.81e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AAQ82565.1</td>
+              <td>FscB</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000034.5">BGC0000034.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>26.0</td>
+              <td>38.2</td>
+              <td>71.0</td>
+              <td>5.01e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AKJ15895.1</td>
+              <td>modular_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002735.2">BGC0002735.2</a></td>
+              <td>PKS+NRPS:Type I</td>
+              <td>27.0</td>
+              <td>38.0</td>
+              <td>71.0</td>
+              <td>5.02e-12</td>
+          </tr>
+    
+          <tr>
+              <td>WP_102919232.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002104.3">BGC0002104.3</a></td>
+              <td>NRPS:Type I+PKS:Type I</td>
+              <td>26.0</td>
+              <td>38.3</td>
+              <td>71.0</td>
+              <td>5.13e-12</td>
+          </tr>
+    
+          <tr>
+              <td>CAC20921.1</td>
+              <td>PimS2_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000125.5">BGC0000125.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>31.0</td>
+              <td>71.0</td>
+              <td>5.13e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AQT01393.1</td>
+              <td>SgnS2</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001690.5">BGC0001690.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>31.0</td>
+              <td>71.0</td>
+              <td>5.13e-12</td>
+          </tr>
+    
+          <tr>
+              <td>QNN81301.1</td>
+              <td>IonAV</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002446.3">BGC0002446.3</a></td>
+              <td>PKS</td>
+              <td>23.0</td>
+              <td>38.6</td>
+              <td>71.0</td>
+              <td>6.28e-12</td>
+          </tr>
+    
+          <tr>
+              <td>ADM46357.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000106.5">BGC0000106.5</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>29.7</td>
+              <td>71.0</td>
+              <td>6.57e-12</td>
+          </tr>
+    
+          <tr>
+              <td>ABY21541.1</td>
+              <td>AngAIV</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000018.5">BGC0000018.5</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>37.0</td>
+              <td>70.0</td>
+              <td>7.47e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AKD43753.1</td>
+              <td>HerB</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001349.5">BGC0001349.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>26.0</td>
+              <td>35.5</td>
+              <td>70.0</td>
+              <td>8.37e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AUO16397.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001700.5">BGC0001700.5</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>38.3</td>
+              <td>70.0</td>
+              <td>8.44e-12</td>
+          </tr>
+    
+          <tr>
+              <td>AGC09484.1</td>
+              <td>LobS1</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001183.5">BGC0001183.5</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>37.8</td>
+              <td>70.0</td>
+              <td>8.69e-12</td>
+          </tr>
+    
+          <tr>
+              <td>WP_033261453.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002009.4">BGC0002009.4</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>38.2</td>
+              <td>70.0</td>
+              <td>1.01e-11</td>
+          </tr>
+    
+          <tr>
+              <td>QIE07129.1</td>
+              <td>OvmL3</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001719.4">BGC0001719.4</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>30.7</td>
+              <td>70.0</td>
+              <td>1.01e-11</td>
+          </tr>
+    
+          <tr>
+              <td>AP234_RS37235</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001653.3">BGC0001653.3</a></td>
+              <td>PKS</td>
+              <td>30.0</td>
+              <td>24.1</td>
+              <td>69.0</td>
+              <td>1.06e-11</td>
+          </tr>
+    
+          <tr>
+              <td>AAG23264.1</td>
+              <td>polyketide_synthase_loading_and_extender_module_1</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000148.3">BGC0000148.3</a></td>
+              <td>PKS:Type I</td>
+              <td>26.0</td>
+              <td>37.5</td>
+              <td>70.0</td>
+              <td>1.06e-11</td>
+          </tr>
+    
+          <tr>
+              <td>ADM46359.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000106.5">BGC0000106.5</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>29.7</td>
+              <td>70.0</td>
+              <td>1.1e-11</td>
+          </tr>
+    
+          <tr>
+              <td>WP_160330442.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001653.3">BGC0001653.3</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>38.2</td>
+              <td>70.0</td>
+              <td>1.1e-11</td>
+          </tr>
+    
+          <tr>
+              <td>ADM46356.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000106.5">BGC0000106.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>28.2</td>
+              <td>70.0</td>
+              <td>1.13e-11</td>
+          </tr>
+    
+          <tr>
+              <td>BAB69192.1</td>
+              <td>modular_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000117.5">BGC0000117.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>31.4</td>
+              <td>70.0</td>
+              <td>1.14e-11</td>
+          </tr>
+    
+          <tr>
+              <td>ATY46594.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001666.3">BGC0001666.3</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>24.6</td>
+              <td>69.0</td>
+              <td>1.14e-11</td>
+          </tr>
+    
+          <tr>
+              <td>AGC09485.1</td>
+              <td>LobS2</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001183.5">BGC0001183.5</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>37.8</td>
+              <td>70.0</td>
+              <td>1.15e-11</td>
+          </tr>
+    
+          <tr>
+              <td>ATY46595.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001666.3">BGC0001666.3</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>24.6</td>
+              <td>69.0</td>
+              <td>1.32e-11</td>
+          </tr>
+    
+          <tr>
+              <td>ARS01473.1</td>
+              <td>NcmAI</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001702.3">BGC0001702.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>26.0</td>
+              <td>38.4</td>
+              <td>69.0</td>
+              <td>1.48e-11</td>
+          </tr>
+    
+          <tr>
+              <td>CBD77734.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000974.5">BGC0000974.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>26.0</td>
+              <td>31.2</td>
+              <td>69.0</td>
+              <td>1.75e-11</td>
+          </tr>
+    
+          <tr>
+              <td>RLV64599.1</td>
+              <td>Erythronolide_synthase,_modules_1_and_2</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001845.2">BGC0001845.2</a></td>
+              <td>other:aminocoumarin+PKS+NRPS:Type I</td>
+              <td>27.0</td>
+              <td>28.6</td>
+              <td>69.0</td>
+              <td>1.85e-11</td>
+          </tr>
+    
+          <tr>
+              <td>QEA08889.1</td>
+              <td>JenA3</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002559.2">BGC0002559.2</a></td>
+              <td>PKS</td>
+              <td>24.0</td>
+              <td>37.5</td>
+              <td>69.0</td>
+              <td>1.91e-11</td>
+          </tr>
+    
+          <tr>
+              <td>BAJ16467.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000058.5">BGC0000058.5</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>38.2</td>
+              <td>69.0</td>
+              <td>1.98e-11</td>
+          </tr>
+    
+          <tr>
+              <td>QEA08888.1</td>
+              <td>JenA2</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002559.2">BGC0002559.2</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>24.5</td>
+              <td>69.0</td>
+              <td>2.36e-11</td>
+          </tr>
+    
+          <tr>
+              <td>SAI82900.1</td>
+              <td>HrnB;_Macrolactam_polyketide_synthase_type_I;_modules_loading,_1-2</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002101.3">BGC0002101.3</a></td>
+              <td>PKS:Type I</td>
+              <td>23.0</td>
+              <td>34.8</td>
+              <td>69.0</td>
+              <td>2.48e-11</td>
+          </tr>
+    
+          <tr>
+              <td>ABV97154.1</td>
+              <td>Beta-ketoacyl_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000137.3">BGC0000137.3</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>38.2</td>
+              <td>68.0</td>
+              <td>2.99e-11</td>
+          </tr>
+    
+          <tr>
+              <td>ABV97153.1</td>
+              <td>Beta-ketoacyl_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000137.3">BGC0000137.3</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>38.2</td>
+              <td>68.0</td>
+              <td>3e-11</td>
+          </tr>
+    
+          <tr>
+              <td>ACO94460.1</td>
+              <td>polyketide_synthase_type_I</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000029.5">BGC0000029.5</a></td>
+              <td>PKS:Type I</td>
+              <td>26.0</td>
+              <td>37.4</td>
+              <td>68.0</td>
+              <td>3.25e-11</td>
+          </tr>
+    
+          <tr>
+              <td>ADM46358.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000106.5">BGC0000106.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>28.2</td>
+              <td>68.0</td>
+              <td>3.35e-11</td>
+          </tr>
+    
+          <tr>
+              <td>BAF02924.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000073.5">BGC0000073.5</a></td>
+              <td>PKS</td>
+              <td>24.0</td>
+              <td>37.1</td>
+              <td>68.0</td>
+              <td>3.35e-11</td>
+          </tr>
+    
+          <tr>
+              <td>AFI57005.1</td>
+              <td>QmnA1</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000133.5">BGC0000133.5</a></td>
+              <td>PKS</td>
+              <td>33.0</td>
+              <td>21.9</td>
+              <td>68.0</td>
+              <td>3.37e-11</td>
+          </tr>
+    
+          <tr>
+              <td>BAQ21940.1</td>
+              <td>putative_Type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001204.5">BGC0001204.5</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>27.9</td>
+              <td>68.0</td>
+              <td>3.4e-11</td>
+          </tr>
+    
+          <tr>
+              <td>EPH46605.1</td>
+              <td>putative_Oleandomycin_polyketide_synthase,_modules_5_and_6</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001519.5">BGC0001519.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>29.0</td>
+              <td>27.5</td>
+              <td>68.0</td>
+              <td>3.41e-11</td>
+          </tr>
+    
+          <tr>
+              <td>WP_030180235.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002106.3">BGC0002106.3</a></td>
+              <td>PKS:Modular type I</td>
+              <td>29.0</td>
+              <td>30.9</td>
+              <td>68.0</td>
+              <td>3.43e-11</td>
+          </tr>
+    
+          <tr>
+              <td>ADM46360.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000106.5">BGC0000106.5</a></td>
+              <td>PKS</td>
+              <td>23.0</td>
+              <td>37.6</td>
+              <td>68.0</td>
+              <td>4.27e-11</td>
+          </tr>
+    
+          <tr>
+              <td>WP_157857240.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001348.5">BGC0001348.5</a></td>
+              <td>PKS:Type I</td>
+              <td>25.0</td>
+              <td>37.1</td>
+              <td>68.0</td>
+              <td>4.3e-11</td>
+          </tr>
+    
+          <tr>
+              <td>BAE65965.1</td>
+              <td></td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002236.2">BGC0002236.2</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>31.0</td>
+              <td>67.0</td>
+              <td>5.3e-11</td>
+          </tr>
+    
+          <tr>
+              <td>CAI94713.1</td>
+              <td>putative_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000141.5">BGC0000141.5</a></td>
+              <td>PKS</td>
+              <td>24.0</td>
+              <td>37.8</td>
+              <td>67.0</td>
+              <td>5.74e-11</td>
+          </tr>
+    
+          <tr>
+              <td>UMP03507.1</td>
+              <td>NmvAIV</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002649.2">BGC0002649.2</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>24.0</td>
+              <td>38.7</td>
+              <td>67.0</td>
+              <td>6.74e-11</td>
+          </tr>
+    
+          <tr>
+              <td>ARS01474.1</td>
+              <td>NcmAII</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001702.3">BGC0001702.3</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>28.0</td>
+              <td>30.5</td>
+              <td>67.0</td>
+              <td>6.76e-11</td>
+          </tr>
+    
+          <tr>
+              <td>ACO94488.1</td>
+              <td>polyketide_synthase_type_I</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000097.5">BGC0000097.5</a></td>
+              <td>PKS:Type I</td>
+              <td>23.0</td>
+              <td>34.8</td>
+              <td>67.0</td>
+              <td>7.35e-11</td>
+          </tr>
+    
+          <tr>
+              <td>BAQ21947.1</td>
+              <td>putative_type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001204.5">BGC0001204.5</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>27.9</td>
+              <td>67.0</td>
+              <td>7.37e-11</td>
+          </tr>
+    
+          <tr>
+              <td>AKG06377.1</td>
+              <td>polyketide_synthase_type_1</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001830.3">BGC0001830.3</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>35.4</td>
+              <td>67.0</td>
+              <td>7.38e-11</td>
+          </tr>
+    
+          <tr>
+              <td>AKG06375.1</td>
+              <td>polyketide_synthase_type_1</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001830.3">BGC0001830.3</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>35.4</td>
+              <td>67.0</td>
+              <td>7.47e-11</td>
+          </tr>
+    
+          <tr>
+              <td>AIT55260.1</td>
+              <td>GulC</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000072.5">BGC0000072.5</a></td>
+              <td>PKS:Type I</td>
+              <td>25.0</td>
+              <td>24.6</td>
+              <td>67.0</td>
+              <td>8.94e-11</td>
+          </tr>
+    
+          <tr>
+              <td>AGY62758.1</td>
+              <td>EbeF</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000051.5">BGC0000051.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>37.4</td>
+              <td>67.0</td>
+              <td>9.31e-11</td>
+          </tr>
+    
+          <tr>
+              <td>SCN11952.1</td>
+              <td>ebeD-type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001580.3">BGC0001580.3</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>37.4</td>
+              <td>67.0</td>
+              <td>9.73e-11</td>
+          </tr>
+    
+          <tr>
+              <td>BCK51633.1</td>
+              <td>modular_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002520.2">BGC0002520.2</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>23.3</td>
+              <td>67.0</td>
+              <td>9.87e-11</td>
+          </tr>
+    
+          <tr>
+              <td>WP_033261452.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002009.4">BGC0002009.4</a></td>
+              <td>PKS</td>
+              <td>24.0</td>
+              <td>39.5</td>
+              <td>66.0</td>
+              <td>1.66e-10</td>
+          </tr>
+    
+          <tr>
+              <td>QEA08887.1</td>
+              <td>JenA1</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002559.2">BGC0002559.2</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>38.4</td>
+              <td>65.0</td>
+              <td>2.81e-10</td>
+          </tr>
+    
+          <tr>
+              <td>BAJ16471.1</td>
+              <td>polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000058.5">BGC0000058.5</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>23.8</td>
+              <td>65.0</td>
+              <td>2.87e-10</td>
+          </tr>
+    
+          <tr>
+              <td>AWH12670.1</td>
+              <td>RmpA2</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001759.3">BGC0001759.3</a></td>
+              <td>PKS</td>
+              <td>28.0</td>
+              <td>27.3</td>
+              <td>65.0</td>
+              <td>3.38e-10</td>
+          </tr>
+    
+          <tr>
+              <td>AAP42857.1</td>
+              <td>NanA3</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000105.5">BGC0000105.5</a></td>
+              <td>PKS</td>
+              <td>25.0</td>
+              <td>38.0</td>
+              <td>65.0</td>
+              <td>3.79e-10</td>
+          </tr>
+    
+          <tr>
+              <td>ABV97151.1</td>
+              <td>AMP-dependent_synthetase_and_ligase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000137.3">BGC0000137.3</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>28.7</td>
+              <td>64.0</td>
+              <td>6.61e-10</td>
+          </tr>
+    
+          <tr>
+              <td>AGI99495.1</td>
+              <td>Type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001004.5">BGC0001004.5</a></td>
+              <td>PKS:Type I</td>
+              <td>24.0</td>
+              <td>37.8</td>
+              <td>63.0</td>
+              <td>1.03e-09</td>
+          </tr>
+    
+          <tr>
+              <td>CAO85896.1</td>
+              <td>protein_modular_polyketide_synthase_NorA&#39;</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000110.5">BGC0000110.5</a></td>
+              <td>PKS:Type I</td>
+              <td>25.0</td>
+              <td>38.3</td>
+              <td>63.0</td>
+              <td>1.46e-09</td>
+          </tr>
+    
+          <tr>
+              <td>AAP42855.1</td>
+              <td>NanA1</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000105.5">BGC0000105.5</a></td>
+              <td>PKS</td>
+              <td>27.0</td>
+              <td>24.7</td>
+              <td>61.0</td>
+              <td>7.3e-09</td>
+          </tr>
+    
+          <tr>
+              <td>QFU80899.1</td>
+              <td>PKS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002550.2">BGC0002550.2</a></td>
+              <td>PKS</td>
+              <td>23.0</td>
+              <td>37.8</td>
+              <td>59.0</td>
+              <td>1.56e-08</td>
+          </tr>
+    
+          <tr>
+              <td>QFU80901.1</td>
+              <td>PKS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002550.2">BGC0002550.2</a></td>
+              <td>PKS</td>
+              <td>23.0</td>
+              <td>37.8</td>
+              <td>59.0</td>
+              <td>1.65e-08</td>
+          </tr>
+    
+          <tr>
+              <td>AGI99496.1</td>
+              <td>Type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001004.5">BGC0001004.5</a></td>
+              <td>PKS:Type I</td>
+              <td>23.0</td>
+              <td>37.8</td>
+              <td>59.0</td>
+              <td>1.73e-08</td>
+          </tr>
+    
+          <tr>
+              <td>ABV97155.1</td>
+              <td>Acyl_transferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000137.3">BGC0000137.3</a></td>
+              <td>PKS</td>
+              <td>26.0</td>
+              <td>28.7</td>
+              <td>59.0</td>
+              <td>2.19e-08</td>
+          </tr>
+    
+          <tr>
+              <td>AGI99497.1</td>
+              <td>type_I_polyketide_synthase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001004.5">BGC0001004.5</a></td>
+              <td>PKS:Type I</td>
+              <td>23.0</td>
+              <td>37.8</td>
+              <td>59.0</td>
+              <td>2.97e-08</td>
+          </tr>
+    
+          <tr>
+              <td>QFU80902.1</td>
+              <td>PKS</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002550.2">BGC0002550.2</a></td>
+              <td>PKS</td>
+              <td>23.0</td>
+              <td>37.8</td>
+              <td>59.0</td>
+              <td>2.97e-08</td>
+          </tr>
+    
+          <tr>
+              <td>AAF86393.1</td>
+              <td>FkbB</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000994.5">BGC0000994.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>27.0</td>
+              <td>23.7</td>
+              <td>55.0</td>
+              <td>4.48e-07</td>
+          </tr>
+    
+          <tr>
+              <td>ACY06293.1</td>
+              <td>acyltransferase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001042.5">BGC0001042.5</a></td>
+              <td>NRPS:Type I+PKS</td>
+              <td>25.0</td>
+              <td>27.0</td>
+              <td>52.0</td>
+              <td>1.63e-06</td>
+          </tr>
+    
+    </tbody>
+  </table>
+</body>

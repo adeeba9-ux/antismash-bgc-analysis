@@ -1,0 +1,48 @@
+ClusterBlast scores for NZ_CP018133.1
+
+Table of genes, locations, strands and annotations of query cluster:
+BMJ37_RS01850	348459	349470	+	NAD(P)/FAD-dependent oxidoreductase	
+BMJ37_RS01855	349524	350964	-	uroporphyrinogen-III C-methyltransferase	
+BMJ37_RS01860	351030	351351	-	nitrite reductase small subunit NirD	
+BMJ37_RS01865	351371	353789	-	NADPH-nitrite reductase	
+BMJ37_RS01870	353908	356041	-	assimilatory nitrate reductase catalytic subunit NasC	
+BMJ37_RS01875	356033	358361	-	nitrite reductase large subunit NirB	
+BMJ37_RS01880	358542	359748	+	MFS transporter	
+BMJ37_RS01885	359936	361139	+	GTP-binding protein	
+BMJ37_RS01890	361203	362340	+	zinc-dependent alcohol dehydrogenase	
+BMJ37_RS01895	362354	362789	+	RDD family protein	
+BMJ37_RS01900	362905	363184	+	YckD family protein	
+BMJ37_RS01905	363287	364724	+	glycoside hydrolase family 1 protein	
+BMJ37_RS01910	364764	365163	-	competence protein ComJ	
+BMJ37_RS01915	365183	365621	-	NucA/NucB deoxyribonuclease domain-containing protein	
+BMJ37_RS01920	365951	366509	-	6-phospho-3-hexuloisomerase	
+BMJ37_RS01925	366505	367141	-	3-hexulose-6-phosphate synthase	
+BMJ37_RS01930	367372	367735	+	transcriptional activator HxlR	
+BMJ37_RS01940	368326	379081	+	surfactin non-ribosomal peptide synthetase SrfAA	
+BMJ37_RS20115	379102	389863	+	surfactin non-ribosomal peptide synthetase SrfAB	
+BMJ37_RS01950	389897	393734	+	surfactin non-ribosomal peptide synthetase SrfAC	
+BMJ37_RS01955	393753	394485	+	surfactin biosynthesis thioesterase SrfAD	
+BMJ37_RS01960	394606	395917	+	aminotransferase class I/II-fold pyridoxal phosphate-dependent enzyme	
+BMJ37_RS01965	395951	396626	-	4'-phosphopantetheinyl transferase family protein	
+BMJ37_RS01970	396724	397354	-	YczE/YyaS/YitT family protein	
+BMJ37_RS01975	397453	398197	-	cystine ABC transporter ATP-binding protein TcyC	
+BMJ37_RS01980	398209	398914	-	amino acid ABC transporter permease	
+BMJ37_RS01985	398900	399698	-	cystine ABC transporter substrate-binding lipoprotein TcyA	
+BMJ37_RS01990	399827	400700	-	LysR family transcriptional regulator	
+BMJ37_RS01995	400791	401406	+	non-oxidative hydroxyarylic acid decarboxylases subunit B	
+BMJ37_RS02000	401408	402830	+	phenolic acid decarboxylase BsdC	
+BMJ37_RS02005	402847	403075	+	non-oxidative hydroxyarylic acid decarboxylases subunit D	
+BMJ37_RS02010	403074	403536	+	hypothetical protein	
+BMJ37_RS02015	403658	404809	+	IS3 family transposase	
+BMJ37_RS02020	404868	406347	-	peptide MFS transporter	
+BMJ37_RS02025	406625	408371	+	right-handed parallel beta-helix repeat-containing protein	
+BMJ37_RS02030	408463	408685	-	YczF family membrane protein	
+BMJ37_RS02035	408806	410447	+	spore germination protein GerKA	
+BMJ37_RS02040	410433	411660	+	Ger(x)C family spore germination protein	
+BMJ37_RS02045	411684	412803	+	GerAB/ArcD/ProY family transporter	
+
+
+Significant hits: 
+
+
+Details:

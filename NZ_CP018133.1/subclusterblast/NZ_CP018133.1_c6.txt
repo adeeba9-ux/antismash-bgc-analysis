@@ -1,0 +1,55 @@
+ClusterBlast scores for NZ_CP018133.1
+
+Table of genes, locations, strands and annotations of query cluster:
+BMJ37_RS07505	1436616	1437528	+	1-phosphofructokinase	
+BMJ37_RS07510	1437542	1439447	+	PTS fructose transporter subunit IIABC	
+BMJ37_RS07515	1439577	1440159	+	signal peptidase I sipT	
+BMJ37_RS07520	1440196	1440466	-	hypothetical protein	
+BMJ37_RS07525	1440628	1442248	+	ABC-F family ATP-binding cassette domain-containing protein	
+BMJ37_RS07530	1442358	1443255	+	ketopantoate reductase family protein	
+BMJ37_RS07535	1443283	1444516	-	aminopeptidase	
+BMJ37_RS07540	1444616	1444751	-	protein YkpC	
+BMJ37_RS07545	1444822	1445830	-	cell shape-determining protein MreBH	
+BMJ37_RS07555	1446100	1446385	+	transcriptional regulator AbhA	
+BMJ37_RS07560	1446557	1447862	+	ATP-binding protein	
+BMJ37_RS07565	1447863	1448691	+	gamma-glutamylcyclotransferase family protein	
+BMJ37_RS07570	1448731	1449397	+	Ktr system potassium transporter KtrC	
+BMJ37_RS07575	1449545	1451279	+	adenine deaminase	
+BMJ37_RS07580	1451310	1452978	-	ribonuclease J1	
+BMJ37_RS07585	1452983	1453193	-	DNA-dependent RNA polymerase subunit epsilon	
+BMJ37_RS07590	1453547	1454321	+	Cof-type HAD-IIB family hydrolase	
+BMJ37_RS07595	1454355	1454910	-	peptide deformylase	
+BMJ37_RS07600	1455022	1455202	-	YjcZ family sporulation protein	
+BMJ37_RS07605	1455446	1456085	+	YkyA family protein	
+BMJ37_RS07615	1456548	1458855	+	ACP S-malonyltransferase	
+BMJ37_RS07620	1458876	1471134	+	SDR family NAD(P)-dependent oxidoreductase	
+BMJ37_RS07625	1471133	1475906	+	type I polyketide synthase	
+BMJ37_RS07630	1475953	1484665	+	type I polyketide synthase	
+BMJ37_RS07635	1484657	1491662	+	SDR family NAD(P)-dependent oxidoreductase	
+BMJ37_RS07640	1491685	1497397	+	type I polyketide synthase	
+BMJ37_RS07645	1497396	1504779	+	SDR family NAD(P)-dependent oxidoreductase	
+BMJ37_RS07650	1504829	1508681	+	alpha/beta fold hydrolase	
+BMJ37_RS07655	1508713	1509805	+	serine hydrolase domain-containing protein	
+BMJ37_RS07660	1510275	1511391	+	pyruvate dehydrogenase (acetyl-transferring) E1 component subunit alpha	
+BMJ37_RS07665	1511394	1512372	+	pyruvate dehydrogenase complex E1 component subunit beta	
+BMJ37_RS07670	1512494	1513823	+	pyruvate dehydrogenase complex dihydrolipoyllysine-residue acetyltransferase	
+BMJ37_RS07675	1513827	1515240	+	dihydrolipoyl dehydrogenase	
+BMJ37_RS07680	1515287	1515662	-	hypothetical protein	
+BMJ37_RS07685	1515910	1516702	+	polysaccharide deacetylase family protein	
+BMJ37_RS07690	1516815	1516935	+	GapA-binding peptide SR1P	
+BMJ37_RS07695	1516982	1518455	-	aminotransferase class I/II-fold pyridoxal phosphate-dependent enzyme	
+BMJ37_RS07700	1518634	1518901	+	UPF0223 family protein	
+BMJ37_RS07705	1518935	1519568	-	DUF1054 domain-containing protein	
+BMJ37_RS07710	1519803	1519992	+	hypothetical protein	
+BMJ37_RS07720	1520125	1520923	+	inositol-1-monophosphatase	
+BMJ37_RS07725	1520909	1521362	+	GNAT family N-acetyltransferase	
+BMJ37_RS07730	1521413	1522979	-	M4 family metallopeptidase	
+BMJ37_RS07735	1523345	1523480	+	RNA polymerase sigma factor	
+BMJ37_RS07740	1523476	1523770	+	zf-HC2 domain-containing protein	
+BMJ37_RS07745	1523808	1524426	-	hypothetical protein	
+
+
+Significant hits: 
+
+
+Details:

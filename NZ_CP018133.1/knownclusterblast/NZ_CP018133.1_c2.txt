@@ -1,0 +1,17 @@
+ClusterBlast scores for NZ_CP018133.1
+
+Table of genes, locations, strands and annotations of query cluster:
+BMJ37_RS03490	672686	674228	+	glutamine-hydrolyzing GMP synthase	
+BMJ37_RS03495	674589	675852	+	ATP-grasp domain-containing protein	
+BMJ37_RS03500	675814	677026	+	ATP-grasp domain-containing protein	
+BMJ37_RS03505	677034	677925	+	isocitrate lyase/phosphoenolpyruvate mutase family protein	
+BMJ37_RS03510	677982	679182	+	pyridoxal phosphate-dependent aminotransferase	
+BMJ37_RS03515	679246	680479	+	MDR family MFS transporter	
+BMJ37_RS03520	680797	681331	+	sigma-70 family RNA polymerase sigma factor	
+BMJ37_RS03525	681312	682755	+	DUF4179 domain-containing protein	
+
+
+Significant hits: 
+
+
+Details:

@@ -1,0 +1,45 @@
+ClusterBlast scores for NZ_CP018133.1
+
+Table of genes, locations, strands and annotations of query cluster:
+BMJ37_RS17035	3427000	3427360	-	phage holin family protein	
+BMJ37_RS17040	3427360	3427555	-	PspC domain-containing protein	
+BMJ37_RS17045	3427559	3428657	-	DUF4097 family beta strand repeat-containing protein	
+BMJ37_RS17050	3428681	3429008	-	hypothetical protein	
+BMJ37_RS17055	3429205	3429445	+	hypothetical protein	
+BMJ37_RS17060	3429493	3432367	-	excinuclease ABC subunit UvrA	
+BMJ37_RS17065	3432374	3434360	-	excinuclease ABC subunit UvrB	
+BMJ37_RS17070	3434535	3434772	-	CsbA family protein	
+BMJ37_RS17075	3435072	3437574	+	PEP/pyruvate-binding domain-containing protein	
+BMJ37_RS17080	3437645	3438269	+	TetR/AcrR family transcriptional regulator	
+BMJ37_RS17085	3438241	3439579	+	MFS transporter	
+BMJ37_RS17090	3440099	3440837	-	thioesterase II family protein	
+BMJ37_RS17095	3440887	3441955	-	DUF3810 domain-containing protein	
+BMJ37_RS17100	3442041	3443106	-	saccharopine dehydrogenase NADP-binding domain-containing protein	
+BMJ37_RS17105	3443179	3444922	-	ABC transporter ATP-binding protein	
+BMJ37_RS17110	3445119	3453348	-	non-ribosomal peptide synthetase	
+BMJ37_RS17115	3453359	3470462	-	non-ribosomal peptide synthetase	
+BMJ37_RS17120	3470968	3471664	-	SDR family oxidoreductase	
+BMJ37_RS17130	3471953	3472316	-	hypothetical protein	
+BMJ37_RS17135	3473128	3474319	-	cell division topological determinant MinJ	
+BMJ37_RS17140	3474393	3474747	-	swarming motility protein SwrAA	
+BMJ37_RS17145	3475119	3476478	-	carboxy-terminal processing protease CtpB	
+BMJ37_RS17150	3476687	3478094	+	right-handed parallel beta-helix repeat-containing protein	
+BMJ37_RS17155	3478140	3479031	-	permease-like cell division protein FtsX	
+BMJ37_RS17160	3479023	3479710	-	cell division ATP-binding protein FtsE	
+BMJ37_RS17165	3479928	3480270	-	cytochrome c551	
+BMJ37_RS17170	3480305	3481154	-	YitT family protein	
+BMJ37_RS17175	3481323	3482425	-	peptide chain release factor 2	
+BMJ37_RS17180	3482499	3485025	-	preprotein translocase subunit SecA	
+BMJ37_RS17185	3485191	3485758	-	ribosome hibernation-promoting factor, HPF/YfiA family	
+BMJ37_RS17190	3485952	3486330	-	DUF8042 domain-containing protein	
+BMJ37_RS17195	3486339	3486684	-	flagella biosynthesis regulatory protein FliT	
+BMJ37_RS17200	3486683	3487085	-	flagellar export chaperone FliS	
+BMJ37_RS17205	3487104	3488625	-	flagellar hook-associated protein 2	
+BMJ37_RS17210	3488875	3489865	-	flagellin N-terminal helical domain-containing protein	
+BMJ37_RS17215	3490008	3490233	-	carbon storage regulator CsrA	
+
+
+Significant hits: 
+
+
+Details:

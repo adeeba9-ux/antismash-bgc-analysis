@@ -1,0 +1,101 @@
+ClusterBlast scores for NZ_CP018133.1
+
+Table of genes, locations, strands and annotations of query cluster:
+BMJ37_RS01850	348459	349470	+	NAD(P)/FAD-dependent oxidoreductase	
+BMJ37_RS01855	349524	350964	-	uroporphyrinogen-III C-methyltransferase	
+BMJ37_RS01860	351030	351351	-	nitrite reductase small subunit NirD	
+BMJ37_RS01865	351371	353789	-	NADPH-nitrite reductase	
+BMJ37_RS01870	353908	356041	-	assimilatory nitrate reductase catalytic subunit NasC	
+BMJ37_RS01875	356033	358361	-	nitrite reductase large subunit NirB	
+BMJ37_RS01880	358542	359748	+	MFS transporter	
+BMJ37_RS01885	359936	361139	+	GTP-binding protein	
+BMJ37_RS01890	361203	362340	+	zinc-dependent alcohol dehydrogenase	
+BMJ37_RS01895	362354	362789	+	RDD family protein	
+BMJ37_RS01900	362905	363184	+	YckD family protein	
+BMJ37_RS01905	363287	364724	+	glycoside hydrolase family 1 protein	
+BMJ37_RS01910	364764	365163	-	competence protein ComJ	
+BMJ37_RS01915	365183	365621	-	NucA/NucB deoxyribonuclease domain-containing protein	
+BMJ37_RS01920	365951	366509	-	6-phospho-3-hexuloisomerase	
+BMJ37_RS01925	366505	367141	-	3-hexulose-6-phosphate synthase	
+BMJ37_RS01930	367372	367735	+	transcriptional activator HxlR	
+BMJ37_RS01940	368326	379081	+	surfactin non-ribosomal peptide synthetase SrfAA	
+BMJ37_RS20115	379102	389863	+	surfactin non-ribosomal peptide synthetase SrfAB	
+BMJ37_RS01950	389897	393734	+	surfactin non-ribosomal peptide synthetase SrfAC	
+BMJ37_RS01955	393753	394485	+	surfactin biosynthesis thioesterase SrfAD	
+BMJ37_RS01960	394606	395917	+	aminotransferase class I/II-fold pyridoxal phosphate-dependent enzyme	
+BMJ37_RS01965	395951	396626	-	4'-phosphopantetheinyl transferase family protein	
+BMJ37_RS01970	396724	397354	-	YczE/YyaS/YitT family protein	
+BMJ37_RS01975	397453	398197	-	cystine ABC transporter ATP-binding protein TcyC	
+BMJ37_RS01980	398209	398914	-	amino acid ABC transporter permease	
+BMJ37_RS01985	398900	399698	-	cystine ABC transporter substrate-binding lipoprotein TcyA	
+BMJ37_RS01990	399827	400700	-	LysR family transcriptional regulator	
+BMJ37_RS01995	400791	401406	+	non-oxidative hydroxyarylic acid decarboxylases subunit B	
+BMJ37_RS02000	401408	402830	+	phenolic acid decarboxylase BsdC	
+BMJ37_RS02005	402847	403075	+	non-oxidative hydroxyarylic acid decarboxylases subunit D	
+BMJ37_RS02010	403074	403536	+	hypothetical protein	
+BMJ37_RS02015	403658	404809	+	IS3 family transposase	
+BMJ37_RS02020	404868	406347	-	peptide MFS transporter	
+BMJ37_RS02025	406625	408371	+	right-handed parallel beta-helix repeat-containing protein	
+BMJ37_RS02030	408463	408685	-	YczF family membrane protein	
+BMJ37_RS02035	408806	410447	+	spore germination protein GerKA	
+BMJ37_RS02040	410433	411660	+	Ger(x)C family spore germination protein	
+BMJ37_RS02045	411684	412803	+	GerAB/ArcD/ProY family transporter	
+
+
+Significant hits: 
+1. BGC0000433.5	surfactin
+2. BGC0000381.5	lichenysin
+
+
+Details:
+
+>>
+1. BGC0000433.5
+Source: surfactin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 19
+Cumulative BLAST score: 30437.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS01885	CAE02619.1	100	790	100.0	1.09e-291
+BMJ37_RS01890	CAE02620.1	99	767	100.0	1.06e-283
+BMJ37_RS01895	CAE02621.1	98	277	100.0	1.32e-97
+BMJ37_RS01900	CAE02622.1	100	180	100.0	1.25e-60
+BMJ37_RS01905	CAE02623.1	100	1009	100.0	0.0
+BMJ37_RS01910	CAE02624.1	98	259	100.0	7.95e-91
+BMJ37_RS01915	CAE02625.1	99	296	100.0	3.74e-105
+BMJ37_RS01920	CAE02626.1	99	349	100.0	8.92e-125
+BMJ37_RS01925	CAE02627.1	99	390	100.0	4.46e-140
+BMJ37_RS01930	CAE02628.1	99	246	100.0	7.09e-86
+BMJ37_RS01940	CAE02630.1	99	6982	100.0	0.0
+BMJ37_RS01940	CAE02631.1	49	3204	101.14397321428572	0.0
+BMJ37_RS20115	CAE02631.1	99	6982	100.0	0.0
+BMJ37_RS20115	CAE02630.1	49	3217	101.1154489682097	0.0
+BMJ37_RS01950	CAE02633.1	98	2486	100.0	0.0
+BMJ37_RS01955	CAE02634.1	99	498	100.0	1.51e-181
+BMJ37_RS01960	CAE02635.1	100	858	100.0	1.32e-317
+BMJ37_RS01965	CAE02638.1	99	458	100.0	1.77e-166
+BMJ37_RS01970	CAE02639.1	98	402	100.0	1.27e-144
+BMJ37_RS01975	CAE02640.1	99	473	100.0	1.18e-171
+BMJ37_RS01980	CAE02641.1	100	314	71.36752136752136	3.62e-110
+
+
+
+>>
+2. BGC0000381.5
+Source: lichenysin
+Type: NRPS:Type I
+Number of proteins with BLAST hits to this cluster: 5
+Cumulative BLAST score: 11034.0
+
+Table of genes, locations, strands and annotations of subject cluster:
+
+Table of Blast hits (query gene, subject gene, %identity, blast score, %coverage, e-value):
+BMJ37_RS01940	BLi00401	63	4523	100.27901785714286	0.0
+BMJ37_RS20115	BLi00402	63	4453	100.44617958728388	0.0
+BMJ37_RS01950	BLi00403	60	1507	99.53051643192488	0.0
+BMJ37_RS01955	BLi00404	62	297	93.4156378600823	3.74e-102
+BMJ37_RS01965	BLi00407	56	254	99.55357142857143	4.78e-86
+

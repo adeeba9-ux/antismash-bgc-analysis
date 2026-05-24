@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="utf-8" />
+<link rel="stylesheet" type="text/css" href="../../css/style.css">
+
+<script type="text/javascript" src="../../js/jquery.js"></script>
+<script type="text/javascript" src="../../js/jquery.tablesorter.min.js"></script>
+
+<script type="text/javascript" >
+var counter = 1;
+function addInput(divName){
+     var newdiv = document.createElement('div');
+     newdiv.innerHTML = "<b>Locus " + (counter + 1) + "</b><br> GenBank accession: <input type='text' required name='myInputs[]'> Start nt: <input type='number' name='myStartCoords[]' placeholder='N/A'> End nt: <input type='number' name='myEndCoords[]' placeholder='N/A'> <br><br>";
+     document.getElementById(divName).appendChild(newdiv);
+     counter++;
+}
+</script>
+
+<script>
+$(document).ready(function()
+    {
+        $("#myTable").tablesorter();
+    }
+);
+
+</script>
+<style>
+table {
+    border-width: thin;
+    border-spacing: 2px;
+    border-style: none;
+    border-color: black;
+}
+</style>
+</head>
+<body>
+    <table id="myTable" class="tablesorter" border=1>
+    <thead>
+    <tr>
+        <th>MIBiG Protein</th>
+        <th>Description</th>
+        <th>MIBiG Cluster</th>
+        <th>MiBiG Product</th>
+        <th>% ID</th>
+        <th>% Coverage</th>
+        <th>BLAST Score</th>
+        <th>E-value</th>
+    </tr>
+    </thead>
+    <tbody>
+    
+          <tr>
+              <td>BAC55130.1</td>
+              <td>ORF4</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000761.5">BGC0000761.5</a></td>
+              <td>saccharide</td>
+              <td>33.0</td>
+              <td>92.5</td>
+              <td>139.0</td>
+              <td>1.56e-39</td>
+          </tr>
+    
+          <tr>
+              <td>AWR88435.1</td>
+              <td>putative_inositol_monophosphatase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001522.5">BGC0001522.5</a></td>
+              <td>PKS</td>
+              <td>33.0</td>
+              <td>94.7</td>
+              <td>136.0</td>
+              <td>1.12e-38</td>
+          </tr>
+    
+          <tr>
+              <td>ABW87799.1</td>
+              <td>SpcA</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000715.5">BGC0000715.5</a></td>
+              <td>saccharide</td>
+              <td>37.0</td>
+              <td>77.4</td>
+              <td>130.0</td>
+              <td>1.76e-36</td>
+          </tr>
+    
+          <tr>
+              <td>AAD45544.1</td>
+              <td>SpcA</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000716.5">BGC0000716.5</a></td>
+              <td>saccharide</td>
+              <td>32.0</td>
+              <td>94.7</td>
+              <td>125.0</td>
+              <td>3.02e-34</td>
+          </tr>
+    
+          <tr>
+              <td>NAO96304.1</td>
+              <td>inositol_monophosphatase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002117.3">BGC0002117.3</a></td>
+              <td>NRPS:Type I</td>
+              <td>37.0</td>
+              <td>96.2</td>
+              <td>121.0</td>
+              <td>8.7e-33</td>
+          </tr>
+    
+          <tr>
+              <td>ARU08094.1</td>
+              <td>hypothetical_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001448.5">BGC0001448.5</a></td>
+              <td>NRPS:Type I</td>
+              <td>33.0</td>
+              <td>98.5</td>
+              <td>109.0</td>
+              <td>2.9e-28</td>
+          </tr>
+    
+          <tr>
+              <td>AAG42851.1</td>
+              <td>putative_inositol_monophosphatase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000249.5">BGC0000249.5</a></td>
+              <td>PKS</td>
+              <td>32.0</td>
+              <td>80.0</td>
+              <td>100.0</td>
+              <td>1.66e-24</td>
+          </tr>
+    
+          <tr>
+              <td>AAF81230.1</td>
+              <td>inositol_monophosphatase-like_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000243.4">BGC0000243.4</a></td>
+              <td>PKS</td>
+              <td>34.0</td>
+              <td>79.6</td>
+              <td>97.0</td>
+              <td>1.67e-23</td>
+          </tr>
+    
+          <tr>
+              <td>CAA63164.1</td>
+              <td>Mono-phosphatase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000878.5">BGC0000878.5</a></td>
+              <td>other:other</td>
+              <td>28.0</td>
+              <td>84.5</td>
+              <td>74.0</td>
+              <td>2.89e-15</td>
+          </tr>
+    
+          <tr>
+              <td>AET51869.1</td>
+              <td>inositol-phosphate_phosphatase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0001138.5">BGC0001138.5</a></td>
+              <td>other:nucleoside</td>
+              <td>26.0</td>
+              <td>92.1</td>
+              <td>71.0</td>
+              <td>3.1e-14</td>
+          </tr>
+    
+          <tr>
+              <td>CAD27649.1</td>
+              <td>AtaP3_protein</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0000873.3">BGC0000873.3</a></td>
+              <td>other:other</td>
+              <td>30.0</td>
+              <td>74.7</td>
+              <td>71.0</td>
+              <td>3.4e-14</td>
+          </tr>
+    
+          <tr>
+              <td>WP_020275080.1</td>
+              <td>histidinol-phosphatase</td>
+              <td><a target="_new" href="https://mibig.secondarymetabolites.org/go/BGC0002012.4">BGC0002012.4</a></td>
+              <td>PKS</td>
+              <td>29.0</td>
+              <td>91.3</td>
+              <td>71.0</td>
+              <td>4.56e-14</td>
+          </tr>
+    
+    </tbody>
+  </table>
+</body>
